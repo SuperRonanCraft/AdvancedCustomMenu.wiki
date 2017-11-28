@@ -35,10 +35,10 @@ This section is for setting the title of the menu.
 It can be just one string, or a list:
 ```yaml
 # One title
-Menu-Title: 'This is one title'
+Title: 'This is one title'
 
 # multiple titles, delayed by the frame-delay
-Menu-Title:
+Title:
 - 'Title 1'
 - 'Title 2'
 ```
@@ -47,16 +47,16 @@ Menu-Title:
 | --------- | ------- | ---------------------- | ------- |
 | No        | Integer | No                     | 20      |
 
-This section let's you set the delay (in ticks) in which the menu-title will switch trhough the titles.  
-This option is disabled, if only one title is available.
+Let's you set the delay (in ticks) in which the inventory [Title](#title) will switch through (if more than one).
+If delay is set to 0, it will be forced to 20!
 
 ## Type
 | Required? | Type    | Supports Placeholders? | Default |
 | --------- | ------- | ---------------------- | ------- |
 | No        | String  | No                     | Chest   |
 
-Sets the type of the menu.  
-The default is "Chest", if no type is specified.
+Sets the type of inventory to display.  
+The default is "Chest", if none is specified.
 
 **Valid types:**
 * '**Chest**' See [Rows](Creating-a-menu#rows) to change the size.
@@ -67,7 +67,7 @@ The default is "Chest", if no type is specified.
 ## Rows
 | Required? | Type    | Supports Placeholders? |
 | --------- | ------- | ---------------------- |
-| Yes       | Integer | No                     |
+| No        | Integer | No                     |
 
 Can only be used, if [Type](#type) is set to "Chest".  
 Set the amount of rows that should be displayed (1 row is 9 slots)
@@ -96,3 +96,10 @@ The value 0 disables the Auto-Close feature.
 | No        | Section |
 
 Learn how to create a valid Menu-Item [here](menu/Menu-Item)!
+
+## Items
+| Required? | Type    |
+| --------- | ------- |
+| No        | Section |
+
+Learn how to create Items [here](menu/Items)!
