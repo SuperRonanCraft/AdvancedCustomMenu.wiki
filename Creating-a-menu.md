@@ -16,7 +16,15 @@ Menu-Item:
 Items:
   <Go to the page "Items">
 ```
-Let's break this down to the different sections.
+# Summary
+  * [Title](#title)
+  * [Frame-Delay](#frame-delay)
+  * [Type](#type)
+  * [Rows](#rows)
+  * [Commands](#commands)
+  * [Auto-Close](#auto-close)
+  * [Menu-Item](#menu-item)
+  * [Items](#items)
 
 ## Title
 | Required? | Type              | Supports Placeholders? |
