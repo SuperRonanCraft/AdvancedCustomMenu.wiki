@@ -1,0 +1,57 @@
+Title:
+- '&a&lExample Frame #1'
+- '&a&lExample Frame #2'
+Frame-Delay: 20 ## Frame delay for the title
+Rows: 6
+Commands: 'ex; example'
+Items:
+  Broadcast:
+    Slot: 1
+    ## Amount of ticks to delay each frame
+    Frame-Delay: 20 ## 20 by default if disabled or if delay equals 0
+    Frames:
+      1: ## At least one frame is needed!
+        ## PlaceholderAPI is supported in every text section!
+        Name: '&bHey there %player_name%' ## Required
+        Item: 'anvil:2:4' ## Required
+        Lore:
+        - ''
+        - '&7This is the first frame!'
+      2:
+        Name: '&aHey there %player_name%'
+        Item: 'anvil:1:5'
+        Lore:
+        - ''
+        - '&7This is the second frame!'
+    Click-Handlers:
+      1:
+        Click-Type: 'left'## If disabled, click-type is ignored
+        Shift: false ## If disabled, shift is ignored
+        Commands:
+        - 'broadcast &a%player_name% &cis a savage&f!'
+        Price: 10 ## Must have vault and an economy plugin
+        Price-Message: '%prefix% &cWhoops, looks like you need %price% to use this command!'
+        Permission: 'example.savage'
+        Permission-Message: '%prefix% &cLooks like you are not savage enough to use this command!'
+  Wools:
+    Slot: 2
+    Frame-Delay: 20
+    Frames:
+      1:
+        Name: '&cHey there %player_name%'
+        Item: 'wool:1' ## <item>:[data]:[amount] (Supports placeholders)
+        Lore:
+        - ''
+        - '&aThis is the first frame!'
+      2:
+        Name: '&bHey there %player_name%'
+        Item: 'wool:3:2'
+        Lore:
+        - ''
+        - '&bThis is the second frame!'
+      3:
+        Name: '&aHey there %player_name%'
+        Item: 'wool:5:3'
+        Lore:
+        - ''
+        - '&cThis is the third frame!'
