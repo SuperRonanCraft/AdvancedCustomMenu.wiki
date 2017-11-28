@@ -95,11 +95,11 @@ The value 0 disables the Auto-Close feature.
 | --------- | ------- |
 | No        | Section |
 
-Learn how to create a valid Menu-Item [here](menu/Menu-Item)!
+Learn how to create a valid Menu-Item [here](Menu-Item)!
 
 ## Items
 | Required? | Type    |
 | --------- | ------- |
 | No        | Section |
 
-Learn how to create Items [here](menu/Items)!
+Learn how to create Items [here](Items)!
