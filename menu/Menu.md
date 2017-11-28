@@ -69,7 +69,7 @@ The default is "Chest", if no type is specified.
 | --------- | ------- | ---------------------- |
 | Yes       | Integer | No                     |
 
-Can only be used, if "Type" is set to "Chest".  
+Can only be used, if [Type](#type) is set to "Chest".  
 Set the amount of rows that should be displayed (1 row is 9 slots)
 
 **Important** A value above 6 will create a bugged texture!
@@ -79,20 +79,20 @@ Set the amount of rows that should be displayed (1 row is 9 slots)
 | --------- | ------ | ---------------------- |
 | No        | String | No                     |
 
-Set one or more commands, to open the menu.  
+Set one or more commands to open the menu.  
 Use `; ` to seperate the commands (ex. `cmd1; cmd2`)
 
 ## Auto-Close
-| Required? | Type    | Supports Placeholders? |
-| --------- | ------- | ---------------------- |
-| No        | Integer | No                     |
+| Required? | Type    | Supports Placeholders? | Default      |
+| --------- | ------- | ---------------------- | ------------ |
+| No        | Integer | No                     | 0 (disabled) |
 
 Amount in ticks, after the menu should be closed automaticly.  
-The default value is 0 (disabled).  
-It does NOT reset, if a player clicks on a item.
+The value 0 disables the Auto-Close feature.  
 
 ## Menu-Item
 | Required? | Type    |
 | --------- | ------- |
 | No        | Section |
+
 Learn how to create a valid Menu-Item [here](menu/Menu-Item)!
