@@ -2,4 +2,6 @@
 * [Menu](Menu)
   * [Menu-Item](Menu-Item)
   * [Items](Items)
-* [Files]
+* Files
+  * [Config](Config)
+  * [Defaults](Defaults)

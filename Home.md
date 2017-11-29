@@ -7,19 +7,18 @@ This wiki will help you on how to create a menu and adding stuff like items with
   * [The Config](Config): All about the config file! Learn how make the plugin tick ;)
   * [Creating a Menu](Menu): Learn how to make an inventory!
     * [Menu-Item](Menu-Item): Create an item to open a menu with!
-    * [Items](Items): Learn how create an item!
+    * [Items](Items): Learn how to create an item!
+    * [Frames](Frames): Create an item, and be able to animate it!
 
 ## Advanced Setup
   * [Click-Handlers](Click-Handlers)
-    * [What is a Click-Handler?](Click-Handlers)
-    * [Add a Click-Handler](Click-Handlers)
   * [View-Handlers](View-Handlers)
-    * [What is a View-Handler?](View-Handlers)
-    * [Add a View-Handler](View-Handlers)
 
-## Examples
-  * [Default Files](files): Default files that the plugin creates the first time it's enabled
-  * [Animated Items](files/examples/animatedItem): An inventory with an animated item!
-  * [Animated Title](files/examples/animatedTitle): An inventory with an animated title!
-  * [NBT Items](files/examples/nbt): An inventory with items that have special values!
-  * [Placeholders](files/examples/placeholders): An inventory with items that have tons of placeholders!
+### More
+  * [Examples](Examples)
+    * [Default-Files](Examples#default-files): Default inventory, that the plugin creates on first startup.
+    * [Animated Item](Examples#animated-item): Inventory with an animated item.
+    * [Animated Title](Examples#animated-title): Inventory with an animated title.
+    * [NBT Items](Examples#nbt-items): Inventory with items, that have special values.
+    * [Placeholders](Examples#placeholders): Inventory with items, that have placeholders.
+  * [FAQ](FAQ): I recommend, to read that page, before making a issue.
