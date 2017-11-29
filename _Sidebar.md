@@ -1,7 +1,20 @@
-* [Home](Home)
-* [Menu](Menu)
+* [Home](https://github.com/Andre601/AdvancedCustomMenu/wiki)
+### First steps
+* [Config.yml](Config)
+* [Creating a menu](Creating-a-menu)
   * [Menu-Item](Menu-Item)
   * [Items](Items)
-* Files
-  * [Config](Config)
-  * [Defaults](Defaults)
+  * [Frames](Frames)
+
+### Advanced Setup
+* [Click-Handler](Click-Handler)
+* [View-Handler](View-Handler)
+
+### More
+* [Examples](Examples)
+  * [Default-Files](Examples#default-files)
+  * [Animated Item](Examples#animated-item)
+  * [Animated Title](Examples#animated-title)
+  * [NBT Items](Examples#nbt-items)
+  * [Placeholders](Examples#placeholders)
+* [FAQ](FAQ)
