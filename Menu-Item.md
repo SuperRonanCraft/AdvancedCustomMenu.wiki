@@ -33,46 +33,20 @@ Lore:
 ```
 
 ---
-## Enchantments
-| Required? | Type       | Supports Placeholders? |
-| --------- | ---------- | ---------------------- |
-| No        | StringList | Yes                    |
-
-List of enchantments to give an item, more enchants [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html)  
-The format is '<enchantment>:<level>', the level must be a number or a numerical placeholder!
-
----
-## Hide-Flag
-| Required? | Type    | Supports Placeholders? |
-| --------- | ------- | ---------------------- |
-| No        | Integer | No                     |
-
-Can be used, to hide certain flags.  
-To hide multiple flags just use the sum of the flags you want to hide. For example `63` hides all, while `7` hides three flags.
-
-**Valid Numbers:**
-* 1 = Attributes
-* 2 = Destroys ("Can destroy: [Block]")
-* 4 = Enchantments
-* 8 = Placed-On ("Can be placed on [Block]")
-* 16 = Potion-Effects
-* 32 = Unbreakable
-
----
 ## Give-Join
 | Required? | Type    | Supports Placeholders? |
 | --------- | ------- | ---------------------- |
 | No        | Boolean | No                     |
 
-Should the item be give on join?
+Should the item be given on join?
 
 ---
 ## Give-Slot
-| Required? | Type    | Supports Placeholders? |
-| --------- | ------- | ---------------------- |
-| No        | Integer | No                     |
+| Required? | Type    | Supports Placeholders? | Default |
+| --------- | ------- | ---------------------- | ------- |
+| No        | Integer | No                     | 0       |
 
-Set the slot in which the item should be placed in the players inventory.  
+The slot in which the item should be placed in the players inventory.  
 If an item is already there, no item will be given. If an item is in the way, that item will be moved.
 
 ---
@@ -125,6 +99,32 @@ Should we ignore the item Durability when checking if the item in an Item-Menu?
 Should the plugin ignore the item Meta when checking if the item in an Item-Menu?
 
 ---
+## Enchantments
+| Required? | Type       | Supports Placeholders? |
+| --------- | ---------- | ---------------------- |
+| No        | StringList | Yes                    |
+
+List of enchantments to give an item, more enchants [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html)  
+The format is '\<enchantment\>:\<level\>', the level must be a number or a numerical placeholder!
+
+---
+## Hide-Flag
+| Required? | Type    | Supports Placeholders? |
+| --------- | ------- | ---------------------- |
+| No        | Integer | No                     |
+
+Can be used, to hide certain flags.  
+To hide multiple flags just use the sum of the flags you want to hide. For example `63` hides all, while `7` hides three flags.
+
+**Values:**
+* 1 = Attributes
+* 2 = Destroys ("Can destroy: [Block]")
+* 4 = Enchantments
+* 8 = Placed-On ("Can be placed on [Block]")
+* 16 = Potion-Effects
+* 32 = Unbreakable
+
+---
 ## Skull-Owner
 | Required? | Type   | Supports Placeholders? |
 | --------- | ------ | ---------------------- |
@@ -133,27 +133,36 @@ Should the plugin ignore the item Meta when checking if the item in an Item-Menu
 The owners name of the head to show  
 Will replace current item with a skull (if invalid)  
 `Disclaimer:` *This feature is highly experimental, only player names are supported as of now.*  
+
 ---
-## Egg-Type ####
-*Added in 2.1.6*
-***
-Info: The entity egg type, view valid entity types [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html)
-Extra: Will replace current item with a spawn egg (if invalid)
-***
-- #### Color ####
-*Added in 2.1.6*
-***
-Info: The color to give leather armor, tipped arrows or potions, generate color codes [here](https://minecraftcommand.science/armor-generator)  
-Extra: Will replace current item (if invalid) with a random valid item  
+## Egg-Type
+| Required? | Type   | Supports Placeholders? |
+| --------- | ------ | ---------------------- |
+| No        | String | No                     |
+
+The entity egg type, view valid entity types [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html)
+Will replace current item with a random spawn egg (if invalid)
+
+---
+## Color
+| Required? | Type   | Supports Placeholders? |
+| --------- | ------ | ---------------------- |
+| No        | String | No                     |
+
+The color to give leather armor, tipped arrows or potions, generate color codes [here](https://minecraftcommand.science/armor-generator)  
+Will replace current item (if invalid) with a random valid item  
 Disclaimer: There is *no* way of removing the color indicator, as it is client side!  
-Valid Entries:
+**Valid Entries:**
  - **\<red\>, \<green\>, \<blue\>** Each color ranges from 0 to 255
  - **\<raw rgb\>** The raw color value, such as '16711680' for red
  - **#RRGGBB** R, G and B range from 0-9 and A-F
-***
-- #### Banner-Pattern ###
-*Added in 2.1.6*
-***
- Info: The pattern to apply to a banner, this uses a pattern generated by [NeedCoolShoes.com/banner](http://www.needcoolshoes.com/banner)
+
+---
+## Banner-Pattern
+| Required? | Type   | Supports Placeholders? |
+| --------- | ------ | ---------------------- |
+| No        | String | No                     |
+
+ The pattern to apply to a banner, this uses a pattern generated by [NeedCoolShoes.com/banner](http://www.needcoolshoes.com/banner)
  When you are happy with your banner, use this code as your value:  
  ![Image](https://imgur.com/ahWdXfu.png)
