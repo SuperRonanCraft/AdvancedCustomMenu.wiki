@@ -11,40 +11,42 @@ Click-Handler:
     Close: true
 ```
 ## Summary
+  * [Click-Type](#click-type)
   * [Shift](#shift)
   * [Commands](#commands)
   * [Close](#close)
+  * [Permission](#permission)
+  * [Permission-Message](#permission-message)
+  * [Delay](#delay)
+  * [Delay-Message](#delay-message)
   * [Price](#price)
   * [Price-Message](#price-message)
   * [Points](#points)
   * [Points-Message](#points-message)
   * [Experience](#experience)
   * [Experience-Message](#experience-message)
-  * [Permission](#permission)
-  * [Permission-Message](#permission-message)
-  * [Delay](#delay)
-  * [Delay-Message](#delay-message)
   * [Sounds](#sounds)
 
 ---
 ## Click-Type
-| Type   | Supports Placeholders? |
-| ------ | ---------------------- |
-| String | No                     |
+| Type | Supports Placeholders? | Default |
+| ---- | ---------------------- | ------- |
+| Node | No                     | All     |
 
 Choose a click-type, that the player must click on a item, to perform the action.  
 If this option isn't set, then the plugin will accept all click-types
 
-You can use:
+*These can all be combined using commas *(ex: 'left, right, middle')**
+Available Nodes:
 * **Left**: Player must left click
 * **Right**: Player must right click
-* **Middle**: Player must middle click (mouse wheel)
+* **Middle**: Player must middle click
 
 ---
 ## Shift
-| Type    | Supports Placeholders? |
-| ------- | ---------------------- |
-| Boolean | No                     |
+| Type    | Supports Placeholders? | Default |
+| ------- | ---------------------- | ------- |
+| Boolean | No                     | All     |
 
 Specifies if the click-handler needs shift to be pressed to perform the action.
 
@@ -52,84 +54,37 @@ Specifies if the click-handler needs shift to be pressed to perform the action.
 ## Commands
 | Type       | Supports Placeholders? |
 | ---------- | ---------------------- |
-| StringList | No                     |
+| StringList | Yes                    |
 
 List of commands, that will be performed once a click-handler passed successfully.  
 You can use placeholders inside the commands.
 
 The entered text will be run as a player-command by default.  
 You can use the following formats, to perform different actions:
-* **`menu: <Menu name without .yml>`** Opens another menu without using `/acm open <menu>`
-* **`server: <servername>`** Sends a player to another server on the BungeeCord
-* **`player: <command>`** Runs a command as a player (*Default*)
-* **`console: <command>`** Runs a command as a console
-* **`chat: <message>`** Makes the player send a chat message
-* **`broadcast: <message>`** Broadcast a message on the server
-* **`give: <item>`** Gives a item to the player. Format `<ItemName/Number>:[data]:[amount]`
-* **`op: <command>`** Lets the player execute a command as an operator
-* **`tellraw: <json message>`** Sends a json-message
-* **`tellallraw: <json message>`** Sends a json-message to all online players
-* **`banner: <Banner-pattern>`** Give a banner with the specified [Banner-pattern](Frames#banner-pattern)
+  * **`menu: <Menu name without .yml>`** Opens another menu without using `/acm open <menu>`
+  * **`server: <servername>`** Sends a player to another server on the BungeeCord
+  * **`player: <command>`** Runs a command as a player (*Default*)
+  * **`console: <command>`** Runs a command as a console
+  * **`chat: <message>`** Makes the player send a chat message
+  * **`broadcast: <message>`** Broadcast a message on the server
+  * **`give: <item>`** Gives a item to the player. Format `<ItemName/Number>:[data]:[amount]`
+  * **`op: <command>`** Lets the player execute a command as an operator
+  * **`tellraw: <json message>`** Sends a json-message
+  * **`tellallraw: <json message>`** Sends a json-message to all online players
+  * **`banner: <Banner-pattern>`** Give a banner with the specified [Banner-pattern](Frames#banner-pattern)
 
 ---
 ## Close
-| Type    | Supports Placeholders? |
-| ------- | ---------------------- |
-| Boolean | No                     |
+| Type    | Supports Placeholders? | Default |
+| ------- | ---------------------- | ------- |
+| Node    | No                     | False   |
 
-Choose, if the menu should be closed after clicking on the item.
+Choose if the menu should be closed after clicking on the item.
 
----
-## Price
-| Type    | Supports Placeholders? | Requires                 |
-| ------- | ---------------------- | ------------------------ |
-| Integer | Yes                    | [Vault](https://www.spigotmc.org/resources/vault.41918/) + an Economy-plugin |
-
-Set a price that the player needs to pay, to perform the action(s).
-
----
-## Price-Message
-| Type       | Supports Placeholders? | Needs    | Default                  |
-| ---------- | ---------------------- | -------- | ------------------------ |
-| StringList | Yes                    | [Price](#price) | [Config](Config) `Price:`|
-
-Sends a message, if the player doesn't have enouth money.  
-`%price%` will display the price to pay.
-
----
-## Points
-| Type    | Supports Placeholders? | Needs                    |
-| ------- | ---------------------- | ------------------------ |
-| Integer | Yes                    | [PlayerPoints](https://dev.bukkit.org/projects/playerpoints) |
-
-Set the amount of points that the player needs to pay, to perform the action(s).
-
----
-## Points-Message
-| Type       | Supports Placeholders? | Needs       | Default                  |
-| ---------- | ---------------------- | ----------- | ------------------------ |
-| StringList | Yes                    | [Points](#points) | [Config](Config) `Points:` |
-
-Sends a message, if the player doesn't have enouth points.  
-`%points%` will display the points to pay.
-
----
-## Experience
-| Type  | Supports Placeholders? |
-| ----- | ---------------------- |
-| Float | No                     |
-
-Set a amount of experience that the player needs to pay, to perform the action(s)!  
-You can use normal numbers for experience or add a *L* (example: `10L`) for levels.
-
----
-## Experience-Message
-| Type       | Supports Placeholders? | Needs       | Default                  |
-| ---------- | ---------------------- | ----------- | ------------------------ |
-| Stringlist | Yes                    | [Experience](#experience) | [Config](Config) `Experience:` |
-
-Sends a message, if the player doesn't have enouth experience.  
-`%experience%` will display the experience to pay.
+Available nodes:
+  * **true** will close the menu after the player clicks
+  * **false** will not close the menu
+  * **onsuccess** will close if the click-handler was successfully passed
 
 ---
 ## Permission
@@ -138,7 +93,7 @@ Sends a message, if the player doesn't have enouth experience.
 | String | Yes                    |
 
 Set a permission, that the player need to have, to perform the action(s).  
-Use a `-` in front of the permission to NOT require it. (Example: `-some.permission`)
+Use a `-` in front of the permission to NOT have the permission. (Example: `-some.permission`)
 
 ---
 ## Permission-Message
@@ -168,6 +123,58 @@ You can use the following special placeholders in the message:
 * **{hoursleft}**: Returns the amount of hours left
 * **{minutesleft}**: Returns the amount of minutes left
 * **{secondsleft}**: Returns the amount of seconds left
+
+---
+## Price
+| Type    | Supports Placeholders? | Requires                 |
+| ------- | ---------------------- | ------------------------ |
+| Integer | Yes                    | [Vault](https://www.spigotmc.org/resources/vault.41918/) + an Economy-plugin |
+
+Set the price that the player needs to pay to perform the action(s).
+
+---
+## Price-Message
+| Type       | Supports Placeholders? | Needs    | Default                  |
+| ---------- | ---------------------- | -------- | ------------------------ |
+| StringList | Yes                    | [Price](#price) | [Config](Config) `Price:`|
+
+Sends a message, if the player doesn't have enouth money.  
+`%price%` will display the price to pay.
+
+---
+## Points
+| Type    | Supports Placeholders? | Needs                    |
+| ------- | ---------------------- | ------------------------ |
+| Integer | Yes                    | [PlayerPoints](https://dev.bukkit.org/projects/playerpoints) |
+
+Set the amount of points that the player needs to pay to perform the action(s).
+
+---
+## Points-Message
+| Type       | Supports Placeholders? | Needs       | Default                  |
+| ---------- | ---------------------- | ----------- | ------------------------ |
+| StringList | Yes                    | [Points](#points) | [Config](Config) `Points:` |
+
+Sends a message, if the player doesn't have enough points.  
+`%points%` will display the points to pay.
+
+---
+## Experience
+| Type  | Supports Placeholders? |
+| ----- | ---------------------- |
+| Float | No                     |
+
+Set a amount of experience that the player needs to pay, to perform the action(s)!  
+You can use normal numbers for experience or add a *L* (example: `10L`) for levels.
+
+---
+## Experience-Message
+| Type       | Supports Placeholders? | Needs       | Default                  |
+| ---------- | ---------------------- | ----------- | ------------------------ |
+| StringList | Yes                    | [Experience](#experience) | [Config](Config) `Experience:` |
+
+Sends a message, if the player doesn't have enough experience.  
+`%experience%` will display the experience to pay.
 
 ---
 ## Sounds
