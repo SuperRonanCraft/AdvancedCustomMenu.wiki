@@ -153,9 +153,9 @@ The color to give leather armor, tipped arrows or potions, generate color codes 
 Will replace current item (if invalid) with a random valid item  
 Disclaimer: There is *no* way of removing the color indicator, as it is client side!  
 **Valid Entries:**
- - **\<red\>, \<green\>, \<blue\>** Each color ranges from 0 to 255
- - **\<raw rgb\>** The raw color value, such as '16711680' for red
- - **#RRGGBB** R, G and B range from 0-9 and A-F
+ - **`<red>, <green>, <blue>`** Each color ranges from 0 to 255
+ - **`<raw rgb>`** The raw color value, such as '16711680' for red
+ - **`#RRGGBB`** R, G and B range from 0-9 and A-F
 
 ---
 ## Banner-Pattern
