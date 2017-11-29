@@ -1,4 +1,39 @@
-The Menu-Item is the item that can be used to open the menu assigned to it.
+Create/Identify the item which to open the menu with  
+
+```yaml
+Menu-Item:
+  Name: 'Name of item'
+  Item: 'anvil'
+  Lore:
+  - '&7Line #1'
+  Give-Join: true
+  Give-Slot: 0
+  Give-Delay: 0
+  Item-Move: true
+  Item-Drop: true
+  Ignore-Amount: true
+  Ignore-Durability: true
+  Ignore-Meta: true
+```
+***
+### Summary ###
+  - [Item](#item)
+  - [Name](#name)
+  - [Lore](#lore)
+  - [Give-Join](#give-join)
+  - [Give-Slot](#give-slot)
+  - [Give-Delay](#give-delay)
+  - [Item-Move](#item-move)
+  - [Item-Drop](#item-drop)
+  - [Ignore-Amount](#ignore-amount)
+  - [Ignore-Durability](#ignore-durability)
+  - [Ignore-Meta](#ignore-meta)
+  - [Enchantments](#enchantments)
+  - [Hide-Flag](#hide-flag)
+  - [Skull-Owner](#skull-owner)
+  - [Egg-Type](#egg-type)
+  - [Color](#color)
+  - [Banner-Pattern](#banner-pattern)
 
 ## Item  
 | Required? | Type   | Supports Placeholders? |
@@ -7,8 +42,7 @@ The Menu-Item is the item that can be used to open the menu assigned to it.
 
 Set the item here. The format is `<ItemName/Number>:[Data]:[Amount]`  
 Data and Amount are numerical but optional
-
-Placeholders can be used in the data and amount.
+Numerical placeholders can be used in data and amount.
 
 ---
 ## Name  
@@ -16,8 +50,8 @@ Placeholders can be used in the data and amount.
 | --------- | ------ | ---------------------- |
 | No        | String | Yes                    |
   
-Set the displayname of the Item.  
-Make sure, to put the string in `''`
+Set the display name of the Item.  
+Make sure, to put the string in `' '` *(single quotes)*
 
 ---
 ## Lore  
@@ -117,12 +151,12 @@ Can be used, to hide certain flags.
 To hide multiple flags just use the sum of the flags you want to hide. For example `63` hides all, while `7` hides three flags.
 
 **Values:**
-* 1 = Attributes
-* 2 = Destroys ("Can destroy: [Block]")
-* 4 = Enchantments
-* 8 = Placed-On ("Can be placed on [Block]")
-* 16 = Potion-Effects
-* 32 = Unbreakable
+* `1` = Attributes
+* `2` = Destroys ("Can destroy: [Block]")
+* `4` = Enchantments
+* `8` = Placed-On ("Can be placed on [Block]")
+* `16` = Potion-Effects
+* `32` = Unbreakable
 
 ---
 ## Skull-Owner
