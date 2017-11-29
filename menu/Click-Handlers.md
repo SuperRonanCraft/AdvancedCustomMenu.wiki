@@ -127,7 +127,7 @@ You can use the following special placeholders in the message:
 
 ---
 ## Price
-| Type    | Supports Placeholders? | ***Required Dependencies***    |
+| Type    | Supports Placeholders? | *Required Dependencies*    |
 | ------- | ---------------------- | ------------------------ |
 | Integer | Yes                    | [Vault](https://www.spigotmc.org/resources/vault.41918/) + an Economy-plugin |
 
@@ -144,7 +144,7 @@ Set a custom message when the player doesn't have enough money.
 
 ---
 ## Points
-| Type    | Supports Placeholders? | ***Required Dependencies***    |
+| Type    | Supports Placeholders? | *Required Dependencies*    |
 | ------- | ---------------------- | ------------------------ |
 | Integer | Yes                    | [PlayerPoints](https://dev.bukkit.org/projects/playerpoints) |
 
