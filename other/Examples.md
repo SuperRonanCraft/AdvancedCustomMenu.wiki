@@ -133,10 +133,10 @@ Items:
     Frame-Delay: 20
     Frames:
       1:
-        Item: 'wool:0:1'
+        Item: 'wool:0:10'
         Name: '&fWhite wool'
         Lore:
-        - '&fWhite'
+        - '&f10 White Wool'
       2:
         Item: 'wool:1:1'
         Name: '&6Orange wool'

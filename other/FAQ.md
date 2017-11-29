@@ -18,5 +18,5 @@ A list of item/material-names can be found [here](https://hub.spigotmc.org/javad
 ## Why don't Sounds function?
 You are probably using a 1.9+ sound on a 1.8 server *(or visa-versa)*, sound names have changed from 1.8 to 1.9.
 
-Sounds for 1.8: **[Here](https://github.com/Attano/Spigot-1.8/blob/master/org/bukkit/Sound.java)**  
-Sounds for 1.9+: **[Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)
+Sounds for 1.8 can be found **[Here](https://github.com/Attano/Spigot-1.8/blob/master/org/bukkit/Sound.java)**  
+Sounds for 1.9+ can be found **[Here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)**
