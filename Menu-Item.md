@@ -105,7 +105,7 @@ Should the plugin ignore the item Meta when checking if the item in an Item-Menu
 | No        | StringList | Yes                    |
 
 List of enchantments to give an item, more enchants [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html)  
-The format is '\<enchantment\>:\<level\>', the level must be a number or a numerical placeholder!
+The format is `'\<enchantment\>:\<level\>'`, the level must be a number or a numerical placeholder!
 
 ---
 ## Hide-Flag
