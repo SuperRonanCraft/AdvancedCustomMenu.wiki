@@ -7,8 +7,8 @@
   * [Frames](Frames)
 
 ### Advanced Setup
-* [Click-Handler](Click-Handler)
-* [View-Handler](View-Handler)
+* [Click-Handlers](Click-Handlers)
+* [View-Handlers](View-Handlers)
 
 ### More
 * [Examples](Examples)
