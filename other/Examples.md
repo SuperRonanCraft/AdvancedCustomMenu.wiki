@@ -154,8 +154,8 @@ Items:
 Title:
 - '&1Animated &3Title'
 - '&3Animated &1Title'
-Frame-Delay: 10
-Rows: 4
+Frame-Delay: 20
+Rows: 1
 Commands: 'menutitle'
 Items:
   SomeItem:
@@ -175,24 +175,21 @@ Items:
 ## NBT Items
 ```yaml
 Title: '&1NBT-Items'
-Frame-Delay: 10
-Rows: 4
+Rows: 1
 Commands: 'nbtitems'
 Items:
-  Creeper-Banner:
+  Banner:
     Slot: 0
-    Frame-Delay: 20
     Frames:
       1:
         Item: 'banner'
-        Name: '&2Creeper-Banner'
+        Name: '&2Creeper Banner'
         Lore:
         - '&7I have a creeper-'
         - '&7faccccccce.'
         Banner-Pattern: 'cakpak'
-  Notch:
+  Skull:
     Slot: 1
-    Frame-Delay: 20
     Frames:
       1:
         Item: 'stone' # The item will be replaced with a player-head
@@ -200,9 +197,8 @@ Items:
         Lore:
         - '&7Notchs head'
         Skull-Owner: 'Notch'
-  ColoredRandomItem:
+  Colored:
     Slot: 2
-    Frame-Delay: 20
     Frames:
       1:
         Item: 'stone' # The item will be replaced with a random item (leather_chestplate, tipped_arrow or potion)
@@ -214,9 +210,8 @@ Items:
         - '&7What am I? A chestplate?'
         - '&7A tipped arrow? A potion?'
         Color: '255, 0, 0'
-  Spawn-Egg:
+  Egg:
     Slot: 3
-    Frame-Delay: 20
     Frames:
       1:
         Item: 'stone' # The item will be replaced with a spawn-egg
@@ -224,18 +219,25 @@ Items:
         Lore:
         - '&7BUMM!'
         Egg-Type:'creeper'
+  Enchantment:
+    Slot: 4
+    Frames:
+      1:
+        Item: 'stone_sword'
+        Name: '&eMighty sword!'
+        Lore:
+        - '&7Sword of might!'
+        Enchantments:
+        - 'damage_all:3'
 ```
 ---
 ## Placeholders
 ```yaml
-Title:
-- '&1Hey there %player_name%'
-- '&3Hey there %player_name%'
-Frame-Delay: 10
-Rows: 4
+Title: '&1Hey there %player_name%'
+Rows: 1
 Commands: 'placeholders'
 Items:
-  Money:
+  Balance:
     Slot: 0
     Frame-Delay: 20
     Frames:
@@ -247,14 +249,14 @@ Items:
         - '&2$%vault_eco_balance%'
   Time:
     Slot: 1
-    Frame-Delay: 20
+    Frame-Delay: 40 # Update every 40 ticks, or 2 seconds (if server is running 20tps)
     Frames:
       1:
         Item: 'watch'
         Name: '&bWhat time is it?'
         Lore:
         - '&7It is %player_time%, right?'
-      2: # The second frame is needet, to update the placeholder
+      2: # The second frame is needed to update the placeholder
         Item: 'watch'
         Name: '&bWhat time is it?'
         Lore:
@@ -264,7 +266,7 @@ Items:
     Frame-Delay: 20
     Frames:
       1:
-        Item: 'book_and_quill:0:%server_online%' # Item-amount = players online
+        Item: 'book_and_quill:0:%server_online%' # Amount = players online
         Name: '&7Currently online'
         Lore:
         - '&7Check the Item-amount!'
