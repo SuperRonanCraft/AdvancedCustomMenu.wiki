@@ -38,9 +38,9 @@ If this option isn't set, then the plugin will accept all click-types
 
 *These can all be combined using commas *(ex: 'left, right, middle')**
 Available Nodes:
-* **Left**: Player must left click
-* **Right**: Player must right click
-* **Middle**: Player must middle click
+* **`left`**: Player must left click
+* **`right`**: Player must right click
+* **`middle`**: Player must middle click
 
 ---
 ## Shift
@@ -75,16 +75,16 @@ You can use the following formats, to perform different actions:
 
 ---
 ## Close
-| Type    | Supports Placeholders? | Default |
-| ------- | ---------------------- | ------- |
-| Node    | No                     | False   |
+| Type  | Supports Placeholders? | Default |
+| ----- | ---------------------- | ------- |
+| Node  | No                     | False   |
 
 Choose if the menu should be closed after clicking on the item.
 
 Available nodes:
-  * **true** will close the menu after the player clicks
-  * **false** will not close the menu
-  * **onsuccess** will close if the click-handler was successfully passed
+  * **`true`** will close the menu after the player clicks
+  * **`false`** will not close the menu
+  * **`onsuccess`** will close if the click-handler was successfully passed
 
 ---
 ## Permission
@@ -109,7 +109,8 @@ Sends a message if the player doesn't have the required permission.
 | ------- | ---------------------- | ------- |
 | Integer | No                     | 0       |
 
-Set a delay (cooldown) for clicking on the item.
+Set a delay (cooldown) to be allowed to click the item again.
+Saves over restarts, reloads and join/leave events.
 
 ---
 ## Delay-Message
@@ -117,12 +118,12 @@ Set a delay (cooldown) for clicking on the item.
 | ---------- | ---------------------- | ------- | ----------------- |
 | StringList | Yes                    | [Delay](#delay) | [Config](Config) `Delay:` |
 
-Sends a message, if the cooldown is still active.
+Set the message when the cooldown is still active.
 
 You can use the following special placeholders in the message:
-* **{hoursleft}**: Returns the amount of hours left
-* **{minutesleft}**: Returns the amount of minutes left
-* **{secondsleft}**: Returns the amount of seconds left
+  * **`{hoursleft}`**: Returns the amount of hours left
+  * **`{minutesleft}`**: Returns the amount of minutes left
+  * **`{secondsleft}`**: Returns the amount of seconds left
 
 ---
 ## Price
@@ -138,7 +139,7 @@ Set the price that the player needs to pay to perform the action(s).
 | ---------- | ---------------------- | -------- | ------------------------ |
 | StringList | Yes                    | [Price](#price) | [Config](Config) `Price:`|
 
-Sends a message, if the player doesn't have enouth money.  
+Set a custom message when the player doesn't have enough money.  
 `%price%` will display the price to pay.
 
 ---
@@ -155,7 +156,7 @@ Set the amount of points that the player needs to pay to perform the action(s).
 | ---------- | ---------------------- | ----------- | ------------------------ |
 | StringList | Yes                    | [Points](#points) | [Config](Config) `Points:` |
 
-Sends a message, if the player doesn't have enough points.  
+Set a custom message when the player doesn't have enough points.  
 `%points%` will display the points to pay.
 
 ---
@@ -173,7 +174,7 @@ You can use normal numbers for experience or add a *L* (example: `10L`) for leve
 | ---------- | ---------------------- | ----------- | ------------------------ |
 | StringList | Yes                    | [Experience](#experience) | [Config](Config) `Experience:` |
 
-Sends a message, if the player doesn't have enough experience.  
+Set a custom message if the player doesn't have enough experience.  
 `%experience%` will display the experience to pay.
 
 ---
@@ -183,7 +184,7 @@ Sends a message, if the player doesn't have enough experience.
 | Key list | No                     |
 
 Plays a sound under specific circumstances.  
-The format is `[Sound]:<volume>:<pitch>`
+Format: `[Sound]:<volume>:<pitch>`
 
 Volume and Pitch can be a double (Example: 0.3 or 0.7)
 
@@ -192,8 +193,8 @@ Sounds for 1.8 can be found [here](https://github.com/Attano/Spigot-1.8/blob/mas
 
 There are three different types:
 * **Basic**: Plays the sound on every click
-* **Success**: Plays the sound, if the click-handlers where successful
-* **Failed**: Plays the sound, if the click-handler has failes
+* **Success**: Plays the sound, if the click-handler was successful
+* **Failed**: Plays the sound, if the click-handler failed
 
 Layout:
 ```yaml
