@@ -1,12 +1,12 @@
-The Menu-Item is a item, that can be used, to open the menu.
+The Menu-Item is the item that can be used to open the menu assigned to it.
 
 ## Item  
 | Required? | Type   | Supports Placeholders? |
 | --------- | ------ | ---------------------- |
-| Yes       | String | Yes (Numbers)          |
+| Yes       | String | Yes                    |
 
-Set the item here. The format is `<Itemname>:[Data]:[Amount]`  
-Data and Amount are optional.
+Set the item here. The format is `<ItemName/Number>:[Data]:[Amount]`  
+Data and Amount are numerical but optional
 
 Placeholders can be used in the data and amount.
 
@@ -14,7 +14,7 @@ Placeholders can be used in the data and amount.
 ## Name  
 | Required? | Type   | Supports Placeholders? |
 | --------- | ------ | ---------------------- |
-| No        | String | Yes (All)              |
+| No        | String | Yes                    |
   
 Set the displayname of the Item.  
 Make sure, to put the string in `''`
@@ -23,10 +23,9 @@ Make sure, to put the string in `''`
 ## Lore  
 | Required? | Type       | Supports Placeholders? |
 | --------- | ---------- | ---------------------- |
-| No        | Stringlist | Yes (All)              |
+| No        | StringList | Yes                    |
 
-A list of text, that should be displayed in the Itemlore.  
-The format is:  
+A list of text that should be displayed in the items lore.  
 ```yaml
 Lore:
 - 'Line 1'
@@ -37,15 +36,10 @@ Lore:
 ## Enchantments
 | Required? | Type       | Supports Placeholders? |
 | --------- | ---------- | ---------------------- |
-| No        | Stringlist | Yes (Numbers)          |
+| No        | StringList | Yes                    |
 
-A list of enchantments, that the item should have.  
-The format is:  
-```yaml
-- '<enchantment>:<level>'
-```
-
-Placeholders can be used in the level.
+List of enchantments to give an item, more enchants [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html)  
+The format is '<enchantment>:<level>', the level must be a number or a numerical placeholder!
 
 ---
 ## Hide-Flag
@@ -54,7 +48,7 @@ Placeholders can be used in the level.
 | No        | Integer | No                     |
 
 Can be used, to hide certain flags.  
-To hide multiple flags, just use the summary of the numbers. (f.e. 63 to hide all)
+To hide multiple flags just use the sum of the flags you want to hide. For example `63` hides all, while `7` hides three flags.
 
 **Valid Numbers:**
 * 1 = Attributes
@@ -70,7 +64,7 @@ To hide multiple flags, just use the summary of the numbers. (f.e. 63 to hide al
 | --------- | ------- | ---------------------- |
 | No        | Boolean | No                     |
 
-Should the plugin give the Item on join?
+Should the item be give on join?
 
 ---
 ## Give-Slot
@@ -78,16 +72,16 @@ Should the plugin give the Item on join?
 | --------- | ------- | ---------------------- |
 | No        | Integer | No                     |
 
-Set the slot in which the item should be placed.  
-Counting starts at 0 (0 = 1, 1 = 2, ...)
+Set the slot in which the item should be placed in the players inventory.  
+If an item is already there, no item will be given. If an item is in the way, that item will be moved.
 
 ---
 ## Give-Delay
-| Required? | Type    | Supports Placeholders? |
-| --------- | ------- | ---------------------- |
-| No        | Integer | No                     |
+| Required? | Type    | Supports Placeholders? | Default |
+| --------- | ------- | ---------------------- | ------- |
+| No        | Integer | No                     | 0       |
 
-Sets a delay (in Seconds) after that the item is given to the player.  
+Sets a delay (in seconds) that the item is given to the player.  
 Usefull for servers, that have starter-kits or a Auth-plugin like AuthMe.
 
 ---
@@ -96,7 +90,7 @@ Usefull for servers, that have starter-kits or a Auth-plugin like AuthMe.
 | --------- | ------- | ---------------------- |
 | No        | Boolean | No                     |
 
-Should the player be able, to move the item in his inventory?
+Should the player be able to *NOT* move the item in their inventory?
 
 ---
 ## Item-Drop
@@ -104,7 +98,7 @@ Should the player be able, to move the item in his inventory?
 | --------- | ------- | ---------------------- |
 | No        | Boolean | No                     |
 
-Should the player be able, to drop the Item?
+Should the player *NOT* be able to drop the Item?
 
 ---
 ## Ignore-Amount
@@ -112,7 +106,7 @@ Should the player be able, to drop the Item?
 | --------- | ------- | ---------------------- |
 | No        | Boolean | No                     |
 
-Should the plugin ignore the item-amount?
+Should we ignore the Amount an item has when checking if the item in an Item-Menu?
 
 ---
 ## Ignore-Durability
@@ -120,7 +114,7 @@ Should the plugin ignore the item-amount?
 | --------- | ------- | ---------------------- |
 | No        | Boolean | No                     |
 
-Should the plugin ignore the item-durability?
+Should we ignore the item Durability when checking if the item in an Item-Menu?
 
 ---
 ## Ignore-Meta
@@ -128,6 +122,38 @@ Should the plugin ignore the item-durability?
 | --------- | ------- | ---------------------- |
 | No        | Boolean | No                     |
 
-Should the plugin ignore the item-meta?
+Should the plugin ignore the item Meta when checking if the item in an Item-Menu?
 
 ---
+## Skull-Owner
+| Required? | Type   | Supports Placeholders? |
+| --------- | ------ | ---------------------- |
+| No        | String | Yes                    |
+
+The owners name of the head to show  
+Will replace current item with a skull (if invalid)  
+`Disclaimer:` *This feature is highly experimental, only player names are supported as of now.*  
+---
+## Egg-Type ####
+*Added in 2.1.6*
+***
+Info: The entity egg type, view valid entity types [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html)
+Extra: Will replace current item with a spawn egg (if invalid)
+***
+- #### Color ####
+*Added in 2.1.6*
+***
+Info: The color to give leather armor, tipped arrows or potions, generate color codes [here](https://minecraftcommand.science/armor-generator)  
+Extra: Will replace current item (if invalid) with a random valid item  
+Disclaimer: There is *no* way of removing the color indicator, as it is client side!  
+Valid Entries:
+ - **\<red\>, \<green\>, \<blue\>** Each color ranges from 0 to 255
+ - **\<raw rgb\>** The raw color value, such as '16711680' for red
+ - **#RRGGBB** R, G and B range from 0-9 and A-F
+***
+- #### Banner-Pattern ###
+*Added in 2.1.6*
+***
+ Info: The pattern to apply to a banner, this uses a pattern generated by [NeedCoolShoes.com/banner](http://www.needcoolshoes.com/banner)
+ When you are happy with your banner, use this code as your value:  
+ ![Image](https://imgur.com/ahWdXfu.png)
