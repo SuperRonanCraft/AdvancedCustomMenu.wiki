@@ -108,7 +108,7 @@ Set the amount of points that the player needs to pay, to perform the action(s).
 ## Points-Message
 | Type       | Supports Placeholders? | Needs       | Default                  |
 | ---------- | ---------------------- | ----------- | ------------------------ |
-| StringList | Yes                    | [Points](#points) | [Config-message](Config) |
+| StringList | Yes                    | [Points](#points) | [Config](Config) `Points:` |
 
 Sends a message, if the player doesn't have enouth points.  
 `%points%` will display the points to pay.
@@ -126,7 +126,7 @@ You can use normal numbers for experience or add a *L* (example: `10L`) for leve
 ## Experience-Message
 | Type       | Supports Placeholders? | Needs       | Default                  |
 | ---------- | ---------------------- | ----------- | ------------------------ |
-| Stringlist | Yes                    | [Experience](#experience) | [Config-message](Config) |
+| Stringlist | Yes                    | [Experience](#experience) | [Config](Config) `Experience:` |
 
 Sends a message, if the player doesn't have enouth experience.  
 `%experience%` will display the experience to pay.
@@ -144,7 +144,7 @@ Use a `-` in front of the permission to NOT require it. (Example: `-some.permiss
 ## Permission-Message
 | Type       | Supports Placeholders? | Needs        | Default           |
 | ---------- | ---------------------- | ------------ | ----------------- |
-| StringList | Yes                    | [Permission](#permission) | [Config-message](Config) |
+| StringList | Yes                    | [Permission](#permission) | [Config](Config) `No-Permission:` |
 
 Sends a message if the player doesn't have the required permission.
 
@@ -160,7 +160,7 @@ Set a delay (cooldown) for clicking on the item.
 ## Delay-Message
 | Type       | Supports Placeholders? | Needs   | Default           |
 | ---------- | ---------------------- | ------- | ----------------- |
-| StringList | Yes                    | [Delay](#delay) | [Config-message](Config) |
+| StringList | Yes                    | [Delay](#delay) | [Config](Config) `Delay:` |
 
 Sends a message, if the cooldown is still active.
 
