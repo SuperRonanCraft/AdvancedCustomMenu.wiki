@@ -53,7 +53,7 @@ Items:
     Frames:
       1:
         Name: '&cHey there %player_name%'
-        Item: 'wool:1' ## <item>:[data]:[amount] (Supports placeholders)
+        Item: 'wool:1'
         Lore:
         - ''
         - '&aThis is the first frame!'
