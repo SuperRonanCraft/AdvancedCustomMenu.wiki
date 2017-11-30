@@ -2,13 +2,19 @@ The click-handler lets you add different actions/commands to a item.
 
 ## Example:
 ```yaml
-Click-Handler:
+Items:
   <UNIQUEID>:
-    Click-Type: 'left, right, middle'
-    Shift: false
-    Commands:
-    - 'message: &7You clicked me!'
-    Close: true
+    Slot: 0
+    Frames:
+      <UNIQUEID>:
+        Item: 'stone'
+    Click-Handlers:
+      <UNIQUEID>:
+        Click-Type: 'left, right, middle'
+        Shift: false
+        Commands:
+        - 'message: &7You clicked me!'
+        Close: true
 ```
 ## Summary
   * [Click-Type](#click-type)
