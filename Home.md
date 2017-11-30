@@ -22,3 +22,4 @@ This wiki will help you on how to create a menu and adding stuff like items with
     * [NBT Items](Examples#nbt-items): Inventory with items, that have special values.
     * [Placeholders](Examples#placeholders): Inventory with items, that have placeholders.
   * [FAQ](FAQ): I recommend, to read that page, before making a issue.
+  * [Permissions](Permissions): View a list of all permissions!

@@ -1,4 +1,4 @@
-* [Home](https://github.com/Andre601/AdvancedCustomMenu/wiki)
+* [Home](Home)
 ### First steps
 * [Config.yml](Config)
 * [Creating a menu](Creating-a-menu)
@@ -18,3 +18,4 @@
   * [NBT Items](Examples#nbt-items)
   * [Placeholders](Examples#placeholders)
 * [FAQ](FAQ)
+* [Permissions](Permissions)
