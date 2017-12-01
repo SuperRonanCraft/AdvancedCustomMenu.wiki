@@ -23,7 +23,6 @@ Menu-Item:
   - [Give-Join](#give-join)
   - [Give-Slot](#give-slot)
   - [Give-Delay](#give-delay)
-  - [Give-NoPermission](#give-nopermission)
   - [Permission](#permission)
   - [Item-Move](#item-move)
   - [Item-Drop](#item-drop)
@@ -42,9 +41,10 @@ Menu-Item:
 | --------- | ------ | ---------------------- |
 | Yes       | String | Yes                    |
 
-Set the item here. The format is `<ItemName/Number>:[Data]:[Amount]`  
-Data and Amount are numerical but optional
-Numerical placeholders can be used in data and amount.
+Set the item here. The format is `<Item>:[Data]:[Amount]`  
+Supports Numerical and String item ids!  
+Data and Amount are numerical but optional.  
+Numerical [Placeholders](Placeholders) can be used in data and amount.
 
 ---
 ## Name  
@@ -53,7 +53,7 @@ Numerical placeholders can be used in data and amount.
 | No        | String | Yes                    |
   
 Set the display name of the Item.  
-Make sure, to put the string in `' '` *(single quotes)*
+Make sure to surround the name with `' '` *(single quotes)*
 
 ---
 ## Lore  
@@ -61,11 +61,11 @@ Make sure, to put the string in `' '` *(single quotes)*
 | --------- | ---------- | ---------------------- |
 | No        | StringList | Yes                    |
 
-A list of text that should be displayed in the items lore.  
+A list of text that will be displayed in the items lore.  
 ```yaml
 Lore:
-- 'Line 1'
-- 'Line 2'
+- '&aHello %player_name%'
+- '&cYour UUID is %player_uuid%!'
 ```
 
 ---
@@ -74,7 +74,7 @@ Lore:
 | --------- | ------- | ---------------------- | ------- |
 | No        | Boolean | No                     | false   |
 
-Should the item be given on join? Else the player must obtain the item another way, or set the item to a gineric item.
+Should the item be given on join? Else the player must obtain the item another way, or set the item to a gineric item.  
 Ex: If the `Item` is set to `wool:1:32`, the player must be holding wool to open the assigned menu.
 
 ---
@@ -94,14 +94,6 @@ If an item is already there, no item will be given. If an item is in the way, th
 
 Sets a delay (in seconds) that the item is given to the player.  
 Usefull for servers, that have starter-kits or a Auth-plugin like AuthMe.
-
----
-## Give-NoPermission
-| Required? | Type    | Supports Placeholders? | Default |
-| --------- | ------- | ---------------------- | ------- |
-| No        | Boolean | No                     | true    |
-
-Set if the player needs to have the permission `advancedcustommenu.open.<menu>` to get this item
 
 ---
 ## Permission
