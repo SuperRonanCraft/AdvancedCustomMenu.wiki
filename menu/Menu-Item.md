@@ -105,9 +105,6 @@ Set if the player needs to have the permission `advancedcustommenu.open.<menu>` 
 
 ---
 ## Permission
-| Required? | Type     | Supports Placeholders? |
-| --------- | -------- | ---------------------- |
-| No        | Key List | No                     |
 
   * ### Give
   | Required? | Type    | Supports Placeholders? | Default |
