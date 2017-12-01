@@ -114,15 +114,15 @@ Set if the player needs to have the permission `advancedcustommenu.open.<menu>` 
   | --------- | ------- | ---------------------- | ------- |
   | No        | Boolean | No                     | true    |
 
-    Should we give the item to the player even if they do not have the permission `advancedcustommenu.open.<menu>`?
+  Should we give the item to the player even if they do not have the permission `advancedcustommenu.open.<menu>`?
 
   * ### Message
   | Required? | Type       | Supports Placeholders? | Default |
   | --------- | ---------- | ---------------------- | ------- |
   | No        | StringList | Yes                    | [Config](Config) `NoPermission:` |
   
-    Set a list of messages when the player does not have the permission `advancedcustommenu.open.<menu>` to open the menu with the menu-item item.
-    Set this to `''` to disable the default message!
+  Set a list of messages when the player does not have the permission `advancedcustommenu.open.<menu>` to open the menu with the menu-item item.
+  Set this to `''` to disable the default message!
 
 ---
 ## Item-Move
