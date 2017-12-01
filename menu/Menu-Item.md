@@ -23,6 +23,8 @@ Menu-Item:
   - [Give-Join](#give-join)
   - [Give-Slot](#give-slot)
   - [Give-Delay](#give-delay)
+  - [Give-NoPermission](#give-nopermission)
+  - [Permission](#permission)
   - [Item-Move](#item-move)
   - [Item-Drop](#item-drop)
   - [Ignore-Amount](#ignore-amount)
@@ -68,11 +70,12 @@ Lore:
 
 ---
 ## Give-Join
-| Required? | Type    | Supports Placeholders? |
-| --------- | ------- | ---------------------- |
-| No        | Boolean | No                     |
+| Required? | Type    | Supports Placeholders? | Default |
+| --------- | ------- | ---------------------- | ------- |
+| No        | Boolean | No                     | false   |
 
-Should the item be given on join?
+Should the item be given on join? Else the player must obtain the item another way, or set the item to a gineric item.
+Ex: If the `Item` is set to `wool:1:32`, the player must be holding wool to open the assigned menu.
 
 ---
 ## Give-Slot
@@ -93,42 +96,71 @@ Sets a delay (in seconds) that the item is given to the player.
 Usefull for servers, that have starter-kits or a Auth-plugin like AuthMe.
 
 ---
+## Give-NoPermission
+| Required? | Type    | Supports Placeholders? | Default |
+| --------- | ------- | ---------------------- | ------- |
+| No        | Boolean | No                     | true    |
+
+Set if the player needs to have the permission `advancedcustommenu.open.<menu>` to get this item
+
+---
+## Permission
+| Required? | Type     | Supports Placeholders? |
+| --------- | -------- | ---------------------- |
+| No        | Key List | No                     |
+
+  * ### Give
+  | Required? | Type    | Supports Placeholders? | Default |
+  | --------- | ------- | ---------------------- | ------- |
+  | No        | Boolean | No                     | true    |
+
+    Should we give the item to the player even if they do not have the permission `advancedcustommenu.open.<menu>`?
+
+  * ### Message
+  | Required? | Type       | Supports Placeholders? | Default |
+  | --------- | ---------- | ---------------------- | ------- |
+  | No        | StringList | Yes                    | [Config](Config) `NoPermission:` |
+  
+    Set a list of messages when the player does not have the permission `advancedcustommenu.open.<menu>` to open the menu with the menu-item item.
+    Set this to `''` to disable the default message!
+
+---
 ## Item-Move
-| Required? | Type    | Supports Placeholders? |
-| --------- | ------- | ---------------------- |
-| No        | Boolean | No                     |
+| Required? | Type    | Supports Placeholders? | Default |
+| --------- | ------- | ---------------------- | ------- |
+| No        | Boolean | No                     | true    |
 
 Should the player be able to *NOT* move the item in their inventory?
 
 ---
 ## Item-Drop
-| Required? | Type    | Supports Placeholders? |
-| --------- | ------- | ---------------------- |
-| No        | Boolean | No                     |
+| Required? | Type    | Supports Placeholders? | Default |
+| --------- | ------- | ---------------------- | ------- |
+| No        | Boolean | No                     | true    |
 
 Should the player *NOT* be able to drop the Item?
 
 ---
 ## Ignore-Amount
-| Required? | Type    | Supports Placeholders? |
-| --------- | ------- | ---------------------- |
-| No        | Boolean | No                     |
+| Required? | Type    | Supports Placeholders? | Default |
+| --------- | ------- | ---------------------- | ------- |
+| No        | Boolean | No                     | false   |
 
 Should we ignore the Amount an item has when checking if the item in an Item-Menu?
 
 ---
 ## Ignore-Durability
-| Required? | Type    | Supports Placeholders? |
-| --------- | ------- | ---------------------- |
-| No        | Boolean | No                     |
+| Required? | Type    | Supports Placeholders? | Default |
+| --------- | ------- | ---------------------- | ------- |
+| No        | Boolean | No                     | false   |
 
 Should we ignore the item Durability when checking if the item in an Item-Menu?
 
 ---
 ## Ignore-Meta
-| Required? | Type    | Supports Placeholders? |
-| --------- | ------- | ---------------------- |
-| No        | Boolean | No                     |
+| Required? | Type    | Supports Placeholders? | Default |
+| --------- | ------- | ---------------------- | ------- |
+| No        | Boolean | No                     | false   |
 
 Should the plugin ignore the item Meta when checking if the item in an Item-Menu?
 
@@ -148,7 +180,7 @@ The format is `'<enchantment>:<level>'`, the level must be a number or a numeric
 | No        | Integer | No                     |
 
 Can be used, to hide certain flags.  
-To hide multiple flags just use the sum of the flags you want to hide. For example `63` hides all, while `7` hides three flags.
+To hide multiple flags just use the sum of the flags you want to hide. For example `63` hides all flags, while `7` hides Attributes, Destroys and Enchantments.
 
 **Values:**
 * `1` = Attributes
