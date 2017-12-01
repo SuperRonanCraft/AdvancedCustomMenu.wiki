@@ -118,7 +118,7 @@ Set if the player needs to have the permission `advancedcustommenu.open.<menu>` 
   | --------- | ---------- | ---------------------- | ------- |
   | No        | StringList | Yes                    | [Config](Config) `NoPermission:` |
   
-  Set a list of messages when the player does not have the permission `advancedcustommenu.open.<menu>` to open the menu with the menu-item item.
+  Set a list of messages when the player does not have the permission `advancedcustommenu.open.<menu>` to open the menu with the menu-item item.  
   Set this to `''` to disable the default message!
 
 ---
