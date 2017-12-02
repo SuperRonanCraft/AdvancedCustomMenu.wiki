@@ -59,10 +59,11 @@ Sets the type of inventory to display.
 The default is "Chest", if none is specified.
 
 **Valid types:**
-* '**Chest**' See [Rows](Creating-a-menu#rows) to change the size.
-* '**Dispenser**' Create a dispenser-inventory (9 slots in a 3x3 field)
-* '**Dropper**' Create a dropper-inventory (9 slots in a 3x3 field)
-* '**Hopper**' Create a hopper-inventory (1 row with 5 slots)
+* **`Chest`** See [Rows](Creating-a-menu#rows) to change the size *(max of 63 visually)*
+* **`Dispenser`**' Create a dispenser-inventory *(9 slots)*
+* **`Dropper`** Create a dropper-inventory *(9 slots)*
+* **`Hopper`** Create a hopper-inventory *(5 slots)*
+* And... any other inventory types on the [Spigot](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryType.html) api. **Warning** *not all types are supported!*
 
 ## Rows
 | Required? | Type    | Supports Placeholders? |
