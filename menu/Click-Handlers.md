@@ -35,7 +35,7 @@ Items:
 
 ---
 ## Click-Type
-| Type | Supports Placeholders? | Default |
+| Type | [Supports Placeholders?](Placeholders) | Default |
 | ---- | ---------------------- | ------- |
 | Node | No                     | All     |
 
@@ -50,7 +50,7 @@ Available Nodes:
 
 ---
 ## Shift
-| Type    | Supports Placeholders? | Default |
+| Type    | [Supports Placeholders?](Placeholders) | Default |
 | ------- | ---------------------- | ------- |
 | Boolean | No                     | All     |
 
@@ -58,7 +58,7 @@ Specifies if the click-handler needs shift to be pressed to perform the action.
 
 ---
 ## Commands
-| Type       | Supports Placeholders? |
+| Type       | [Supports Placeholders?](Placeholders) |
 | ---------- | ---------------------- |
 | StringList | Yes                    |
 
@@ -81,7 +81,7 @@ You can use the following formats, to perform different actions:
 
 ---
 ## Close
-| Type  | Supports Placeholders? | Default |
+| Type  | [Supports Placeholders?](Placeholders) | Default |
 | ----- | ---------------------- | ------- |
 | Node  | No                     | False   |
 
@@ -94,7 +94,7 @@ Available nodes:
 
 ---
 ## Permission
-| Type   | Supports Placeholders? |
+| Type   | [Supports Placeholders?](Placeholders) |
 | ------ | ---------------------- |
 | String | Yes                    |
 
@@ -103,7 +103,7 @@ Use a `-` in front of the permission to NOT have the permission. (Example: `-som
 
 ---
 ## Permission-Message
-| Type       | Supports Placeholders? | Needs        | Default           |
+| Type       | [Supports Placeholders?](Placeholders) | Needs        | Default           |
 | ---------- | ---------------------- | ------------ | ----------------- |
 | StringList | Yes                    | [Permission](#permission) | [Config](Config) `No-Permission:` |
 
@@ -111,7 +111,7 @@ Sends a message if the player doesn't have the required permission.
 
 ---
 ## Delay
-| Type    | Supports Placeholders? | Default |
+| Type    | [Supports Placeholders?](Placeholders) | Default |
 | ------- | ---------------------- | ------- |
 | Integer | No                     | 0       |
 
@@ -120,7 +120,7 @@ Saves over restarts, reloads and join/leave events.
 
 ---
 ## Delay-Message
-| Type       | Supports Placeholders? | Needs   | Default           |
+| Type       | [Supports Placeholders?](Placeholders) | Needs   | Default           |
 | ---------- | ---------------------- | ------- | ----------------- |
 | StringList | Yes                    | [Delay](#delay) | [Config](Config) `Delay:` |
 
@@ -133,7 +133,7 @@ You can use the following special placeholders in the message:
 
 ---
 ## Price
-| Type    | Supports Placeholders? | *Required Dependencies*    |
+| Type    | [Supports Placeholders?](Placeholders) | *Required Dependencies*    |
 | ------- | ---------------------- | ------------------------ |
 | Integer | Yes                    | [Vault](https://www.spigotmc.org/resources/vault.41918/) + an Economy-plugin |
 
@@ -141,7 +141,7 @@ Set the price that the player needs to pay to perform the action(s).
 
 ---
 ## Price-Message
-| Type       | Supports Placeholders? | Needs    | Default                  |
+| Type       | [Supports Placeholders?](Placeholders) | Needs    | Default                  |
 | ---------- | ---------------------- | -------- | ------------------------ |
 | StringList | Yes                    | [Price](#price) | [Config](Config) `Price:`|
 
@@ -150,7 +150,7 @@ Set a custom message when the player doesn't have enough money.
 
 ---
 ## Points
-| Type    | Supports Placeholders? | *Required Dependencies*    |
+| Type    | [Supports Placeholders?](Placeholders) | *Required Dependencies*    |
 | ------- | ---------------------- | ------------------------ |
 | Integer | Yes                    | [PlayerPoints](https://dev.bukkit.org/projects/playerpoints) |
 
@@ -158,7 +158,7 @@ Set the amount of points that the player needs to pay to perform the action(s).
 
 ---
 ## Points-Message
-| Type       | Supports Placeholders? | Needs       | Default                  |
+| Type       | [Supports Placeholders?](Placeholders) | Needs       | Default                  |
 | ---------- | ---------------------- | ----------- | ------------------------ |
 | StringList | Yes                    | [Points](#points) | [Config](Config) `Points:` |
 
@@ -167,7 +167,7 @@ Set a custom message when the player doesn't have enough points.
 
 ---
 ## Experience
-| Type  | Supports Placeholders? |
+| Type  | [Supports Placeholders?](Placeholders) |
 | ----- | ---------------------- |
 | Float | No                     |
 
@@ -176,7 +176,7 @@ You can use normal numbers for experience or add a *L* (example: `10L`) for leve
 
 ---
 ## Experience-Message
-| Type       | Supports Placeholders? | Needs       | Default                  |
+| Type       | [Supports Placeholders?](Placeholders) | Needs       | Default                  |
 | ---------- | ---------------------- | ----------- | ------------------------ |
 | StringList | Yes                    | [Experience](#experience) | [Config](Config) `Experience:` |
 
@@ -185,7 +185,7 @@ Set a custom message if the player doesn't have enough experience.
 
 ---
 ## Sounds
-| Type     | Supports Placeholders? |
+| Type     | [Supports Placeholders?](Placeholders) |
 | -------- | ---------------------- |
 | Key list | No                     |
 
