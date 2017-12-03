@@ -16,20 +16,31 @@ Items:
 
 ---
 ## Slot
-| Required? | Type      | Supports Placeholders? |
-| --------- | --------- | ---------------------- |
-| Yes       | Int/Node  | No                     |
+| Required? | Type      | Supports Placeholders? | Default           |
+| --------- | --------- | ---------------------- | ----------------- |
+| No        | Int/Node  | Yes *(Numerical)*      | `'{first-empty}'` |
 
 Set the slot, in which the item should be placed.  
 You can make a list of values, to fill multiple slots.
 
 **Available Nodes**:
 * **`Integer`**: Any positive number within the total amount of slots *(starting from 0)*
+* **`Placeholders`**: Any [placeholder](placeholders) that returns a numerical string!
 * **`{first-empty}`**: The first valid empty slot as the inventory is filled up chronologicaly
 * **`{random}`**: A random slot (Ignores current item)
-* **`{random_<from>_<to>}`**: A random slot within \<from\> and \<to\>
+* **`{random_<from>_<to>}`**: A random slot within \<from\> and \<to\> *(ex: '{random_10_18}'')*
 
 **Important!** Use `' '` (Single quotes) when using string nodes!
+Example:
+```yaml
+# Single slot
+Slot: 5
+
+# Multiple slots
+Slot:
+- '{first-empty}'
+- '{random}'
+```
 
 ---
 ## Frame-Delay
