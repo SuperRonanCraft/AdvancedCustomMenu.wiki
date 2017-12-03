@@ -28,7 +28,8 @@ Examples:
 
 ---
 ## PlaceholderAPI
-  Info: Any placeholder from the [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin *(if installed)*
+  Any [placeholder](https://www.spigotmc.org/wiki/placeholderapi-placeholders/) from [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) *(if installed)*
 
+---
 ##### Legend: #####
    \* = *Warning!* If using these, lines that require a value such as the name of an item or such, this will remove the line, making the title nulled, only use this in an items Lore!
