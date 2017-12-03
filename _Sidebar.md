@@ -19,3 +19,4 @@
   * [Placeholders](Examples#placeholders)
 * [FAQ](FAQ)
 * [Permissions](Permissions)
+* [Placeholders](Placeholders)

@@ -23,3 +23,4 @@ This wiki will help you on how to create a menu and adding stuff like items with
     * [Placeholders](Examples#placeholders): Inventory with items, that have placeholders.
   * [FAQ](FAQ): I recommend, to read that page, before making a issue.
   * [Permissions](Permissions): View a list of all permissions!
+  * [Placeholders](Placeholders): View all supported placeholders, even without PlaceholderAPI!
