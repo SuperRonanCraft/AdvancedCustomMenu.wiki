@@ -33,7 +33,7 @@ Items:
 
 ---
 ## Item
-| Required? | Type   | Supports Placeholders? |
+| Required? | Type   | [Supports Placeholders?](Placeholders) |
 | --------- | ------ | ---------------------- |
 | Yes       | String | Yes                    |
 
@@ -43,7 +43,7 @@ You can also use numerical placeholders in Data and Amount.
 
 ---
 ## Name
-| Required? | Type   | Supports Placeholders? |
+| Required? | Type   | [Supports Placeholders?](Placeholders) |
 | --------- | ------ | ---------------------- |
 | No        | String | Yes                    |
 
@@ -52,7 +52,7 @@ Make sure, to surround this with `' '` (single quotes).
 
 ---
 ## Lore
-| Required? | Type       | Supports Placeholders? |
+| Required? | Type       | [Supports Placeholders?](Placeholders) |
 | --------- | ---------- | ---------------------- |
 | No        | StringList | Yes                    |
 
@@ -63,7 +63,7 @@ Make sure to surround these with `' '` (single quotes) if using color codes.
 
 ---
 ## Enchantments
-| Required? | Type       | Supports Placeholders? |
+| Required? | Type       | [Supports Placeholders?](Placeholders) |
 | --------- | ---------- | ---------------------- |
 | No        | StringList | No                     |
 
@@ -74,7 +74,7 @@ Valid enchantment names can be found [here](https://hub.spigotmc.org/javadocs/sp
 
 ---
 ## Hide-Flags
-| Required? | Type    | Supports Placeholders? |
+| Required? | Type    | [Supports Placeholders?](Placeholders) |
 | --------- | ------- | ---------------------- |
 | No        | Integer | No                     |
 
@@ -91,7 +91,7 @@ You can use the sum of certain values to hide multiple flags. (ex. `63` to hide 
 
 ---
 ## Skull-Owner
-| Required? | Type   | Supports Placeholders? |
+| Required? | Type   | [Supports Placeholders?](Placeholders) |
 | --------- | ------ | ---------------------- |
 | No        | String | Yes                    |
 
@@ -102,7 +102,7 @@ You can use `%player_name%` to show the head of the player, that opens the menu.
 
 ---
 ## Egg-Type
-| Required? | Type   | Supports Placeholders? |
+| Required? | Type   | [Supports Placeholders?](Placeholders) |
 | --------- | ------ | ---------------------- |
 | No        | String | No                     |
 
@@ -114,7 +114,7 @@ A list of valid Entity types can be found [here](https://hub.spigotmc.org/javado
 
 ---
 ## Color
-| Required? | Type | Supports Placeholders? |
+| Required? | Type | [Supports Placeholders?](Placeholders) |
 | --------- | ---- | ---------------------- |
 | No        | Node | No                     |
 
@@ -130,7 +130,7 @@ You can generate a color [here](https://minecraftcommand.science/armor-generator
 
 ---
 ## Banner-Pattern
-| Required? | Type   | Supports Placeholders? |
+| Required? | Type   | [Supports Placeholders?](Placeholders) |
 | --------- | ------ | ---------------------- |
 | No        | String | No                     |
 

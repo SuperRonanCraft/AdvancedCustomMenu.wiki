@@ -37,7 +37,7 @@ Menu-Item:
   - [Banner-Pattern](#banner-pattern)
 
 ## Item  
-| Required? | Type   | Supports Placeholders? |
+| Required? | Type   | [Supports Placeholders?](Placeholders) |
 | --------- | ------ | ---------------------- |
 | Yes       | String | Yes                    |
 
@@ -48,7 +48,7 @@ Numerical [Placeholders](Placeholders) can be used in data and amount.
 
 ---
 ## Name  
-| Required? | Type   | Supports Placeholders? |
+| Required? | Type   | [Supports Placeholders?](Placeholders) |
 | --------- | ------ | ---------------------- |
 | No        | String | Yes                    |
   
@@ -57,7 +57,7 @@ Make sure to surround the name with `' '` *(single quotes)*
 
 ---
 ## Lore  
-| Required? | Type       | Supports Placeholders? |
+| Required? | Type       | [Supports Placeholders?](Placeholders) |
 | --------- | ---------- | ---------------------- |
 | No        | StringList | Yes                    |
 
@@ -70,7 +70,7 @@ Lore:
 
 ---
 ## Give-Join
-| Required? | Type    | Supports Placeholders? | Default |
+| Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
 | No        | Boolean | No                     | false   |
 
@@ -79,7 +79,7 @@ Ex: If the `Item` is set to `wool:1:32`, the player must be holding wool to open
 
 ---
 ## Give-Slot
-| Required? | Type    | Supports Placeholders? | Default |
+| Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
 | No        | Integer | No                     | 0       |
 
@@ -88,7 +88,7 @@ If an item is already there, no item will be given. If an item is in the way, th
 
 ---
 ## Give-Delay
-| Required? | Type    | Supports Placeholders? | Default |
+| Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
 | No        | Integer | No                     | 0       |
 
@@ -99,14 +99,14 @@ Usefull for servers, that have starter-kits or a Auth-plugin like AuthMe.
 ## Permission
 
   * ### Give
-  | Required? | Type    | Supports Placeholders? | Default |
+  | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
   | --------- | ------- | ---------------------- | ------- |
   | No        | Boolean | No                     | true    |
 
   Should we give the item to the player even if they do not have the permission `advancedcustommenu.open.<menu>`?
 
   * ### Message
-  | Required? | Type       | Supports Placeholders? | Default |
+  | Required? | Type       | [Supports Placeholders?](Placeholders) | Default |
   | --------- | ---------- | ---------------------- | ------- |
   | No        | StringList | Yes                    | [Config](Config) `NoPermission:` |
   
@@ -115,7 +115,7 @@ Usefull for servers, that have starter-kits or a Auth-plugin like AuthMe.
 
 ---
 ## Item-Move
-| Required? | Type    | Supports Placeholders? | Default |
+| Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
 | No        | Boolean | No                     | true    |
 
@@ -123,7 +123,7 @@ Should the player be able to *NOT* move the item in their inventory?
 
 ---
 ## Item-Drop
-| Required? | Type    | Supports Placeholders? | Default |
+| Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
 | No        | Boolean | No                     | true    |
 
@@ -131,7 +131,7 @@ Should the player *NOT* be able to drop the Item?
 
 ---
 ## Ignore-Amount
-| Required? | Type    | Supports Placeholders? | Default |
+| Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
 | No        | Boolean | No                     | false   |
 
@@ -139,7 +139,7 @@ Should we ignore the Amount an item has when checking if the item in an Item-Men
 
 ---
 ## Ignore-Durability
-| Required? | Type    | Supports Placeholders? | Default |
+| Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
 | No        | Boolean | No                     | false   |
 
@@ -147,7 +147,7 @@ Should we ignore the item Durability when checking if the item in an Item-Menu?
 
 ---
 ## Ignore-Meta
-| Required? | Type    | Supports Placeholders? | Default |
+| Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
 | No        | Boolean | No                     | false   |
 
@@ -155,7 +155,7 @@ Should the plugin ignore the item Meta when checking if the item in an Item-Menu
 
 ---
 ## Enchantments
-| Required? | Type       | Supports Placeholders? |
+| Required? | Type       | [Supports Placeholders?](Placeholders) |
 | --------- | ---------- | ---------------------- |
 | No        | StringList | Yes                    |
 
@@ -164,7 +164,7 @@ The format is `'<enchantment>:<level>'`, the level must be a number or a numeric
 
 ---
 ## Hide-Flag
-| Required? | Type    | Supports Placeholders? |
+| Required? | Type    | [Supports Placeholders?](Placeholders) |
 | --------- | ------- | ---------------------- |
 | No        | Integer | No                     |
 
@@ -181,7 +181,7 @@ To hide multiple flags just use the sum of the flags you want to hide. For examp
 
 ---
 ## Skull-Owner
-| Required? | Type   | Supports Placeholders? |
+| Required? | Type   | [Supports Placeholders?](Placeholders) |
 | --------- | ------ | ---------------------- |
 | No        | String | Yes                    |
 
@@ -191,7 +191,7 @@ Will replace current item with a skull (if invalid)
 
 ---
 ## Egg-Type
-| Required? | Type   | Supports Placeholders? |
+| Required? | Type   | [Supports Placeholders?](Placeholders) |
 | --------- | ------ | ---------------------- |
 | No        | String | No                     |
 
@@ -200,7 +200,7 @@ Will replace current item with a random spawn egg (if invalid)
 
 ---
 ## Color
-| Required? | Type   | Supports Placeholders? |
+| Required? | Type   | [Supports Placeholders?](Placeholders) |
 | --------- | ------ | ---------------------- |
 | No        | String | No                     |
 
@@ -214,7 +214,7 @@ Disclaimer: There is *no* way of removing the color indicator, as it is client s
 
 ---
 ## Banner-Pattern
-| Required? | Type   | Supports Placeholders? |
+| Required? | Type   | [Supports Placeholders?](Placeholders) |
 | --------- | ------ | ---------------------- |
 | No        | String | No                     |
 

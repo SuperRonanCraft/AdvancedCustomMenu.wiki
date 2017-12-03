@@ -16,7 +16,7 @@ Items:
 
 ---
 ## Slot
-| Required? | Type      | Supports Placeholders? | Default           |
+| Required? | Type      | [Supports Placeholders?](Placeholders) | Default           |
 | --------- | --------- | ---------------------- | ----------------- |
 | No        | Int/Node  | Yes *(Numerical)*      | `'{first-empty}'` |
 
@@ -44,7 +44,7 @@ Slot:
 
 ---
 ## Frame-Delay
-| Required? | Type    | Supports Placeholders? | Default |
+| Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
 | No        | Integer | No                     | 20      |
 

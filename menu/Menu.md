@@ -27,9 +27,9 @@ Items:
   * [Items](#items)
 
 ## Title
-| Required? | Type              | Supports Placeholders? |
+| Required? | Type              | [Supports Placeholders?](Placeholders) |
 | --------- | ----------------- | ---------------------- |
-| Yes       | String/StringList | Yes (All)              |
+| Yes       | String/StringList | Yes              |
 
 This section is for setting the title of the menu.  
 It can be just one string, or a list:
@@ -43,7 +43,7 @@ Title:
 - 'Title 2'
 ```
 ## Frame-Delay
-| Required? | Type    | Supports Placeholders? | Default |
+| Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
 | No        | Integer | No                     | 20      |
 
@@ -51,7 +51,7 @@ Let's you set the delay (in ticks) in which the inventory [Title](#title) will s
 If delay is set to 0, it will be forced to 20!
 
 ## Type
-| Required? | Type    | Supports Placeholders? | Default |
+| Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
 | No        | String  | No                     | Chest   |
 
@@ -66,7 +66,7 @@ The default is "Chest", if none is specified.
 * And... any other inventory types on the [Spigot](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryType.html) api. **Warning** *not all types are supported!*
 
 ## Rows
-| Required? | Type    | Supports Placeholders? |
+| Required? | Type    | [Supports Placeholders?](Placeholders) |
 | --------- | ------- | ---------------------- |
 | No        | Integer | No                     |
 
@@ -76,7 +76,7 @@ Set the amount of rows that should be displayed (1 row is 9 slots)
 **Important** A value above 6 will create a bugged texture!
 
 ## Commands
-| Required? | Type   | Supports Placeholders? |
+| Required? | Type   | [Supports Placeholders?](Placeholders) |
 | --------- | ------ | ---------------------- |
 | No        | String | No                     |
 
@@ -84,7 +84,7 @@ Set one or more commands to open the menu.
 Use `; ` to seperate the commands (ex. `cmd1; cmd2`)
 
 ## Auto-Close
-| Required? | Type    | Supports Placeholders? | Default      |
+| Required? | Type    | [Supports Placeholders?](Placeholders) | Default      |
 | --------- | ------- | ---------------------- | ------------ |
 | No        | Integer | No                     | 0 (disabled) |
 

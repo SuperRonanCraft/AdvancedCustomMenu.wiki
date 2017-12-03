@@ -21,7 +21,7 @@ Items:
   * [Points](#points)
 
 ## Permission
-| Required? | Type    | Supports Placeholders? |
+| Required? | Type    | [Supports Placeholders?](Placeholders) |
 | --------- | ------- | ---------------------- |
 | No        | Boolean | No                     |
 
@@ -30,7 +30,7 @@ Add a `-` before the permission to show the item if the player does *NOT* have t
 
 ---
 ## Price
-| Type    | Supports Placeholders? | *Required Dependencies*  |
+| Type    | [Supports Placeholders?](Placeholders) | *Required Dependencies*  |
 | ------- | ---------------------- | ------------------------ |
 | Integer | Yes                    | [Vault](https://www.spigotmc.org/resources/vault.41918/) + an Economy-plugin |
 
@@ -38,7 +38,7 @@ Set the amount of currency the player needs to *have* to see the item. *(Does no
 
 ---
 ## Price
-| Type    | Supports Placeholders? | *Required Dependencies*    |
+| Type    | [Supports Placeholders?](Placeholders) | *Required Dependencies*    |
 | ------- | ---------------------- | ------------------------ |
 | Integer | Yes                    | [PlayerPoints](https://dev.bukkit.org/projects/playerpoints) |
 
