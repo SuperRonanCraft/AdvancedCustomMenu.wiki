@@ -26,20 +26,22 @@ You can make a list of values, to fill multiple slots.
 **Available Nodes**:
 * **`Integer`**: Any positive number within the total amount of slots *(starting from 0)*
 * **`Placeholders`**: Any [placeholder](placeholders) that returns a numerical string!
+* **`{fill}`**: Fills up any empty slot for the rest of the inventory
 * **`{first-empty}`**: The first valid empty slot as the inventory is filled up chronologicaly
-* **`{random}`**: A random slot (Ignores current item)
-* **`{random_<from>_<to>}`**: A random slot within \<from\> and \<to\> *(ex: '{random_10_18}'')*
+* **`{random}`**: A random slot, ignoring current items
+* **`{random_<from>_<to>}`**: A random slot within \<from\> and \<to\> *(ex: `{random_10_18}`)*
 
-**Important!** Use `' '` (Single quotes) when using string nodes!
+**Important!** Use `' '` (Single quotes) when using these nodes!
 Example:
 ```yaml
 # Single slot
-Slot: 5
+Slot: '{first-empty}'
 
 # Multiple slots
 Slot:
 - '{first-empty}'
 - '{random}'
+- '21'
 ```
 
 ---
