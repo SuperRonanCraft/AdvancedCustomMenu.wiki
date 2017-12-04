@@ -26,7 +26,7 @@ You can make a list of values, to fill multiple slots.
 **Available Nodes**:
 * **`Integer`**: Any positive number within the total amount of slots *(starting from 0)*
 * **`Placeholders`**: Any [placeholder](placeholders) that returns a numerical string!
-* **`{fill}`**: Fills up any empty slot for the rest of the inventory
+* **`{fill}`**: Fills up every empty slot for a inventory.
 * **`{first-empty}`**: The first valid empty slot as the inventory is filled up chronologicaly
 * **`{random}`**: A random slot, ignoring current items
 * **`{random_<from>_<to>}`**: A random slot within \<from\> and \<to\> *(ex: `{random_10_18}`)*
