@@ -82,13 +82,39 @@ Set the amount of rows that should be displayed (1 row is 9 slots)
 
 Set one or more commands to open the menu.  
 Use `; ` to seperate the commands (ex. `cmd1; cmd2`)
+This can also be a section to state more details
+
+Example:
+```yaml
+# Just Commands
+Commands: 'cmd1; cmd2'
+
+# Detailed Commands
+Commands:
+  Name: 'cmd1; cmd2'
+  Description: 'Opens the cmd1 menu'
+  Arg-Type: 'String' # Valid types below
+```
+  #### Arg-Type
+  | Required? | Type | [Supports Placeholders?](Placeholders) | Default |
+  | --------- | ---- | ---------------------- | -------- |
+  | No        | Node | No                     | `String` |
+
+  The type of argument a command must have to open the menu, these can be placed in unison so a command needs mutliple arguments
+
+  **Valid Types:**
+  * **`None`**: Nothing, arguments must be empty
+  * **`String`**: Anything, argument must be a string
+  * **`Integer`**: A Number, argument must be a number
+  * **`Player`**: A Player, argument must be a player
+  * **`Offline`**: An offline player, argument must be the name of an offline player *(Warning, placeholders will not function)*
 
 ## Auto-Close
-| Required? | Type    | [Supports Placeholders?](Placeholders) | Default      |
+| Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------------ |
 | No        | Integer | No                     | 0 (disabled) |
 
-Amount in ticks, after the menu should be closed automaticly.  
+Amount in ticks the menu should be closed automaticly.  
 The value 0 disables the Auto-Close feature.  
 
 ## Menu-Item
