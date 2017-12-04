@@ -12,16 +12,16 @@ Rows: 4
 Commands: 'example; ex'
 Auto-Close: 0
 Menu-Item:
- <Go to the page "Menu-Item">
+  <Go to the page "Menu-Item">
 Items:
   <Go to the page "Items">
 ```
 # Summary
   * [Title](#title)
+  * [Commands](#commands)
   * [Frame-Delay](#frame-delay)
   * [Type](#type)
   * [Rows](#rows)
-  * [Commands](#commands)
   * [Auto-Close](#auto-close)
   * [Menu-Item](#menu-item)
   * [Items](#items)
@@ -42,10 +42,82 @@ Title:
 - 'Title 1'
 - 'Title 2'
 ```
+
+## Commands
+| Required? | Type   |
+| --------- | ------ |
+| No        | String/Key List |
+
+This can also be a section to state more details
+  
+  #### Name
+  | Required? | Type   | [Supports Placeholders?](Placeholders) |
+  | --------- | ------ | ---------------------- |
+  | No        | String | No                     |
+
+  The command string, use an `;` to add an alias command *(ex: `cmd1; cmd2`)*
+
+  #### Description
+  | Required? | Type   | [Supports Placeholders?](Placeholders) | Default |
+  | --------- | ------ | ---------------------- | -------- |
+  | No        | String | No                     | `String` |
+
+  The description when someone types "/help <menuCommand>"
+  
+  #### Usage
+  | Required? | Type   | [Supports Placeholders?](Placeholders) | Default |
+  | --------- | ------ | ---------------------- | -------- |
+  | No        | String | No                     | `/<cmd> +Arguments` |
+
+  The usage to the command when the command doesn't have enough arguments or in the help command
+
+  #### Leniant-Args
+  | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
+  | --------- | ------- | ---------------------- | -------- |
+  | No        | Boolean | No                     | `True` |
+
+  Should we ignore if a command has more arguments than nessesary, or strinctly prohibit arguments to the amount stated *(usually no arguments if just using simple menu commands)*
+
+  #### Arguments
+  | Required? | Type | [Supports Placeholders?](Placeholders) |
+  | --------- | ---- | ---------------------- |
+  | No        | Node | No                     |
+
+  The type of argument an argument must be to open the menu, these can be placed in unison so a command needs mutliple arguments  
+  **These arguments can be used as placeholders, called by `%argument_<id>_<placeholder>%`, the id is the place the argument is in, and the placeholder is any [placeholder](Placeholders)**  
+
+  Example:
+  ```yaml
+  # Arguments Example
+  Commands:
+    Arguments: 'Player Integer'
+  ```
+  The first argument *Player*, can be used to get placeholder leading that player with `%argument_0_%player_name%%`
+
+  **Valid Types:**
+  * **`String`**: Anything, argument can be literaly anything but empty
+  * **`Integer`**: A Number, argument must be a number
+  * **`Player`**: A Player, argument must be a player
+  * **`Offline`**: An offline player, argument must be the name of an offline player *(Warning, placeholders will not function)*
+
+Example:
+```yaml
+# Just Commands
+Commands: 'cmd1; cmd2'
+
+# Detailed Commands
+Commands:
+  Name: 'cmd1; cmd2' # Anything after 'cmd1' is an alias
+  Description: 'Opens the cmd1 menu'
+  Usage: '/cmd1 <player> <integer>'
+  Leniant-Args: true # Allow 'Player Integer +Any-String'
+  Arguments: 'Player Integer'
+```
+
 ## Frame-Delay
 | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
-| No        | Integer | No                     | 20      |
+| No        | Integer | No                     | `20`      |
 
 Let's you set the delay (in ticks) in which the inventory [Title](#title) will switch through (if more than one).
 If delay is set to 0, it will be forced to 20!
@@ -53,7 +125,7 @@ If delay is set to 0, it will be forced to 20!
 ## Type
 | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
-| No        | String  | No                     | Chest   |
+| No        | String  | No                     | `Chest`   |
 
 Sets the type of inventory to display.  
 The default is "Chest", if none is specified.
@@ -75,21 +147,13 @@ Set the amount of rows that should be displayed (1 row is 9 slots)
 
 **Important** A value above 6 will create a bugged texture!
 
-## Commands
-| Required? | Type   | [Supports Placeholders?](Placeholders) |
-| --------- | ------ | ---------------------- |
-| No        | String | No                     |
-
-Set one or more commands to open the menu.  
-Use `; ` to seperate the commands (ex. `cmd1; cmd2`)
-
 ## Auto-Close
 | Required? | Type    | [Supports Placeholders?](Placeholders) | Default      |
 | --------- | ------- | ---------------------- | ------------ |
 | No        | Integer | No                     | 0 (disabled) |
 
-Amount in ticks, after the menu should be closed automaticly.  
-The value 0 disables the Auto-Close feature.  
+Amount in ticks after being opened should the menu be closed again.  
+A value of 0 disables this feature.  
 
 ## Menu-Item
 | Required? | Type    |
@@ -99,8 +163,8 @@ The value 0 disables the Auto-Close feature.
 Learn how to create a valid Menu-Item [here](Menu-Item)!
 
 ## Items
-| Required? | Type    |
-| --------- | ------- |
-| No        | Section |
+| Required?              | Type        |
+| ---------------------- | ----------- |
+| No *(But Recommemded)* | Key Section |
 
 Learn how to create Items [here](Items)!
