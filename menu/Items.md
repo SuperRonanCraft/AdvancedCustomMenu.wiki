@@ -22,12 +22,13 @@ Items:
 
 Set the slot, in which the item should be placed.  
 You can make a list of values, to fill multiple slots.
+*All slots can be overriden, as the last item in the file will take over an already filled slot!*
 
 **Available Nodes**:
 * **`Integer`**: Any positive number within the total amount of slots *(starting from 0)*
 * **`Placeholders`**: Any [placeholder](placeholders) that returns a numerical string!
-* **`{fill}`**: Fills up every empty slot for a inventory.
-* **`{first-empty}`**: The first valid empty slot as the inventory is filled up chronologicaly
+* **`{fill}`**: Fills up every empty slot in the inventory
+* **`{first-empty}`**: The first empty slot as the inventory is filled up chronologicaly
 * **`{random}`**: A random slot, ignoring current items
 * **`{random_<from>_<to>}`**: A random slot within \<from\> and \<to\> *(ex: `{random_10_18}`)*
 
