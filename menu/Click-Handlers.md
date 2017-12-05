@@ -46,7 +46,7 @@ You can use the following formats, to perform different actions:
   * **`console: <command>`** Runs a command as a console
   * **`op: <command>`** Execute a command as an operator
   * **`chat: <message>`** Makes the player send a chat message
-  * **`menu: <Menu name without .yml>`** Opens another menu without using `/acm open <menu>` *(Does not support menus with [arguments](menu#arguments)!)*
+  * **`menu: <Menu without .yml> [arguments]`** Opens another menu without using `/acm open <menu> [arguments]` *(Supports [arguments](menu#arguments)!)*
   * **`server: <servername>`** Sends a player to another server on BungeeCord
   * **`broadcast: <message>`** Send a message to all player
   * **`give: <item>`** Gives a item to the player *(Format: `<ItemName/Number>:[data]:[amount]`)*
