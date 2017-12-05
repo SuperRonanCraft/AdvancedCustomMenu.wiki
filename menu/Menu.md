@@ -50,35 +50,35 @@ Title:
 
 This can also be a section to state more details
   
-⋅⋅⋅ #### Name
+⋅⋅⋅ #### Name⋅⋅
 ⋅⋅⋅| Required? | Type   | [Supports Placeholders?](Placeholders) |
-⋅⋅⋅| --------- | ------ | ---------------------- |
-⋅⋅⋅| No        | String | No                     |
+| --------- | ------ | ---------------------- |
+| No        | String | No                     |⋅⋅
 
 ⋅⋅⋅The command string, use an `;` to add an alias command *(ex: `cmd1; cmd2`)*⋅⋅
 
-⋅⋅⋅ #### Description
+⋅⋅⋅ #### Description⋅⋅
 ⋅⋅⋅| Required? | Type   | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------ | ---------------------- | -------- |
-| No        | String | No                     | `String` |
+| No        | String | No                     | `String` |⋅⋅
 
 ⋅⋅⋅The description when someone types "/help <menuCommand>"⋅⋅
   
-⋅⋅⋅#### Usage
+⋅⋅⋅#### Usage⋅⋅
 ⋅⋅⋅| Required? | Type   | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------ | ---------------------- | -------- |
 | No        | String | No                     | `/<cmd> +Arguments` |⋅⋅
 
 ⋅⋅⋅The usage to the command when the command doesn't have enough arguments or in the help command⋅⋅
 
-⋅⋅⋅#### Leniant-Args
+⋅⋅⋅#### Leniant-Args⋅⋅
 ⋅⋅⋅| Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | -------- |
 | No        | Boolean | No                     | `True` |⋅⋅
 
 ⋅⋅⋅Should we ignore if a command has more arguments than nessesary, or strinctly prohibit arguments to the amount stated *(usually no arguments if just using simple menu commands)*
 
-⋅⋅⋅#### Arguments
+⋅⋅⋅#### Arguments⋅⋅
 ⋅⋅⋅| Required? | Type | [Supports Placeholders?](Placeholders) |
 | --------- | ---- | ---------------------- |
 | No        | Node | No                     |⋅⋅
