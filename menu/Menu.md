@@ -91,11 +91,12 @@ This can also be a section to state more details
   | ---- | ---------------------- |
   | Node | No                     |
 
-  The type of argument an argument must be to open the menu, these can be placed in unison so a command needs mutliple arguments   
+  The type of argument an argument must be to open the menu.  
+  To add multiple, just seperate them by a space! *(ex: `'Player Integer Offline String'`)*
   
-  **These arguments can be used as placeholders, called by `%argument_<id>[_<placeholder without %'s>]%`, the id is the place the argument is in, and the placeholder is any [placeholder](Placeholders) *if the type is player or offline*.**  
-
-  To add multiple, just seperate them by a space! *(ex: `'player integer offline string'`)*
+  **These arguments can be used as placeholders, called by `%argument_<id>[_<placeholder without %'s>]%`, the id is the position the argument is in, and the placeholder is any [placeholder](Placeholders) *(if the type is `Player`)*.  
+  Arguments can be used as a normal placeholder, the only thing is that they are manipulated by what a player types into chat to open the Menu.  
+  A better example on how to use arguments below**  
 
   **Valid Nodes:**  
   * **`String`**: Anything, argument can be literaly anything but empty
