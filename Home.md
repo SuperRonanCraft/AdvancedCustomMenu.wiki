@@ -14,7 +14,7 @@ This wiki will help you on how to create a menu and adding stuff like items with
   * [Click-Handlers](Click-Handlers)
   * [View-Handlers](View-Handlers)
 
-### More
+## More
   * [Examples](Examples)
     * [Default-Files](Examples#default-files): Default inventory, that the plugin creates on first startup.
     * [Animated Item](Examples#animated-item): Inventory with an animated item.

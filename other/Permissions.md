@@ -1,7 +1,7 @@
-Permissions list for AdvancedCustomMenu+
 
-To allow a player to only open a certain menu, give them `advancedcustommenu.open.<name>`  
-Replace `<name>` with the name of the file of the menu without `.yml`!
+> To allow a player to only open a certain menu, give them `advancedcustommenu.open.<name>`  
+> Replace `<name>` with the name of the file of the menu without `.yml`!
+
 ```yaml
     advancedcustommenu.*:
         children:

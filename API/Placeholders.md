@@ -1,4 +1,4 @@
-The [AdvancedCustomItemAPI](https://www.spigotmc.org/resources/advancedcustomitemapi.49628/) allows for placeholders in almost every text field!
+The [AdvancedCustomItemAPI](https://www.spigotmc.org/resources/advancedcustomitemapi.49628/) allows for placeholders in an item!
 
 ## Summary
   * [Local](#local)
@@ -11,6 +11,7 @@ The [AdvancedCustomItemAPI](https://www.spigotmc.org/resources/advancedcustomite
 Placeholders that can be used inside any text area within the plugin!  
 
 Values:
+  * **`%argument_<id>_<placeholder>%`**: Replaces with the argument position *(id)* and the placeholder with %'s
   * **`%player_name%`**: Replaces with the name of the player
   * **`%player_uuid%`**: Replaces with the players UUID
   * \***`{perm:<PERM>, <PERM2>}`**: If a player has all permission nodes, that line will be shown, opposite action if node begins with a '-'.
@@ -19,7 +20,7 @@ Values:
 ---
 ## Expressions
 
-Placeholders that can be used inside any text area within the plugin! Just start an expression with `<>`  
+Placeholders that can be used inside any text area within the plugin! Just start an expression with `<` and end it with `>`  
 
 Examples:
   * **`<10 + 5>`**: Will return "15.0"
@@ -28,7 +29,8 @@ Examples:
 
 ---
 ## PlaceholderAPI
-  Any [placeholder](https://www.spigotmc.org/wiki/placeholderapi-placeholders/) from [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) *(if installed)*
+
+Any [placeholder](https://www.spigotmc.org/wiki/placeholderapi-placeholders/) from [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) *(if installed)*
 
 ---
 ##### Legend: #####

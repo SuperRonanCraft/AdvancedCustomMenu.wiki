@@ -157,7 +157,7 @@ Set the amount of rows that should be displayed (1 row is 9 slots)
 ## Auto-Close
 | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------------ |
-| No        | Integer | No                     | 0 (disabled) |
+| No        | Integer | No                     | `0` *(disabled)* |
 
 Amount in ticks after being opened should the menu be closed again.  
 A value of 0 disables this feature.  
