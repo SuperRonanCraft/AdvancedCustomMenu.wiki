@@ -92,6 +92,7 @@ This can also be a section to state more details
   | Node | No                     |
 
   The type of argument an argument must be to open the menu, these can be placed in unison so a command needs mutliple arguments   
+  
   **These arguments can be used as placeholders, called by `%argument_<id>[_<placeholder>]%`, the id is the place the argument is in, and the placeholder is any [placeholder](Placeholders) *if the type is player or offline*.**  
 
   To add multiple, just seperate them by a space! *(ex: `'player integer offline string'`)*
