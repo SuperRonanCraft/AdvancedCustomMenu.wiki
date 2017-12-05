@@ -50,17 +50,17 @@ Title:
 
 This can also be a section to state more details
   
-  #### Name
-  | Required? | Type   | [Supports Placeholders?](Placeholders) |
-  | --------- | ------ | ---------------------- |
-  | No        | String | No                     |
+  + #### Name
+  + | Required? | Type   | [Supports Placeholders?](Placeholders) |
+  + | --------- | ------ | ---------------------- |
+  + | No        | String | No                     |
 
-  The command string, use an `;` to add an alias command *(ex: `cmd1; cmd2`)*
+  + The command string, use an `;` to add an alias command *(ex: `cmd1; cmd2`)*
 
-  #### Description
-  | Required? | Type   | [Supports Placeholders?](Placeholders) | Default |
-  | --------- | ------ | ---------------------- | -------- |
-  | No        | String | No                     | `String` |
+  + #### Description
+  + | Required? | Type   | [Supports Placeholders?](Placeholders) | Default |
+  + | --------- | ------ | ---------------------- | -------- |
+  + | No        | String | No                     | `String` |
 
   The description when someone types "/help <menuCommand>"
   
