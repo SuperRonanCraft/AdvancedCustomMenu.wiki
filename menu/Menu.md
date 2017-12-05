@@ -34,10 +34,10 @@ Items:
 This section is for setting the title of the menu.  
 It can be just one string, or a list:
 ```yaml
-# One title
+# Single title
 Title: 'This is one title'
 
-# multiple titles, delayed by the frame-delay
+# Multiple titles, delayed by the frame-delay
 Title:
 - 'Title 1'
 - 'Title 2'
@@ -46,54 +46,57 @@ Title:
 ## Commands
 | Required? | Type   |
 | --------- | ------ |
-| No        | String/Key List |
+| No        | String |
 
+The command string, use an `;` to add an alias command *(ex: `cmd1; cmd2`)* 
 This can also be a section to state more details
   
 * #### Name
-  | Required? | Type   | [Supports Placeholders?](Placeholders) |
-  | --------- | ------ | ---------------------- |
-  | No        | String | No                     |
+  | Type   | [Supports Placeholders?](Placeholders) |
+  | ------ | ---------------------- |
+  | String | No                     |
 
-  The command string, use an `;` to add an alias command *(ex: `cmd1; cmd2`)*  
+  The command to open the menu, use an `;` to add aliases to the command *(ex: `cmd1; cmd2; cmd3`)*  
 
 * #### Description
-  | Required? | Type   | [Supports Placeholders?](Placeholders) | Default |
-  | --------- | ------ | ---------------------- | -------- |
-  | No        | String | No                     | `Opens the <menu> Menu!` |
+  | Type   | [Supports Placeholders?](Placeholders) | Default |
+  | ------ | ---------------------- | -------- |
+  | String | No                     | `Opens the <menu> Menu!` |
 
   The description when someone types `/help <menuCommand>`  
   
 * #### Usage-Help
-  | Required? | Type   | [Supports Placeholders?](Placeholders) | Default |
-  | --------- | ------ | ---------------------- | -------- |
-  | No        | String | No                     | `/<menuCommand> +Arguments` |
+  | Type   | [Supports Placeholders?](Placeholders) | Default |
+  | ------ | ---------------------- | -------- |
+  | String | No                     | `/<menuCommand> [argument]` |
 
   The usage to the command when the someone types `/help <menuCommand>`  
 
 * #### Usage-Command
-  | Required? | Type   | [Supports Placeholders?](Placeholders) | Default |
-  | --------- | ------ | ---------------------- | -------- |
-  | No        | String | No                     | `Usage: /<cmd> [Argument]` |
+  | Type   | [Supports Placeholders?](Placeholders) | Default |
+  | ------ | ---------------------- | -------- |
+  | String | No                     | `Usage: /<cmd> [arguments]` |
 
-  The usage to the command when the command doesn't have enough arguments when someone types `/<menuCommand> [Arguments]`  
+  The usage to the command when the command doesn't have enough arguments when someone types `/<menuCommand> [arguments]`  
 
 * #### Leniant-Args
-  | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
-  | --------- | ------- | ---------------------- | -------- |
-  | No        | Boolean | No                     | `True` |
+  | Type    | [Supports Placeholders?](Placeholders) | Default |
+  | ------- | ---------------------- | -------- |
+  | Boolean | No                     | `True` |
 
   Should we ignore if a command has more arguments than nessesary, or strinctly prohibit arguments to the amount stated *(usually no arguments if just using simple menu commands)*   
 
 * #### Arguments
-  | Required? | Type | [Supports Placeholders?](Placeholders) |
-  | --------- | ---- | ---------------------- |
-  | No        | Node | No                     |
+  | Type | [Supports Placeholders?](Placeholders) |
+  | ---- | ---------------------- |
+  | Node | No                     |
 
   The type of argument an argument must be to open the menu, these can be placed in unison so a command needs mutliple arguments   
-  **These arguments can be used as placeholders, called by `%argument_<id>_<placeholder>%`, the id is the place the argument is in, and the placeholder is any [placeholder](Placeholders)**   
+  **These arguments can be used as placeholders, called by `%argument_<id>[_<placeholder>]%`, the id is the place the argument is in, and the placeholder is any [placeholder](Placeholders)** *if the type is player or offline*.  
 
-  **Valid Types:**  
+  To add multiple, just seperate them by a space! *(ex: `'player integer offline string'`)*
+
+  **Valid Nodes:**  
   * **`String`**: Anything, argument can be literaly anything but empty
   * **`Integer`**: A Number, argument must be a numerical value
   * **`Player`**: A Player, argument must be the name of an online player
@@ -103,21 +106,23 @@ This can also be a section to state more details
   ```yaml
     # Arguments Example
     Commands:
-      Arguments: 'Player Integer'
+      Arguments: 'Player Integer String'
   ```
-  The first argument *(in the example above)* `Player`, can be used to get placeholder pointing to that player with `%argument_0_<Placholder>%`, lets say we want to get the players name, we would do `%argument_0_%player_name%%`  
+  The first argument from the example above `Player`, can be used to get placeholder pointing to that player with `%argument_0_<placeholder>%`, lets say we want to get the players name, we would do `%argument_0_%player_name%%`  
+  The second argument being an integer could be used on purchasing items, or literally anything else, the we we get this integer would be the following: `%argument_1%`
+  The third argument is a string, this can be used for anything, and the way we get this string would be the following: `%argument_2%`
 
 **Example:**
 ```yaml
-# Just Commands
+# Simple Commands
 Commands: 'cmd1; cmd2'
 
-# Detailed Commands
+# Advanced Commands
 Commands:
-  Name: 'cmd1; cmd2' # Anything after 'cmd1' is an alias
+  Name: 'cmd1; cmd2'
   Description: 'Opens the cmd1 menu'
   Usage: '/cmd1 <player> <integer>'
-  Leniant-Args: true'
+  Leniant-Args: true
   Arguments: 'Player Integer'
 ```
 
@@ -157,7 +162,7 @@ Set the amount of rows that should be displayed (1 row is 9 slots)
 ## Auto-Close
 | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------------ |
-| No        | Integer | No                     | `0` *(disabled)* |
+| No        | Integer | No                     | `0` |
 
 Amount in ticks after being opened should the menu be closed again.  
 A value of 0 disables this feature.  
@@ -165,9 +170,9 @@ A value of 0 disables this feature.
 ## Menu-Item
 | Required? | Type    |
 | --------- | ------- |
-| No        | Section |
+| No        | Key Section |
 
-Learn how to create a valid [Menu-Item](Menu-Item)!
+Learn how to create an item to open up a menu with a [Menu-Item](Menu-Item)!
 
 ## Items
 | Required?              | Type        |

@@ -21,9 +21,9 @@ Items:
   * [Points](#points)
 
 ## Permission
-| Required? | Type    | [Supports Placeholders?](Placeholders) |
-| --------- | ------- | ---------------------- |
-| No        | Boolean | No                     |
+| Type    | [Supports Placeholders?](Placeholders) |
+| ------- | ---------------------- |
+| Boolean | No                     |
 
 Set the permission a player must have to see the item.  
 Add a `-` before the permission to show the item if the player does *NOT* have the permission!
