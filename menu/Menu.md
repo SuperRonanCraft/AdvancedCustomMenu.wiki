@@ -51,40 +51,40 @@ Title:
 This can also be a section to state more details
   
 1. #### Name
-| Required? | Type   | [Supports Placeholders?](Placeholders) |
-| --------- | ------ | ---------------------- |
-| No        | String | No                     |
+  | Required? | Type   | [Supports Placeholders?](Placeholders) |
+  | --------- | ------ | ---------------------- |
+  | No        | String | No                     |
 
-The command string, use an `;` to add an alias command *(ex: `cmd1; cmd2`)*  
+  The command string, use an `;` to add an alias command *(ex: `cmd1; cmd2`)*  
 
 2. #### Description
-: | Required? | Type   | [Supports Placeholders?](Placeholders) | Default |
-| --------- | ------ | ---------------------- | -------- |
-| No        | String | No                     | `String` |
+  | Required? | Type   | [Supports Placeholders?](Placeholders) | Default |
+  | --------- | ------ | ---------------------- | -------- |
+  | No        | String | No                     | `String` |
 
-The description when someone types `/help <menuCommand>`  
+  The description when someone types `/help <menuCommand>`  
   
 3. #### Usage
-| Required? | Type   | [Supports Placeholders?](Placeholders) | Default |
-| --------- | ------ | ---------------------- | -------- |
-| No        | String | No                     | `/<cmd> +Arguments` |
+  | Required? | Type   | [Supports Placeholders?](Placeholders) | Default |
+  | --------- | ------ | ---------------------- | -------- |
+  | No        | String | No                     | `/<cmd> +Arguments` |
 
-The usage to the command when the command doesn't have enough arguments or in the help command  
+  The usage to the command when the command doesn't have enough arguments or in the help command  
 
 4. #### Leniant-Args
-: | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
-| --------- | ------- | ---------------------- | -------- |
-| No        | Boolean | No                     | `True` |
+  | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
+  | --------- | ------- | ---------------------- | -------- |
+  | No        | Boolean | No                     | `True` |
 
-Should we ignore if a command has more arguments than nessesary, or strinctly prohibit arguments to the amount stated *(usually no arguments if just using simple menu commands)*   
+  Should we ignore if a command has more arguments than nessesary, or strinctly prohibit arguments to the amount stated *(usually no arguments if just using simple menu commands)*   
 
 5. #### Arguments
-| Required? | Type | [Supports Placeholders?](Placeholders) |
-| --------- | ---- | ---------------------- |
-| No        | Node | No                     |
+  | Required? | Type | [Supports Placeholders?](Placeholders) |
+  | --------- | ---- | ---------------------- |
+  | No        | Node | No                     |
 
-The type of argument an argument must be to open the menu, these can be placed in unison so a command needs mutliple arguments   
-**These arguments can be used as placeholders, called by `%argument_<id>_<placeholder>%`, the id is the place the argument is in, and the placeholder is any [placeholder](Placeholders)**  
+  The type of argument an argument must be to open the menu, these can be placed in unison so a command needs mutliple arguments   
+  **These arguments can be used as placeholders, called by `%argument_<id>_<placeholder>%`, the id is the place the argument is in, and the placeholder is any [placeholder](Placeholders)**  
 
 Example:  
   ```yaml
