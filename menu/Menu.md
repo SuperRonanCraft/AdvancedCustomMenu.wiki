@@ -93,7 +93,7 @@ This can also be a section to state more details
 
   The type of argument an argument must be to open the menu, these can be placed in unison so a command needs mutliple arguments   
   
-  **These arguments can be used as placeholders, called by `%argument_<id>[_<placeholder>]%`, the id is the place the argument is in, and the placeholder is any [placeholder](Placeholders) *if the type is player or offline*.**  
+  **These arguments can be used as placeholders, called by `%argument_<id>[_<placeholder without %'s>]%`, the id is the place the argument is in, and the placeholder is any [placeholder](Placeholders) *if the type is player or offline*.**  
 
   To add multiple, just seperate them by a space! *(ex: `'player integer offline string'`)*
 
@@ -109,7 +109,7 @@ This can also be a section to state more details
     Commands:
       Arguments: 'Player Integer String'
   ```
-  > The first argument from the example above `Player`, can be used to get placeholder pointing to that player with `%argument_0_\<placeholder\>%`, lets say we want to get the players name, we would do `%argument_0_%player_name%%`  
+  > The first argument from the example above `Player`, can be used to get placeholder pointing to that player with `%argument_0_\<placeholder\>%`, lets say we want to get the players name, we would do `%argument_0_player_name%`  
   
   > The second argument being an integer could be used on purchasing items, or literally anything else, the we we get this integer would be the following: `%argument_1%`
   

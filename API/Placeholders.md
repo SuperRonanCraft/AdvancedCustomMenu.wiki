@@ -11,7 +11,7 @@ The [AdvancedCustomItemAPI](https://www.spigotmc.org/resources/advancedcustomite
 Placeholders that can be used inside any text area within the plugin!  
 
 Values:
-  * **`%argument_<id>_<placeholder>%`**: Replaces with the argument position *(id)* and the placeholder with %'s
+  * **`%argument_<id>[_placeholder]%`**: Replaces with the argument given if the menu has [arguments](menu#arguments) 
   * **`%player_name%`**: Replaces with the name of the player
   * **`%player_uuid%`**: Replaces with the players UUID
   * \***`{perm:<PERM>, <PERM2>}`**: If a player has all permission nodes, that line will be shown, opposite action if node begins with a '-'.
