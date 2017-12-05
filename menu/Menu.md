@@ -109,9 +109,11 @@ This can also be a section to state more details
     Commands:
       Arguments: 'Player Integer String'
   ```
-  The first argument from the example above `Player`, can be used to get placeholder pointing to that player with `%argument_0_<placeholder>%`, lets say we want to get the players name, we would do `%argument_0_%player_name%%`  
-  The second argument being an integer could be used on purchasing items, or literally anything else, the we we get this integer would be the following: `%argument_1%`
-  The third argument is a string, this can be used for anything, and the way we get this string would be the following: `%argument_2%`
+  > The first argument from the example above `Player`, can be used to get placeholder pointing to that player with `%argument_0_\<placeholder\>%`, lets say we want to get the players name, we would do `%argument_0_%player_name%%`  
+  
+  > The second argument being an integer could be used on purchasing items, or literally anything else, the we we get this integer would be the following: `%argument_1%`
+  
+  > The third argument is a string, this can be used for anything, and the way we get this string would be the following: `%argument_2%`
 
 **Example:**
 ```yaml
