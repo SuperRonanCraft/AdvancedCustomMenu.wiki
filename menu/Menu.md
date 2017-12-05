@@ -86,7 +86,7 @@ This can also be a section to state more details
   The type of argument an argument must be to open the menu, these can be placed in unison so a command needs mutliple arguments   
   **These arguments can be used as placeholders, called by `%argument_<id>_<placeholder>%`, the id is the place the argument is in, and the placeholder is any [placeholder](Placeholders)**  
 
-Example:  
+  **Example:**  
   ```yaml
     # Arguments Example
     Commands:
@@ -100,7 +100,7 @@ The first argument *Player*, can be used to get placeholder leading that player 
 * **`Player`**: A Player, argument must be a player
 * **`Offline`**: An offline player, argument must be the name of an offline player *(Warning, placeholders will not function)*
 
-Example:
+**Example:**
 ```yaml
 # Just Commands
 Commands: 'cmd1; cmd2'
@@ -160,11 +160,11 @@ A value of 0 disables this feature.
 | --------- | ------- |
 | No        | Section |
 
-Learn how to create a valid Menu-Item [here](Menu-Item)!
+Learn how to create a valid [Menu-Item](Menu-Item)!
 
 ## Items
 | Required?              | Type        |
 | ---------------------- | ----------- |
 | No *(But Recommemded)* | Key Section |
 
-Learn how to create Items [here](Items)!
+Learn how to fill an inventory with [Items](Items)!
