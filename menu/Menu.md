@@ -62,9 +62,9 @@ This can also be a section to state more details
 | --------- | ------ | ---------------------- | -------- |
 | No        | String | No                     | `String` |
 
-: The description when someone types "/help \<menuCommand\>"  
+: The description when someone types `/help <menuCommand>`  
   
-  #### Usage
+:  #### Usage
 : | Required? | Type   | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------ | ---------------------- | -------- |
 | No        | String | No                     | `/<cmd> +Arguments` |
@@ -82,15 +82,16 @@ This can also be a section to state more details
 : | Required? | Type | [Supports Placeholders?](Placeholders) |
 | --------- | ---- | ---------------------- |
 | No        | Node | No                     |
+
 : The type of argument an argument must be to open the menu, these can be placed in unison so a command needs mutliple arguments   
 : **These arguments can be used as placeholders, called by `%argument_<id>_<placeholder>%`, the id is the place the argument is in, and the placeholder is any [placeholder](Placeholders)**  
 
-Example:  
-    ```yaml
-  # Arguments Example
-  Commands:
-    Arguments: 'Player Integer'
-    ```
+: Example:  
+  ```yaml
+    # Arguments Example
+    Commands:
+      Arguments: 'Player Integer'
+  ```
 : The first argument *Player*, can be used to get placeholder leading that player with `%argument_0_%player_name%%`   
 
 **Valid Types:**  
