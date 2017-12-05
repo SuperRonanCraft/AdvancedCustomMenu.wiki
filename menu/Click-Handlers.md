@@ -175,8 +175,11 @@ Set a custom message when the player doesn't have enough points.
 | Float | No                     |
 
 Set a amount of experience that the player needs to pay, to perform the action(s)!  
-You can use normal numbers for experience or add a *L* (example: `10L`) for levels.
+You can use normal numbers for experience or add a *L* (example: `10L`) for levels.  
+
+----
 ***Do Not Use this yet! Highly experimental at the moment! This will output debug messages to the player!***
+----
 
 ---
 ## Experience-Message
