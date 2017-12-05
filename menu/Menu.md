@@ -60,16 +60,23 @@ This can also be a section to state more details
 * #### Description
   | Required? | Type   | [Supports Placeholders?](Placeholders) | Default |
   | --------- | ------ | ---------------------- | -------- |
-  | No        | String | No                     | `String` |
+  | No        | String | No                     | `Opens the <menu> Menu!` |
 
   The description when someone types `/help <menuCommand>`  
   
-* #### Usage
+* #### Usage-Help
   | Required? | Type   | [Supports Placeholders?](Placeholders) | Default |
   | --------- | ------ | ---------------------- | -------- |
-  | No        | String | No                     | `/<cmd> +Arguments` |
+  | No        | String | No                     | `/<menuCommand> +Arguments` |
 
-  The usage to the command when the command doesn't have enough arguments or in the help command  
+  The usage to the command when the someone types `/help <menuCommand>`  
+
+* #### Usage-Command
+  | Required? | Type   | [Supports Placeholders?](Placeholders) | Default |
+  | --------- | ------ | ---------------------- | -------- |
+  | No        | String | No                     | `Usage: /<cmd> [Argument]` |
+
+  The usage to the command when the command doesn't have enough arguments when someone types `/<menuCommand> [Arguments]`  
 
 * #### Leniant-Args
   | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
@@ -84,7 +91,13 @@ This can also be a section to state more details
   | No        | Node | No                     |
 
   The type of argument an argument must be to open the menu, these can be placed in unison so a command needs mutliple arguments   
-  **These arguments can be used as placeholders, called by `%argument_<id>_<placeholder>%`, the id is the place the argument is in, and the placeholder is any [placeholder](Placeholders)**  
+  **These arguments can be used as placeholders, called by `%argument_<id>_<placeholder>%`, the id is the place the argument is in, and the placeholder is any [placeholder](Placeholders)**   
+
+  **Valid Types:**  
+  * **`String`**: Anything, argument can be literaly anything but empty
+  * **`Integer`**: A Number, argument must be a numerical value
+  * **`Player`**: A Player, argument must be the name of an online player
+  * **`Offline`**: Any player, argument must be the name of any player *(Warning, placeholders will not function on offline players)*
 
   **Example:**  
   ```yaml
@@ -92,13 +105,7 @@ This can also be a section to state more details
     Commands:
       Arguments: 'Player Integer'
   ```
-The first argument *Player*, can be used to get placeholder leading that player with `%argument_0_%player_name%%`   
-
-**Valid Types:**  
-* **`String`**: Anything, argument can be literaly anything but empty
-* **`Integer`**: A Number, argument must be a number
-* **`Player`**: A Player, argument must be a player
-* **`Offline`**: An offline player, argument must be the name of an offline player *(Warning, placeholders will not function)*
+  The first argument *(in the example above)* `Player`, can be used to get placeholder pointing to that player with `%argument_0_<Placholder>%`, lets say we want to get the players name, we would do `%argument_0_%player_name%%`  
 
 **Example:**
 ```yaml
@@ -110,7 +117,7 @@ Commands:
   Name: 'cmd1; cmd2' # Anything after 'cmd1' is an alias
   Description: 'Opens the cmd1 menu'
   Usage: '/cmd1 <player> <integer>'
-  Leniant-Args: true # Allow 'Player Integer +Any-String'
+  Leniant-Args: true'
   Arguments: 'Player Integer'
 ```
 
@@ -148,7 +155,7 @@ Set the amount of rows that should be displayed (1 row is 9 slots)
 **Important** A value above 6 will create a bugged texture!
 
 ## Auto-Close
-| Required? | Type    | [Supports Placeholders?](Placeholders) | Default      |
+| Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------------ |
 | No        | Integer | No                     | 0 (disabled) |
 
