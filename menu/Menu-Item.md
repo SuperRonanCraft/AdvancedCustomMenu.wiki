@@ -72,7 +72,7 @@ Lore:
 ## Give-Join
 | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
-| No        | Boolean | No                     | false   |
+| No        | Boolean | No                     | `False`   |
 
 Should the item be given on join? Else the player must obtain the item another way, or set the item to a gineric item.  
 Ex: If the `Item` is set to `wool:1:32`, the player must be holding wool to open the assigned menu.
@@ -81,7 +81,7 @@ Ex: If the `Item` is set to `wool:1:32`, the player must be holding wool to open
 ## Give-Slot
 | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
-| No        | Integer | No                     | 0       |
+| No        | Integer | No                     | `0`       |
 
 The slot in which the item should be placed in the players inventory.  
 If an item is already there, no item will be given. If an item is in the way, that item will be moved.
@@ -90,7 +90,7 @@ If an item is already there, no item will be given. If an item is in the way, th
 ## Give-Delay
 | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
-| No        | Integer | No                     | 0       |
+| No        | Integer | No                     | `0`       |
 
 Sets a delay (in seconds) that the item is given to the player.  
 Usefull for servers, that have starter-kits or a Auth-plugin like AuthMe.
@@ -98,14 +98,14 @@ Usefull for servers, that have starter-kits or a Auth-plugin like AuthMe.
 ---
 ## Permission
 
-  * ### Give
+* #### Give
   | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
   | --------- | ------- | ---------------------- | ------- |
-  | No        | Boolean | No                     | true    |
+  | No        | Boolean | No                     | `True`    |
 
   Should we give the item to the player even if they do not have the permission `advancedcustommenu.open.<menu>`?
 
-  * ### Message
+* #### Message
   | Required? | Type       | [Supports Placeholders?](Placeholders) | Default |
   | --------- | ---------- | ---------------------- | ------- |
   | No        | StringList | Yes                    | [Config](Config) `NoPermission:` |
@@ -117,7 +117,7 @@ Usefull for servers, that have starter-kits or a Auth-plugin like AuthMe.
 ## Item-Move
 | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
-| No        | Boolean | No                     | true    |
+| No        | Boolean | No                     | `True`    |
 
 Should the player be able to *NOT* move the item in their inventory?
 
@@ -125,7 +125,7 @@ Should the player be able to *NOT* move the item in their inventory?
 ## Item-Drop
 | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
-| No        | Boolean | No                     | true    |
+| No        | Boolean | No                     | `True`    |
 
 Should the player *NOT* be able to drop the Item?
 
@@ -133,7 +133,7 @@ Should the player *NOT* be able to drop the Item?
 ## Ignore-Amount
 | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
-| No        | Boolean | No                     | false   |
+| No        | Boolean | No                     | `False`   |
 
 Should we ignore the Amount an item has when checking if the item in an Item-Menu?
 
@@ -141,7 +141,7 @@ Should we ignore the Amount an item has when checking if the item in an Item-Men
 ## Ignore-Durability
 | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
-| No        | Boolean | No                     | false   |
+| No        | Boolean | No                     | `False`   |
 
 Should we ignore the item Durability when checking if the item in an Item-Menu?
 
@@ -149,7 +149,7 @@ Should we ignore the item Durability when checking if the item in an Item-Menu?
 ## Ignore-Meta
 | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
-| No        | Boolean | No                     | false   |
+| No        | Boolean | No                     | `False`   |
 
 Should the plugin ignore the item Meta when checking if the item in an Item-Menu?
 
@@ -208,9 +208,9 @@ The color to give leather armor, tipped arrows or potions, generate color codes 
 Will replace current item (if invalid) with a random valid item  
 Disclaimer: There is *no* way of removing the color indicator, as it is client side!  
 **Valid Entries:**
- - **`<red>, <green>, <blue>`** Each color ranges from 0 to 255
- - **`<raw rgb>`** The raw color value, such as '16711680' for red
- - **`#RRGGBB`** R, G and B range from 0-9 and A-F
+* **`<red>, <green>, <blue>`** Each color ranges from 0 to 255
+* **`<raw rgb>`** The raw color value, such as '16711680' for red
+* **`#RRGGBB`** R, G and B range from 0-9 and A-F
 
 ---
 ## Banner-Pattern
