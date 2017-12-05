@@ -174,8 +174,8 @@ Set a custom message when the player doesn't have enough points.
 | ----- | ---------------------- |
 | Float | No                     |
 
-Set a amount of experience that the player needs to pay, to perform the action(s)!  
-You can use normal numbers for experience or add a *L* (example: `10L`) for levels.  
+~~Set a amount of experience that the player needs to pay, to perform the action(s)!  ~~
+~~You can use normal numbers for experience or add an "L" for levels *(ex: `10L`)*  ~~
 
 ----
 ***Do Not Use this yet! Highly experimental at the moment! This will output debug messages to the player!***
@@ -187,8 +187,10 @@ You can use normal numbers for experience or add a *L* (example: `10L`) for leve
 | ---------- | ---------------------- | ----------- | ------------------------ |
 | StringList | Yes                    | [Experience](#experience) | [Config](Config) `Experience:` |
 
-Set a custom message if the player doesn't have enough experience.  
-`%experience%` will display the experience to pay.
+~~Set a custom message if the player doesn't have enough experience.  ~~
+
+~~**Special Placeholders:**~~
+  * ~~**`%experience%`**: Returns the amount of experience needed~~
 
 ---
 ## Sound
