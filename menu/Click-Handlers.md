@@ -197,11 +197,9 @@ Set a custom message when the player doesn't have enough points.
 | String | No                     |
 
 Plays a sound everytime the item is clicked  
-Format: `<sound>:[volume]:[pitch]`  
-Volume and Pitch are optional
+Format: `<sound>:[volume]:[pitch]`
 
 This can also be a section to indicate advanced sounds
-
 * ### Basic
   Plays a sound everytime the item is clicked
   
@@ -211,7 +209,7 @@ This can also be a section to indicate advanced sounds
 * ### Failed
   Plays a sound if the click-handler failed
 
-Sounds for 1.8 can be found on **[GitHub](https://github.com/Attano/Spigot-1.8/blob/master/org/bukkit/Sound.java)**
+Sounds for 1.8 can be found on **[GitHub](https://github.com/Attano/Spigot-1.8/blob/master/org/bukkit/Sound.java)**  
 1.9+ Sounds can be found on **[Spigot](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)**  
 
 Example:
