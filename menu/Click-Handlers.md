@@ -212,7 +212,7 @@ This can also be a section to indicate advanced sounds
 * ### Failed
   Plays a sound if the click-handler failed
 
-Example:
+**Example:**
 ```yaml
 # Basic Sound
 Sound: 'BLOCK_ANVIL_BREAK:1:1'
