@@ -64,10 +64,10 @@ Choose a click-type, that the player must click on a item, to perform the action
 If this option isn't set, then the plugin will accept all click-types
 
 *These can all be combined using commas *(ex: 'left, right, middle')**  
-Available Nodes:
-* **`left`**: Player must left click
-* **`right`**: Player must right click
-* **`middle`**: Player must middle click
+**Available Nodes:**
+  * **`left`**: Player must left click
+  * **`right`**: Player must right click
+  * **`middle`**: Player must middle click
 
 ---
 ## Shift
