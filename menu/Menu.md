@@ -62,7 +62,7 @@ This can also be a section to state more details
 | --------- | ------ | ---------------------- | -------- |
 | No        | String | No                     | `String` |
 
-⋅⋅⋅The description when someone types "/help <menuCommand>"  
+⋅⋅⋅The description when someone types "/help /<menuCommand/>"  
   
   #### Usage
 | Required? | Type   | [Supports Placeholders?](Placeholders) | Default |
