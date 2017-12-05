@@ -174,6 +174,7 @@ Set a custom message when the player doesn't have enough points.
 
 Set a amount of experience that the player needs to pay, to perform the action(s)!  
 You can use normal numbers for experience or add a *L* (example: `10L`) for levels.
+***Do Not Use this yet! Highly experimental at the moment! This will output debug messages to the player!***
 
 ---
 ## Experience-Message
@@ -191,22 +192,25 @@ Set a custom message if the player doesn't have enough experience.
 | Key list | No                     |
 
 Plays a sound under specific circumstances.  
-Format: `[Sound]:<volume>:<pitch>`
+Format: `<sound>:[volume]:[pitch]`
+Volume and Pitch are optional
 
-Volume and Pitch can be a double (Example: 0.3 or 0.7)
+* ### Basic
+  Plays a sound everytime this item is clicked
+  
+* ### Success
+  Plays a sound if the click-handler passed
 
-1.9+ Sounds can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)!  
-Sounds for 1.8 can be found [here](https://github.com/Attano/Spigot-1.8/blob/master/org/bukkit/Sound.java)!
+* ### Failed
+  Plays a sound if the click-handler failed
 
-There are three different types:
-* **Basic**: Plays the sound on every click
-* **Success**: Plays the sound, if the click-handler was successful
-* **Failed**: Plays the sound, if the click-handler failed
+Sounds for 1.8 can be found on **[GitHub](https://github.com/Attano/Spigot-1.8/blob/master/org/bukkit/Sound.java)**
+1.9+ Sounds can be found on **[Spigot](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)**  
 
-Layout:
+Example:
 ```yaml
 Sounds:
-  Basic: 'BLOCK_ANVIL_BREAK'
-  Success: 'BLOCK_NOTE_BELL'
+  Basic: 'BLOCK_ANVIL_BREAK:1:1'
+  Success: 'BLOCK_NOTE_BELL:0.5'
   Failed: 'BLOCK_STONE_BUTTON_CLICK_ON'
 ```
