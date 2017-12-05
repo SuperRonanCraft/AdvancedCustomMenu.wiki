@@ -86,7 +86,7 @@ This can also be a section to state more details
 ⋅⋅⋅The type of argument an argument must be to open the menu, these can be placed in unison so a command needs mutliple arguments⋅⋅   
 ⋅⋅⋅**These arguments can be used as placeholders, called by `%argument_<id>_<placeholder>%`, the id is the place the argument is in, and the placeholder is any [placeholder](Placeholders)**⋅⋅   
 
-⋅⋅⋅Example:⋅⋅
+⋅⋅⋅Example:  
     ```yaml
   # Arguments Example
   Commands:
@@ -94,11 +94,11 @@ This can also be a section to state more details
     ```
 ⋅⋅⋅The first argument *Player*, can be used to get placeholder leading that player with `%argument_0_%player_name%%`   
 
-⋅⋅⋅**Valid Types:**
-⋅⋅⋅* **`String`**: Anything, argument can be literaly anything but empty
-⋅⋅⋅* **`Integer`**: A Number, argument must be a number
-⋅⋅⋅* **`Player`**: A Player, argument must be a player
-⋅⋅⋅* **`Offline`**: An offline player, argument must be the name of an offline player *(Warning, placeholders will not function)*
+⋅⋅⋅**Valid Types:**  
+* **`String`**: Anything, argument can be literaly anything but empty
+* **`Integer`**: A Number, argument must be a number
+* **`Player`**: A Player, argument must be a player
+* **`Offline`**: An offline player, argument must be the name of an offline player *(Warning, placeholders will not function)*
 
 Example:
 ```yaml
