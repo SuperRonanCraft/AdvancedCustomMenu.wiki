@@ -31,7 +31,7 @@ Items:
   * [Points-Message](#points-message)
   * [Experience](#experience)
   * [Experience-Message](#experience-message)
-  * [Sounds](#sounds)
+  * [Sound](#sound)
 
 ---
 ## Click-Type
@@ -186,14 +186,15 @@ Set a custom message if the player doesn't have enough experience.
 `%experience%` will display the experience to pay.
 
 ---
-## Sounds
-| Type     | [Supports Placeholders?](Placeholders) |
-| -------- | ---------------------- |
-| Key list | No                     |
+## Sound
+| Type   | [Supports Placeholders?](Placeholders) |
+| ------ | ---------------------- |
+| String | No                     |
 
 Plays a sound under specific circumstances.  
 Format: `<sound>:[volume]:[pitch]`
 Volume and Pitch are optional
+This can also be a section
 
 * ### Basic
   Plays a sound everytime this item is clicked
@@ -209,7 +210,11 @@ Sounds for 1.8 can be found on **[GitHub](https://github.com/Attano/Spigot-1.8/b
 
 Example:
 ```yaml
-Sounds:
+# Basic Sound
+Sound: 'BLOCK_ANVIL_BREAK:1:1'
+
+# Advanced Sounds
+Sound:
   Basic: 'BLOCK_ANVIL_BREAK:1:1'
   Success: 'BLOCK_NOTE_BELL:0.5'
   Failed: 'BLOCK_STONE_BUTTON_CLICK_ON'
