@@ -55,46 +55,46 @@ This can also be a section to state more details
 | --------- | ------ | ---------------------- |
 | No        | String | No                     |
 
-⋅⋅⋅The command string, use an `;` to add an alias command *(ex: `cmd1; cmd2`)*  
+:The command string, use an `;` to add an alias command *(ex: `cmd1; cmd2`)*  
 
   #### Description
 | Required? | Type   | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------ | ---------------------- | -------- |
 | No        | String | No                     | `String` |
 
-⋅⋅⋅The description when someone types "/help \<menuCommand\>"  
+:The description when someone types "/help \<menuCommand\>"  
   
   #### Usage
 | Required? | Type   | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------ | ---------------------- | -------- |
 | No        | String | No                     | `/<cmd> +Arguments` |
 
-⋅⋅⋅The usage to the command when the command doesn't have enough arguments or in the help command  
+:The usage to the command when the command doesn't have enough arguments or in the help command  
 
   #### Leniant-Args
 | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | -------- |
 | No        | Boolean | No                     | `True` |
 
-⋅⋅⋅Should we ignore if a command has more arguments than nessesary, or strinctly prohibit arguments to the amount stated *(usually no arguments if just using simple menu commands)*   
+:Should we ignore if a command has more arguments than nessesary, or strinctly prohibit arguments to the amount stated *(usually no arguments if just using simple menu commands)*   
 
   #### Arguments
 | Required? | Type | [Supports Placeholders?](Placeholders) |
 | --------- | ---- | ---------------------- |
 | No        | Node | No                     |
 
-⋅⋅⋅The type of argument an argument must be to open the menu, these can be placed in unison so a command needs mutliple arguments⋅⋅   
-⋅⋅⋅**These arguments can be used as placeholders, called by `%argument_<id>_<placeholder>%`, the id is the place the argument is in, and the placeholder is any [placeholder](Placeholders)**⋅⋅   
+:The type of argument an argument must be to open the menu, these can be placed in unison so a command needs mutliple arguments   
+:**These arguments can be used as placeholders, called by `%argument_<id>_<placeholder>%`, the id is the place the argument is in, and the placeholder is any [placeholder](Placeholders)**  
 
-⋅⋅⋅Example:  
+:Example:  
     ```yaml
   # Arguments Example
   Commands:
     Arguments: 'Player Integer'
     ```
-⋅⋅⋅The first argument *Player*, can be used to get placeholder leading that player with `%argument_0_%player_name%%`   
+:The first argument *Player*, can be used to get placeholder leading that player with `%argument_0_%player_name%%`   
 
-⋅⋅⋅**Valid Types:**  
+:**Valid Types:**  
 * **`String`**: Anything, argument can be literaly anything but empty
 * **`Integer`**: A Number, argument must be a number
 * **`Player`**: A Player, argument must be a player
