@@ -13,6 +13,8 @@ Items:
   * [Slot](#slot)
   * [Frame-Delay](#frame-delay)
   * [Frames](#frames)
+  * [View-Handlers](#view-handlers)
+  * [Click-Handlers](#click-handlers)
 
 ---
 ## Slot
@@ -66,3 +68,19 @@ The amount of ticks to change frames.
 | Yes (Atleast one) | Key List |
 
 Go to the [Frames](Frames) page for more information!
+
+---
+## View-Handlers
+| Required? | Type     |
+| --------- | -------- |
+| No        | Key List |
+
+Go to the [View-Handlers](View-Handlers) page for more information!
+
+---
+## Click-Handlers
+| Required? | Type     |
+| --------- | -------- |
+| No        | Key List |
+
+Go to the [Click-Handlers](Click-Handlers) page for more information!
