@@ -3,7 +3,7 @@
 ```yaml
 Settings:
   ForceUpdateInventories: false # Make inventories update once the item changes, or wait for server 
-  ReloadDelays: true # When reloading, should delays be reset?
+  ReloadDelays: false # When reloading, should delays be reset?
   Disable-Updater: false
   Language-File: 'en.yml'
 
