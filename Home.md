@@ -4,8 +4,8 @@ Welcome to the Officical wiki of **[AdvancedCustomMenu+](https://www.spigotmc.or
 This wiki will help you on how to create a menu and adding stuff like items with different names, lores, enchantments, commands, ect.
 
 ## Getting Started 
-  * [Default Config](Config): All about the config file!
-  * [Languages](Language): Change languages instantly, view the default languages!
+  * [Config Settings](Config): All about the config, and what it does!
+  * [Languages](Language): View the default language files!
   * [Creating a Menu](Menu): Learn how to make an inventory!
     * [Menu-Item](Menu-Item): Create an item to open a menu with!
     * [Items](Items): Learn how to create an item!
