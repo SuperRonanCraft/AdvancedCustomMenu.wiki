@@ -5,10 +5,28 @@
 ```yaml
     advancedcustommenu.*:
         children:
-            advancedcustommenu.reload: true
+            advancedcustommenu.list: true
+            advancedcustommenu.item: true
+            advancedcustommenu.item.other: true
+            advancedcustommenu.open.*: true
             advancedcustommenu.use: true
             advancedcustommenu.updater: true
+            advancedcustommenu.reload: true
+    advancedcustommenu.player:
+        children:
+            advancedcustommenu.list: true
+            advancedcustommenu.item: true
             advancedcustommenu.open.*: true
+            advancedcustommenu.use: true
+    advancedcustommenu.list:
+        description: Permission to list all menus the player has access to
+        default: op
+    advancedcustommenu.item:
+        description: Permission to give self a menus item
+        default: op
+    advancedcustommenu.item.other:
+        description: Permission to give another player a menus item
+        default: op
     advancedcustommenu.open.*:
         description: Permission to open all menus
         default: op
