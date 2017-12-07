@@ -1,7 +1,6 @@
 * [Home](Home)
 ### First steps
 * [Config](Config)
-* [Languages](Language)
 * [Creating a menu](Creating-a-menu)
   * [Menu-Item](Menu-Item)
   * [Items](Items)
@@ -21,3 +20,4 @@
 * [FAQ](FAQ)
 * [Permissions](Permissions)
 * [Placeholders](Placeholders)
+* [Languages Files](https://github.com/SuperRonanCraft/AdvancedCustomMenu/tree/master/files/lang)

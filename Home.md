@@ -5,7 +5,6 @@ This wiki will help you on how to create a menu and adding stuff like items with
 
 ## Getting Started 
   * [Config Settings](Config): All about the config, and what it does!
-  * [Languages](Language): View the default language files!
   * [Creating a Menu](Menu): Learn how to make an inventory!
     * [Menu-Item](Menu-Item): Create an item to open a menu with!
     * [Items](Items): Learn how to create an item!
@@ -24,4 +23,5 @@ This wiki will help you on how to create a menu and adding stuff like items with
     * [Placeholders](Examples#placeholders): Inventory with items, that have placeholders.
   * [FAQ](FAQ): I recommend, to read that page, before making a issue.
   * [Permissions](Permissions): View a list of all permissions!
+  * [Languages Files](https://github.com/SuperRonanCraft/AdvancedCustomMenu/tree/master/files/lang): View the default language files!
   * [Placeholders](Placeholders): View all supported placeholders, even without PlaceholderAPI!
