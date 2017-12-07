@@ -19,7 +19,7 @@ Suggestions:
 
 ## Default **Lang** Folder
 
-  ### en.yml *(English)* ***Default***
+* ### en.yml *(English)* ***Default***
   ```yaml
   Messages:
     Prefix: '&7[&6AdvancedCustomMenu&7]'
