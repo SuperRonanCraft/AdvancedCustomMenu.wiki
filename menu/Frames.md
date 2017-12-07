@@ -21,7 +21,7 @@ Items:
         Enchantments:
         - 'damage_all:1'
 ```
-## Summary
+# Summary
   * [Item](#item)
   * [Lore](#lore)
   * [Enchantments](#enchantments)

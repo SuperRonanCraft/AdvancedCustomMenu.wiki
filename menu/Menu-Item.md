@@ -16,7 +16,7 @@ Menu-Item:
   Ignore-Meta: true
 ```
 ***
-### Summary ###
+# Summary ###
   * [Item](#item)
   * [Name](#name)
   * [Lore](#lore)

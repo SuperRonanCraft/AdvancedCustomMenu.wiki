@@ -1,6 +1,6 @@
 The [AdvancedCustomItemAPI](https://www.spigotmc.org/resources/advancedcustomitemapi.49628/) allows for placeholders in an item!
 
-## Summary
+# Summary
   * [Local](#local)
   * [Expressions](#expressions)
   * [PlaceholderAPI](#placeholderapi)

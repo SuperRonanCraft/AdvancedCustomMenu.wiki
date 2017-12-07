@@ -1,6 +1,7 @@
 * [Home](Home)
 ### First steps
-* [Config.yml](Config)
+* [Config](Config)
+* [Languages](Language)
 * [Creating a menu](Creating-a-menu)
   * [Menu-Item](Menu-Item)
   * [Items](Items)

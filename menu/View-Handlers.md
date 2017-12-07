@@ -15,7 +15,7 @@ Items:
       Points: 25
 ```
 
-## Summary
+# Summary
   * [Permission](#permission)
   * [Price](#price)
   * [Points](#points)

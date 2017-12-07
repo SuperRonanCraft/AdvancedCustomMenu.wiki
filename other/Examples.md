@@ -1,6 +1,6 @@
 Here are some examples of different menus!
 
-## Summary
+# Summary
 * [Default-Files](#default-files)
   * [Example](#example)
   * [Tech](#tech)

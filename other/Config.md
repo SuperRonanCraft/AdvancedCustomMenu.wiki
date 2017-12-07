@@ -1,5 +1,6 @@
-## Default Config File  
+The config can be reloaded real time with `/acm reload`!
 
+# Default Config
 ```yaml
 Settings:
   ForceUpdateInventories: false # Make inventories update once the item changes, or wait for server 
@@ -17,58 +18,33 @@ Suggestions:
   - 'Menu'
 ```
 
-## Default **Lang** Folder
+# Summary
+  * [Settings](#settings)
+  * [Suggestions](#suggestions)
 
-* ### en.yml *(English)* ***Default***
-  ```yaml
-  Messages:
-    Prefix: '&7[&6AdvancedCustomMenu&7]'
-    NoPermission: '%prefix% &cSorry! &fYou do not have permission for this command!'
-    Reload:
-      Message: '%prefix% &aConfig and Messages Reloaded!'
-      Menu: '%prefix% &cWhoops! This menu no longer exists due to a reload!'
-    NotExist: '%prefix% &cThe menu &e%menu%&c does not exist!'
-    Invalid: '%prefix% &cWhoops! &7Invalid argument, try &e/%command% help&7!'
-    Price: '%prefix% &cSorry! &7You must have atleast &f$%price% &7to use this!'
-    Points: '%prefix% &cSorry! &7You must have atleast &f%points% &7to use this!'
-    Experience: '%prefix% &cSorry! &7You must have atleast &f%experience% &7experience levels to use this!'
-    Delay: '%prefix% &cSorry! You must wait atleast {secondsleft} to use this item again!'
-    Item:
-      Success:
-        Self: '%prefix% &7You have been given &a%menu%''s &7menu item!'
-        Other: '%prefix% &7You have given the &a%menu%''s &7menu item to &e%player%&7!'
-      Failed:
-        Already: 
-          Self: '%prefix% &7You already have the &a%menus%''s &7menu item!'
-          Other: '%prefix% &7The player &c%player% &7already has the &a%menus%''s &7menu item!'
-        Full: 
-          Self: '%prefix% &7Seems like you don''t have enough space in your inventory!'
-          Other: '%prefix% &7Seems like the player &c%player% &7doesn''t have enough space in their inventory!'
-        Player:
-          Exist: '%prefix% &7The player &c%player% &7does not exist!'
-          Permission: '%prefix% &7Seems as if the player &c%player% &7does not have permission to open this menu! Thus this item will not be given!'
-        Menu: '%prefix% &7The item for menu &e%menu% &7does not exist!'
-    List:
-      Available: '%prefix% &7Here is a list of all available menus you can open:&f %list% &8Use "/acm open <menu>" to open one!'
-      None: '%prefix% &7Looks like there is no available menus!'
+## Settings
+Basic plugin settings
 
-  Usage:
-    Open: '&cUsage: /%command% open <menu> [arguments]'
-    Item:
-      Self: '&cUsage: /%command% item <menu>'
-      Other: '&7Usage: /%command% item <menu> [player]'
+* ### ForceUpdateInventories
+  Wheather or not to force an update on a player when trying to show a player a new frame.
 
-  Help:
-    Prefix:
-    - '&e&m------&r &6&lAdvancedCustomMenu &8| &7Help &e&m------'
-    Reload: '&7- &6/%command% reload&7: Reloads the config!'
-    Open: '&7- &6/%command% open <menu> [arguments]&7: Opens a specific menu!'
-    Item:
-      Self: '&7- &6/%command% item <menu>&7: Give yourself a menu item!'
-      Other: '&7- &6/%command% item <menu> [arguments]&7: Give yourself or others a menu item!'
-    Suffix:
-    - '&e-------------------------------'
-  ```
+* ### ReloadDelays
+  Should the `delays.properties` file be reset when reloading the plugin with `/acm reload`? And thus resetting all delays for every player ever.
 
-  ### More languages coming soon!
-  If you'd like to add a language file, please make a branch and add to this wiki file!
+* ### Disable-Updater
+  Should the update message be disabled? `True` means it's disabled
+
+* ### Language-File
+  The file name of the language you want to load from the `lang` folder *(ex: `'en.yml'`)*
+
+## Suggestions
+Customizeable suggestion pool for menus that have [arguments](Menu#arguments)
+
+* ### Player
+  The maximum amount of player names to suggest to the player tab-completing a Player argument
+
+* ### Integer
+  A random number from *Zero* to *\<your number\>* to randomly generate when tab-completing an Integer argument
+
+* ### String
+  A list of strings to suggest to the player when attempting to tab-complete a String argument

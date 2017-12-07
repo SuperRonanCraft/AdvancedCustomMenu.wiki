@@ -16,7 +16,7 @@ Items:
         - 'message: &7You clicked me!'
         Close: true
 ```
-## Summary
+# Summary
   * [Commands](#commands)
   * [Click-Type](#click-type)
   * [Shift](#shift)
