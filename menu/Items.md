@@ -6,8 +6,11 @@ Items:
     Slot: 1
     Frame-Delay: 20
     Frames:
-      <UNIQUEID>
-        <See the Frames page for more info>
+      <See the Frames page>
+    View-Handlers:
+      <See View-Handlers page>
+    Click-Handlers:
+      <See Click-Handlers page>
 ```
 # Summary
   * [Slot](#slot)
@@ -29,10 +32,10 @@ You can make a list of values, to fill multiple slots.
 **Available Nodes**:
 * **`Integer`**: Any positive number within the total amount of slots *(starting from 0)*
 * **`Placeholders`**: Any [placeholder](placeholders) that returns a numerical string!
-* **`{fill}`**: Fills up every empty slot in the inventory *(This must be the only slot configured!)*
 * **`{first-empty}`**: The first empty slot as the inventory is filled up chronologicaly
 * **`{random}`**: A random slot, ignoring current items
 * **`{random_<from>_<to>}`**: A random slot within \<from\> and \<to\> *(ex: `{random_10_18}`)*
+* **`{fill}`**: Fills up every empty slot in the inventory *(This must be the only slot configured!)*
 
 **Important!** Use `' '` (Single quotes) when using these nodes!
 Example:
@@ -59,13 +62,13 @@ Slot:
 | --------- | ------- | ---------------------- | ------- |
 | No        | Integer | No                     | 20      |
 
-The amount of ticks to change frames.
+The amount of ticks between frames *(If more than one)*
 
 ---
 ## Frames
-| Required?         | Type     |
-| ----------------- | -------- |
-| Yes (Atleast one) | Key List |
+| Required? | Type     |
+| --------- | -------- |
+| Yes       | Key List |
 
 Go to the [Frames](Frames) page for more information!
 

@@ -1,13 +1,10 @@
-The click-handler lets you add different actions to an item to execute commands/events.
+The click-handler lets you add different actions to an item to execute commands/events.  
+Do you want to make a condition if someone clicks an item with the left button, and another condition with shift + right click, you can do it! Just add multiple conditions, every one is called, and the ones passed will execute the commands!
 
 ## Example:
 ```yaml
 Items:
   <UNIQUEID>:
-    Slot: 0
-    Frames:
-      <UNIQUEID>:
-        Item: 'stone'
     Click-Handlers:
       <UNIQUEID>:
         Click-Type: 'left, right, middle'

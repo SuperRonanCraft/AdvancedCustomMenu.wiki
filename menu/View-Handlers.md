@@ -5,10 +5,6 @@ This is also helpful for creating dynamic items that change if certain requireme
 ```yaml
 Items:
   <UNIQUEID>:
-    Slot: 0
-    Frames:
-      <UNIQUEID>:
-        Item: 'stone'
     View-Handlers:
       Permission: 'example.permission'
       Price: 50

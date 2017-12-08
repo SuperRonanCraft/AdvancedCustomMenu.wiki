@@ -6,15 +6,16 @@ This example here shows a basic menu, with one item:
 Title:
 - '&2Title #1'
 - '&aTitle #2'
+Commands:
+  Name: 'cmd1; cmd2'
 Frame-Delay: 20
 Type: 'chest'
 Rows: 4
-Commands: 'example; ex'
 Auto-Close: 0
 Menu-Item:
-  <Go to the page "Menu-Item">
+  <See Menu-Item page>
 Items:
-  <Go to the page "Items">
+  <See Items page>
 ```
 # Summary
   * [Title](#title)

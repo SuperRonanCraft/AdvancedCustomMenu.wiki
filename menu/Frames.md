@@ -4,7 +4,7 @@ You can animate items (switch between different ones), by making multiple frames
 ## Example
 ```yaml
 Items:
-  <UNIQUEID> # Needs to be unique
+  <UNIQUEID>: # Needs to be unique
     Slot: 0 # 0 = first slot
     Frame-Delay: 20 # 20 ticks = 1 second
     Frames:
