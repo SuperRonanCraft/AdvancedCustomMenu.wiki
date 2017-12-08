@@ -1,7 +1,7 @@
 * [Home](Home)
 ### First steps
 * [Config](Config)
-* [Creating a menu](Creating-a-menu)
+* [Menu](Menu)
   * [Menu-Item](Menu-Item)
   * [Items](Items)
   * [Frames](Frames)
