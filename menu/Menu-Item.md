@@ -188,8 +188,8 @@ To hide multiple flags just use the sum of the flags you want to hide. For examp
 Set the name of whos skin to display on a skull item.
 If this section is filled, the item will be replaced with a Skull.
 
-You can use `%player_name%` to show the head of the player that opens the menu.
-All heads are cached until the server is reloaded/restarted to hold off requests!
+You can use `%player_name%` to show the head of the player that opens the menu.  
+All heads are cached until the server is reloaded/restarted to hold off requests!  
 **Valid Nodes**
   * **`LINK`**: You can state the link to a head texture *(ex: [freshcoal.com](http://heads.freshcoal.com/maincollectionlist.php))*
   * **`PLAYERNAME`**: The name of the player you want to set the head as *(Disclaimer: If the player has never joined, this may take time to load)*
