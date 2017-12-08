@@ -21,23 +21,25 @@ Items:
 
 ---
 ## Slot
-| Required? | Type      | [Supports Placeholders?](Placeholders) | Default           |
-| --------- | --------- | ---------------------- | ----------------- |
-| No        | Int/Node  | Yes *(Numerical)*      | `'{first-empty}'` |
+| Required? | Type           | [Supports Placeholders?](Placeholders) | Default           |
+| --------- | -------------- | ---------------------- | ----------------- |
+| No        | Int/Node List  | Yes *(Numerical)*      | `{first-empty}` |
 
-Set the slot, in which the item should be placed.  
+Set the slot/slots in which the item should be placed.  
 You can make a list of values, to fill multiple slots.
-*All slots can be overriden, as the last item in the file will take over an already filled slot!*
+*All slots can be overriden, as a later item in a menu will take over an already filled slot!*
 
-**Available Nodes**:
-* **`Integer`**: Any positive number within the total amount of slots *(starting from 0)*
-* **`Placeholders`**: Any [placeholder](placeholders) that returns a numerical string!
-* **`{first-empty}`**: The first empty slot as the inventory is filled up chronologicaly
-* **`{random}`**: A random slot, ignoring current items
-* **`{random_<from>_<to>}`**: A random slot within \<from\> and \<to\> *(ex: `{random_10_18}`)*
-* **`{fill}`**: Fills up every empty slot in the inventory *(This must be the only slot configured!)*
+**Valid Nodes**:
+  * **`Integer`**: Any positive number within the total amount of slots *(starting from 0)*
+  * **`Placeholders`**: Any [placeholder](placeholders) that returns a numerical string!
+  * **`{first-empty}`**: The first empty slot in the inventory *(Best used at the end of a menu)*
+  * **`{last-empty}`**: The last empty slot in the inventory *(Best used at the end of a menu)*
+  * **`{random-empty}`**: A random empty slot *(Best used at the end of a menu)*
+  * **`{random}`**: A random slot, ignoring current items
+  * **`{random_<from>_<to>}`**: A random slot within \<from\> and \<to\> *(ex: `{random_10_18}`)*
+  * **`{fill}`**: Fills up every empty slot in the inventory *(This must be the only slot configured!)*
 
-**Important!** Use `' '` (Single quotes) when using these nodes!
+**Important!** Use `' '` (Single quotes) when not using `Integer` nodes!
 Example:
 ```yaml
 # Single slot
@@ -46,8 +48,8 @@ Slot: '{first-empty}'
 # Multiple slots
 Slot:
 - '{first-empty}'
-- '{random}'
-- '21'
+- '{random_0_9}'
+- 21
 
 # Fill all Slots
 Slot: '{fill}'
