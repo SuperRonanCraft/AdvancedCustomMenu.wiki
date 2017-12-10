@@ -10,7 +10,7 @@ The [AdvancedCustomItemAPI](https://www.spigotmc.org/resources/advancedcustomite
 
 Placeholders that can be used inside any text area within the plugin!  
 
-Values:
+**Valid Nodes:**
   * **`%argument_<id>[_placeholder]%`**: Replaces with the argument given if the menu has [arguments](menu#arguments) 
   * **`%player_name%`**: Replaces with the name of the player
   * **`%player_uuid%`**: Replaces with the players UUID
@@ -20,7 +20,7 @@ Values:
 ---
 ## Expressions
 
-Placeholders that can be used inside any text area within the plugin! Just start an expression with `<` and end it with `>`  
+Placeholders that can be used to do math! Just start an expression with `<` and end it with `>`  
 
 Examples:
   * **`<10 + 5>`**: Will return "15.0"
@@ -30,7 +30,13 @@ Examples:
 ---
 ## PlaceholderAPI
 
-Any [placeholder](https://www.spigotmc.org/wiki/placeholderapi-placeholders/) from [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) *(if installed)*
+Placeholders that require [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
+
+**Valid Nodes:**
+  * **`%advancedcustommenu_total%`**: Returns the amount of menus loaded
+  * **`%advancedcustommenu_name%`**: Returns the name of the last menu the player has opened
+  * **`%advancedcustommenu_items%`**: Returns the amount of items in the last menu the player has opened
+  * Any [placeholder](https://www.spigotmc.org/wiki/placeholderapi-placeholders/) from [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
 
 ---
 ##### Legend: #####
