@@ -11,11 +11,19 @@ The [AdvancedCustomItemAPI](https://www.spigotmc.org/resources/advancedcustomite
 Placeholders that can be used inside any text area within the plugin!  
 
 **Valid Nodes:**
-  * **`%argument_<id>[_placeholder]%`**: Replaces with the argument given if the menu has [arguments](menu#arguments) 
+  * **`%argument_<id>%`**: Replaces with the argument given when opening the menu
+  * **`%argument_<id>_<placeholder>%`**: Replaces with the placeholder respecting the player in the argument
+  * **`%argument_<idFrom>-<idTo>%`**: Replaces with with all arguments in the index 
+  * **`%argument_<idFrom>+%`**: Replaces with with all arguments starting from the index 
   * **`%player_name%`**: Replaces with the name of the player
   * **`%player_uuid%`**: Replaces with the players UUID
   * \***`{perm:<PERM>, <PERM2>}`**: If a player has all permission nodes, that line will be shown, opposite action if node begins with a '-'.
   * \***`{cords: x1=<x1> x2=<x2>, y1=<x1> y2=<x2>, z1=<x1> z2=<x2>}`**: If a player is within every coordinate specified, such as `{cords: x1=100 x2=500}`. There MUST be a pair of x's, y's or z's! *(Error log if lines are incorrect)*
+
+**Nodes starting with `argument_`**
+  * *Only function if the menu has [arguments](menu#arguments)*
+  * *`<id>`: Starts from the first argument, deemed `0`*
+  * *`<placeholder>`: Any placeholder from PlaceholderAPI or a local placeholder*
 
 ---
 ## Expressions
