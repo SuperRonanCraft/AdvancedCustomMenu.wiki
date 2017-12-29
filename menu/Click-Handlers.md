@@ -38,7 +38,7 @@ Items:
 
 List of commands that will be performed once a click-handler has passed successfully.
 
-You can use the following formats, to perform different actions:
+**You can use the following formats, to perform different actions:**
   * **`player: <command>`** Runs a command as a player (*Default*)
   * **`console: <command>`** Runs a command as a console
   * **`op: <command>`** Execute a command as an operator
@@ -50,6 +50,17 @@ You can use the following formats, to perform different actions:
   * **`tellraw: <json message>`** Sends a json-message to the player
   * **`tellallraw: <json message>`** Sends a json-message to all players
   * **`banner: <banner-pattern>`** Give a banner with a specified [Banner-Pattern](Frames#banner-pattern)
+
+**Special Placeholders:**
+  * **`{delay:<ticks>}`** Delays the command you are trying to do by the amount of ticks defined! *(Used anywhere in a command)*
+
+**Examples:**
+```yaml
+Commands:
+- 'message: &aWarping to &6Spawn&a in 5 seconds!'
+- 'player: warp spawn {delay: 100}' #Will delay the command by 100 ticks, or 5 seconds!
+- 'message: &aCongratulations %player_name% you have been teleported to &6Spawn! {delay:110}'
+```
 
 ---
 ## Click-Type

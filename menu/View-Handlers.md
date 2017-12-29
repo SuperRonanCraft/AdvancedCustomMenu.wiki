@@ -6,7 +6,11 @@ This is also helpful for creating dynamic items that change if certain requireme
 Items:
   <UNIQUEID>:
     View-Handlers:
-      Permission: 'example.permission'
+      Permission:
+      - 'example.permission'
+      - '-example.permission#2'
+      World: 
+      - 'world_nether'
       Price: 50
       Points: 25
 ```
