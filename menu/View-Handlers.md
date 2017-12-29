@@ -15,14 +15,24 @@ Items:
   * [Permission](#permission)
   * [Price](#price)
   * [Points](#points)
+  * [World](#world)
 
 ## Permission
-| Type    | [Supports Placeholders?](Placeholders) |
-| ------- | ---------------------- |
-| Boolean | No                     |
+| Type       | [Supports Placeholders?](Placeholders) |
+| ---------- | ---------------------- |
+| StringList | Yes                    |
 
-Set the permission a player must have to see the item.  
+Set the permission(s) a player must have to see the item.  
 Add a `-` before the permission to show the item if the player does *NOT* have the permission!
+
+---
+## World
+| Type       | [Supports Placeholders?](Placeholders) |
+| ---------- | ---------------------- | 
+| StringList | Yes                    | 
+
+Set the world the player must be in to see the item.
+Add a `-` before the world name to show the item only in the player is *NOT* in the world!
 
 ---
 ## Price
