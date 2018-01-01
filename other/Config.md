@@ -7,6 +7,7 @@ Settings:
   ReloadDelays: false # When reloading, should delays be reset?
   Disable-Updater: false
   Language-File: 'en.yml'
+  Debug: false # Outputs to console things such as Handler registering, Menu Loading and any errors
 
 # The max amount of suggestions or what to suggest when tab-completing a menu with arguments!
 Suggestions:
@@ -36,6 +37,9 @@ Basic plugin settings
 
 * ### Language-File
   The file name of the language you want to load from the `lang` folder *(ex: `'en.yml'`)*
+
+* ### Debug
+  Output all registered click-handlers from a menu, and any errors as they come out
 
 ## Suggestions
 Customizeable suggestion pool for menus that have [arguments](Menu#arguments)
