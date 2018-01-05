@@ -8,6 +8,14 @@ Title:
 - '&aTitle #2'
 Commands:
   Name: 'cmd1; cmd2'
+  Description: 'Opens the cmd1 menu'
+  Usage: '/cmd1 <player> <integer>'
+  Leniant-Args: true
+  Arguments: 'Player Integer'
+Worlds:
+  Whitelist:
+  - 'world_nether'
+  IsBlacklist: false
 Frame-Delay: 20
 Type: 'chest'
 Rows: 4
@@ -20,12 +28,12 @@ Items:
 # Summary
   * [Title](#title)
   * [Commands](#commands)
+  * [Worlds](#worlds)
   * [Frame-Delay](#frame-delay)
   * [Type](#type)
   * [Rows](#rows)
   * [Auto-Close](#auto-close)
   * [Menu-Item](#menu-item)
-  * [Worlds](#worlds)
   * [Items](#items)
 
 ## Title
@@ -132,6 +140,37 @@ Commands:
   Arguments: 'Player Integer'
 ```
 
+## Worlds
+| Required? | Type    |
+| --------- | ------- |
+| No        | Key Section |
+
+Restrict a menu to certain worlds, or allow only certain worlds!  
+*This will make open commands and tab completion invisible to players*
+
+* #### Whitelist
+  | Type    | [Supports Placeholders?](Placeholders) |
+  | ------- | ---------------------- |
+  | StringList | No                  |
+
+  List all worlds you'd like to restrict a menu to function in
+
+* #### IsBlacklist
+  | Type    | [Supports Placeholders?](Placeholders) | Default |
+  | ------- | ---------------------- | -------- |
+  | Boolean | No                     | `False` |
+
+  Make the world be a blacklist, not allowing those worlds to open the menu
+
+**Example:**
+```yaml
+Worlds:
+  Whitelist:
+  - 'world_nether'
+  - 'world_the_end'
+  IsBlacklist: false
+```
+
 ## Frame-Delay
 | Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
@@ -172,37 +211,6 @@ Set the amount of rows that should be displayed (1 row is 9 slots)
 
 Amount in ticks after being opened should the menu be closed again.  
 A value of 0 disables this feature.  
-
-## Worlds
-| Required? | Type    |
-| --------- | ------- |
-| No        | Key Section |
-
-Restrict a menu to certain worlds, or allow only certain worlds!  
-*This will make open commands and tab completion invisible to players*
-
-* #### Whitelist
-  | Type    | [Supports Placeholders?](Placeholders) |
-  | ------- | ---------------------- |
-  | StringList | No                  |
-
-  List all worlds you'd like to restrict a menu to function in
-
-* #### IsBlacklist
-  | Type    | [Supports Placeholders?](Placeholders) | Default |
-  | ------- | ---------------------- | -------- |
-  | Boolean | No                     | `False` |
-
-  Make the world be a blacklist, not allowing those worlds to open the menu
-
-**Example:**
-```yaml
-Worlds:
-  Whitelist:
-  - 'world_nether'
-  - 'world_the_end'
-  IsBlacklist: false
-```
 
 ## Menu-Item
 | Required? | Type    |
