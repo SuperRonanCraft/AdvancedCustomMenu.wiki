@@ -115,7 +115,8 @@ This can also be a section to state more details
   * **`Offline`**: Any player, argument must be the name of any player *(Warning, placeholders will not function on offline players)*
 
   **Example:**  
-  >```yaml
+  ---
+  ```yaml
     # Arguments Example
     Commands:
       Arguments: 'Player Integer String'
