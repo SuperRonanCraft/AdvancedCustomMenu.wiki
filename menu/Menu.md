@@ -114,8 +114,8 @@ This can also be a section to state more details
   * **`Player`**: A Player, argument must be the name of an online player
   * **`Offline`**: Any player, argument must be the name of any player *(Warning, placeholders will not function on offline players)*
 
-  >**Example:**  
-  ```yaml
+  **Example:**  
+  >```yaml
     # Arguments Example
     Commands:
       Arguments: 'Player Integer String'
