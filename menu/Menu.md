@@ -147,7 +147,7 @@ Commands:
 | No        | Key Section |
 
 Restrict a menu to certain worlds, or allow only certain worlds!  
-*This will make open commands and tab completion invisible to players*
+*This will make open commands and tab completion invisible to players if the menu is not allowed in their world*
 
 * #### Whitelist
   | Type    | [Supports Placeholders?](Placeholders) |
@@ -161,7 +161,7 @@ Restrict a menu to certain worlds, or allow only certain worlds!
   | ------- | ---------------------- | -------- |
   | Boolean | No                     | `False` |
 
-  Make the world be a blacklist, not allowing those worlds to open the menu
+  Make the whitelist be a blacklist, not allowing those worlds to open the menu
 
 **Example:**
 ```yaml
