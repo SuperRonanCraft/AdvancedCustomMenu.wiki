@@ -34,7 +34,7 @@
         description: Permission to use plugin
         default: op
     advancedcustommenu.updater:
-        description: Permission to view update message
+        description: Permission to view update message, and update patches
         default: op
     advancedcustommenu.reload:
         description: Permission to reload plugin
