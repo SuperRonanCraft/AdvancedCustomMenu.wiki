@@ -50,7 +50,7 @@ List of commands that will be performed once a click-handler has passed successf
   * **`tellraw: <json message>`** Sends a json-message to the player
   * **`tellallraw: <json message>`** Sends a json-message to all players
   * **`banner: <banner-pattern>`** Give a banner with a specified [Banner-Pattern](Frames#banner-pattern)  
-  * **`title:`** Display a title message to the player *(Format: '<message> {in:#,out:#,stay:#}' **# = ticks**)* *use `/n` to create a subtitle*  
+  * **`title:`** Display a title message to the player *(Format: '\<message\> {in:#,out:#,stay:#}' **# = ticks**)* *use `/n` to create a subtitle*  
   * **`titleall:`** Display a title message to all online players  
   * ~~**`actionbar:`** Display an action bar message to the player~~ *(In Progress)*  
 
