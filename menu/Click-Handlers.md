@@ -28,6 +28,8 @@ Items:
   * [Points-Message](#points-message)
   * [Experience](#experience)
   * [Experience-Message](#experience-message)
+  * [Item](#item)
+  * [Item-Message](#item-message)
   * [Sound](#sound)
 
 ---
@@ -103,12 +105,23 @@ Choose if the menu should be closed after clicking on the item.
 
 ---
 ## Permission
-| Type   | [Supports Placeholders?](Placeholders) |
-| ------ | ---------------------- |
-| String | Yes                    |
+| Type              | [Supports Placeholders?](Placeholders) |
+| ----------------- | ---------------------- |
+| String/StringList | Yes                    |
 
-Set a permission that the player needs to have to perform the action(s).  
+Set one or more permissions that the player needs to have to perform the action(s).  
 Use a `-` in front to require NOT having the permission *(ex: `-some.permission`)*
+
+**Example:**
+```yaml
+# One Permission
+Permission: 'advancedcustommenu.awesome'
+
+# Multiple
+Permission:
+  - 'advancedcustommenu.awesome'
+  - '-advancedcustommenu.lame'
+```
 
 ---
 ## Permission-Message
@@ -118,21 +131,24 @@ Use a `-` in front to require NOT having the permission *(ex: `-some.permission`
 
 Sends a message if the player doesn't have the required permission.
 
+**Special Placeholders:**
+  * **`%permission%`**: Returns the permission needed
+
 ---
 ## Delay
 | Type    | [Supports Placeholders?](Placeholders) | Default |
 | ------- | ---------------------- | ------- |
 | Integer | No                     | 0       |
 
-Set a delay (cooldown) to be allowed to click the item again.  
-Saves over restarts, reloads and join/leave events.  
-*This section will generate a new file *
+Set a delay (cooldown) to when an item is allowed to be clicked again.  
+*Saves over restarts, reloads and join/leave events.*  
+*This section will generate a new file named "delays.yml"*
 
 ---
 ## Delay-Message
-| Type       | [Supports Placeholders?](Placeholders) | Needs   | Default           |
-| ---------- | ---------------------- | ------- | ----------------- |
-| StringList | Yes                    | [Delay](#delay) | [Config](Config) `Delay:` |
+| Type       | [Supports Placeholders?](Placeholders) | Needs           | Default           |
+| ---------- | -------------------------------------- | --------------- | ----------------- |
+| StringList | Yes                                    | [Delay](#delay) | [Config](Config) `Delay:` |
 
 Set the message when the cooldown is still active.
 
@@ -155,10 +171,10 @@ Set the price that the player needs to pay to perform the action(s).
 | ---------- | ---------------------- | -------- | ------------------------ |
 | StringList | Yes                    | [Price](#price) | [Config](Config) `Price:`|
 
-Set a custom message when the player doesn't have enough money.  
+Set a custom message when the player doesn't have enough currency.  
 
 **Special Placeholders:**
-  * **`%price%`**: Returns the price needed
+  * **`%price%`**: Returns the vault currency needed to purchase
 
 ---
 ## Points
@@ -177,35 +193,52 @@ Set the amount of points that the player needs to pay to perform the action(s).
 Set a custom message when the player doesn't have enough points.
 
 **Special Placeholders:**
-  * **`%points%`**: Returns the amount of points needed
+  * **`%points%`**: Returns the points needed to purchase
 
 ---
 ## Experience
-| Type  | [Supports Placeholders?](Placeholders) |
-| ----- | ---------------------- |
-| Float | No                     |
+| Type    | [Supports Placeholders?](Placeholders) |
+| ------- | ---------------------- |
+| Integer | No                     |
 
-***Do Not Use this yet! Highly experimental at the moment! This will output debug messages to the player!***
-
-~~Set a amount of experience that the player needs to pay, to perform the action(s)!~~  
-~~You can use normal numbers for experience or add an "L" for levels *(ex: `10L`)*~~
+Set a amount of experience levels that the player needs to pay to perform the action(s)!
 
 ---
 ## Experience-Message
-| Type       | [Supports Placeholders?](Placeholders) | Needs       | Default                  |
-| ---------- | ---------------------- | ----------- | ------------------------ |
-| StringList | Yes                    | [Experience](#experience) | [Config](Config) `Experience:` |
+| Type       | [Supports Placeholders?](Placeholders) | Needs       | Default                  | Added |
+| ---------- | ---------------------- | ----------- | ------------------------ | ------- |
+| StringList | Yes                    | [Experience](#experience) | [Config](Config) `Experience:` | `3.4.0` |
 
-~~Set a custom message if the player doesn't have enough experience.~~  
+Set a custom message if the player doesn't have enough experience levels. 
 
-~~**Special Placeholders:**~~
-  * ~~**`%experience%`**: Returns the amount of experience needed~~
+**Special Placeholders:**
+  * **`%experience%`**: Returns the amount of experience levels needed
+
+---
+## Item
+| Type    | [Supports Placeholders?](Placeholders) |
+| ------- | ---------------------- |
+| String  | No                     |
+
+Set a amount of experience levels that the player needs to pay to perform the action(s)!
+
+---
+## Item-Message
+| Type       | [Supports Placeholders?](Placeholders) | Needs       | Default                  | Added |
+| ---------- | ---------------------- | ----------- | ------------------------ | ------------------- |
+| StringList | Yes                    | [Experience](#experience) | [Config](Config) `Experience:` | `3.4.0` |
+
+Set a custom message if the player doesn't have an item or enough of an item. 
+
+**Special Placeholders:**
+  * **`%item%`**: Returns the item type *(ex: `Stone`)*
+  * **`%item-amount%`**: Returns the amount of the item *(ex: `5`)*
 
 ---
 ## Sound
-| Type   | [Supports Placeholders?](Placeholders) |
-| ------ | ---------------------- |
-| String | No                     |
+| Type           | [Supports Placeholders?](Placeholders) |
+| -------------- | ---------------------- |
+| String/Section | No                     |
 
 Plays a sound everytime the item is clicked  
 Format: `<sound>:[volume]:[pitch]`
@@ -234,3 +267,5 @@ Sound:
   Success: 'BLOCK_NOTE_BELL:0.5'
   Failed: 'BLOCK_STONE_BUTTON_CLICK_ON'
 ```
+
+### *Updated to 3.4.0*
