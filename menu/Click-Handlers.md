@@ -197,17 +197,17 @@ Set a custom message when the player doesn't have enough points.
 
 ---
 ## Experience
-| Type    | [Supports Placeholders?](Placeholders) |
-| ------- | ---------------------- |
-| Integer | No                     |
+| Type    | [Supports Placeholders?](Placeholders) | Added |
+| ------- | ---------------------- | --------- |
+| Integer | No                     | `3.4.0`
 
 Set a amount of experience levels that the player needs to pay to perform the action(s)!
 
 ---
 ## Experience-Message
-| Type       | [Supports Placeholders?](Placeholders) | Needs       | Default                  | Added |
-| ---------- | ---------------------- | ----------- | ------------------------ | ------- |
-| StringList | Yes                    | [Experience](#experience) | [Config](Config) `Experience:` | `3.4.0` |
+| Type       | [Supports Placeholders?](Placeholders) | Needs       | Default                  |
+| ---------- | ---------------------- | ----------- | ------------------------ |
+| StringList | Yes                    | [Experience](#experience) | [Config](Config) `Experience:` |
 
 Set a custom message if the player doesn't have enough experience levels. 
 
@@ -216,17 +216,17 @@ Set a custom message if the player doesn't have enough experience levels.
 
 ---
 ## Item
-| Type    | [Supports Placeholders?](Placeholders) |
-| ------- | ---------------------- |
-| String  | No                     |
+| Type    | [Supports Placeholders?](Placeholders) | Added |
+| ------- | ---------------------- | ------- |
+| String  | No                     | `3.4.0` |
 
 Set a amount of experience levels that the player needs to pay to perform the action(s)!
 
 ---
 ## Item-Message
-| Type       | [Supports Placeholders?](Placeholders) | Needs       | Default                  | Added |
-| ---------- | ---------------------- | ----------- | ------------------------ | ------------------- |
-| StringList | Yes                    | [Experience](#experience) | [Config](Config) `Experience:` | `3.4.0` |
+| Type       | [Supports Placeholders?](Placeholders) | Needs       | Default                  |
+| ---------- | ---------------------- | ----------- | ------------------------ | 
+| StringList | Yes                    | [Experience](#experience) | [Config](Config) `Experience:` |
 
 Set a custom message if the player doesn't have an item or enough of an item. 
 
