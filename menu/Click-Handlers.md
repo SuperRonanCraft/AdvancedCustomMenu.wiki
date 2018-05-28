@@ -28,8 +28,8 @@ Items:
   * [Points-Message](#points-message)
   * [Experience](#experience)
   * [Experience-Message](#experience-message)
-  * [Item](#item)
-  * [Item-Message](#item-message)
+  * [Items](#items)
+  * [Items-Message](#items-message)
   * [Sound](#sound)
 
 ---
@@ -215,23 +215,23 @@ Set a custom message if the player doesn't have enough experience levels.
   * **`%experience%`**: Returns the amount of experience levels needed
 
 ---
-## Item
+## Items
 | Type    | [Supports Placeholders?](Placeholders) | Added |
 | ------- | ---------------------- | ------- |
-| String  | No                     | `3.4.0` |
+| String/StringList  | No                     | `3.4.0` |
 
-Set a amount of experience levels that the player needs to pay to perform the action(s)!
+Set the item(s) the player needs to have to perform the action(s)!
 
 ---
-## Item-Message
+## Items-Message
 | Type       | [Supports Placeholders?](Placeholders) | Needs       | Default                  |
 | ---------- | ---------------------- | ----------- | ------------------------ | 
-| StringList | Yes                    | [Experience](#experience) | [Config](Config) `Experience:` |
+| String/StringList | Yes                    | [Experience](#experience) | [Config](Config) `Items:` |
 
-Set a custom message if the player doesn't have an item or enough of an item. 
+Set a custom message if the player doesn't have an item. 
 
 **Special Placeholders:**
-  * **`%item%`**: Returns the item type *(ex: `Stone`)*
+  * **`%item%`**: Returns the first item type the player doesnt have *(ex: `Stone`)*
   * **`%item-amount%`**: Returns the amount of the item *(ex: `5`)*
 
 ---
