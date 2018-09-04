@@ -37,9 +37,9 @@ Items:
   * [Items](#items)
 
 ## Title
-| Required? | Type              | [Supports Placeholders?](Placeholders) |
-| --------- | ----------------- | ---------------------- |
-| Yes       | String/StringList | Yes              |
+| Required? | Type              | [Supports Placeholders?](Placeholders) | Tags |
+| --------- | ----------------- | ---------------------- | ---------- |
+| Yes       | String/StringList | Yes              | `Title`, `Menu-Name`
 
 This section is for setting the title of the menu.  
 It can be just one string, or a list:

@@ -5,8 +5,17 @@ Items:
   <UNIQUEID>:
     Slot: 1
     Frame-Delay: 20
-    Frames:
-      <See the Frames page>
+    Item:
+      - 'wool:1:14'
+      - 'wool:1:1'
+    Name: '&4Red wool with an enchantment'
+    Lore:
+      1:
+        - '&4I am Red!'
+      2:
+        - '&aNow I''m Orange!'
+    Enchantments:
+      - 'damage_all:1'
     View-Handlers:
       <See View-Handlers page>
     Click-Handlers:
@@ -15,7 +24,11 @@ Items:
 # Summary
   * [Slot](#slot)
   * [Frame-Delay](#frame-delay)
-  * [Frames](#frames)
+  * [Item](#item)
+  * [Name](#name)
+  * [Lore](#lore)
+  * [Enchantments](#enchantments)
+  * [Hide-Flags](#hide-flags)
   * [View-Handlers](#view-handlers)
   * [Click-Handlers](#click-handlers)
 
@@ -66,13 +79,59 @@ Slot:
 
 The amount of ticks between frames *(If more than one)*
 
----
-## Frames
-| Required? | Type     |
-| --------- | -------- |
-| Yes       | Key List |
+## Item
+| Required? | Type   | [Supports Placeholders?](Placeholders) | Tags |
+| --------- | ------ | ---------------------- | --- |
+| Yes       | String | Yes                    | `Item`, `Material` |
 
-Go to the [Frames](Frames) page for more information!
+Format: `<itemName/number>:[amount]:[data]`  
+The item `data` and `amount` are optional!  
+You can also use numerical placeholders in Data and Amount.
+
+---
+## Name
+| Required? | Type   | [Supports Placeholders?](Placeholders) |
+| --------- | ------ | ---------------------- |
+| No        | String, StringList, Section | Yes                    |
+
+Set the displayname of the item.  
+
+---
+## Lore
+| Required? | Type       | [Supports Placeholders?](Placeholders) | Animatable |
+| --------- | ---------- | ---------------------- | ---- |
+| No        | StringList | Yes                    | Yes |
+
+Set the lore of the Item.  
+Make sure to surround these with `' '` (single quotes) if using color codes.
+
+---
+## Enchantments
+| Required? | Type       | [Supports Placeholders?](Placeholders) | Animatable |
+| --------- | ---------- | ---------------------- | --- |
+| No        | String, StringList, Section | No   | Yes |
+
+Format: `[enchantment]:<level>`
+
+Valid enchantment names can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html)!  
+(Not all enchantments are available in all Minecraft versions!)
+
+---
+## Hide-Flags
+| Required? | Type    | [Supports Placeholders?](Placeholders) |
+| --------- | ------- | ---------------------- |
+| No        | Integer | No                     |
+
+Set a certain value to hide certain flags.  
+You can use the sum of certain values to hide multiple flags. (ex. `63` to hide all flags or `6` to hide "Enchantments" and "Destroys")
+
+**Entries**:
+  * `1` = Attributes
+  * `2` = Destroys ("Can destroy ..."-text)
+  * `4` = Enchantments
+  * `8` = Placed-On ("Can be placed on ..."-text)
+  * `16` = Potion-Effects
+  * `32` = Unbreakable
 
 ---
 ## View-Handlers
@@ -84,8 +143,8 @@ Go to the [View-Handlers](View-Handlers) page for more information!
 
 ---
 ## Click-Handlers
-| Required? | Type     |
-| --------- | -------- |
-| No        | Key List |
+| Required? | Type     | Tags |
+| --------- | -------- | --- |
+| No        | Key List | `Click-Handlers`, `Commands` |
 
 Go to the [Click-Handlers](Click-Handlers) page for more information!

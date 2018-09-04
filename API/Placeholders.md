@@ -38,7 +38,7 @@ Examples:
 ---
 ## PlaceholderAPI
 
-Placeholders that requires [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
+Placeholders that require [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
 
 **Valid Nodes:**
   * **`%advancedcustommenu_total%`**: Returns the amount of menus a player can access

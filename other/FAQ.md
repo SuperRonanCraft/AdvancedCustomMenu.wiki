@@ -5,12 +5,12 @@ An answer for your problem might be listed below...
 Make sure that you have the latest version and that [AdvancedCustomItemAPI](https://www.spigotmc.org/resources/advancedcustomitemapi.49628/) is installed.  
 This free API is the backbone to creating customized items, make sure to install it!
 
-
 ## An item shows up named "INVALID ITEM"
-This means that the `Item` configured in a frame is an in invalid item.  
-Make sure that the item type configured in available in your minecraft version, or the placeholder retrieved isn't nulled.
+This means that the `Item` configured is an in invalid item (does not exist in your version).  
+Make sure that the item type configured in available in your minecraft version, or the placeholder retrieved isn't nulled.  
+Sometimes minecraft may also name something internally different, such as `Clock` is actually named `Watch`
 
-If an item such as "skull:3" *(which is "skull_item:3")* is returning Bedrock, this means minecraft has a secondary item-name for that item, make sure to look at the valid item names list below.
+If an item such as "skull:1:3" *(which is "skull_item:1:3")* is returning Bedrock, this means minecraft has a secondary item-name for that item, make sure to look at the valid item names list below.
 
 A list of item names/ids can be found on [Spigot](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)!
 
@@ -19,3 +19,33 @@ You are probably using a 1.9+ sound on a 1.8 server *(or visa-versa)*, sound nam
 
 Sounds for 1.8 can be found on **[GitHub](https://github.com/Attano/Spigot-1.8/blob/master/org/bukkit/Sound.java)**  
 Sounds for 1.9+ can be found on **[Spigot](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)**
+
+## What does `Type` mean in the Wiki?
+The meaning of `Type` is actually the way you can format your menu file.
+The different formatting types are listed below:
+
+  #### Section
+  The sub section can be listed out in sections, heres an example.
+  ```
+  [Section]:
+    <UniqueID>: 'Text'
+  ```
+  If the section also supports `StringList`, you can do this
+  ```
+    [Section]:
+      <UniqueID>:
+        - 'Text'
+        - 'Text2'
+   ```
+  #### String
+  The section can be a string
+   ```
+  [Section]: 'Text'
+  ```
+  #### StringList
+    The section can be a string
+     ```
+    [Section]:
+      - 'Text'
+      - 'Text2'
+    ```
