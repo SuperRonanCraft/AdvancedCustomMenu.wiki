@@ -28,13 +28,14 @@ Sounds for 1.9+ can be found on **[Spigot](https://hub.spigotmc.org/javadocs/spi
 The meaning of `Type` is actually the way you can format your menu file.
 The different formatting types are listed below:
 
-  #### Section
+  #### StringSection
   The sub section can be listed out in sections, heres an example.
   ```
   [Section]:
     <UniqueID>: 'Text'
   ```
-  If the section also supports `StringList`, you can do this
+  #### ListSection
+  The sub section can be listed out in sections containing a list, heres an example.
   ```
     [Section]:
       <UniqueID>:

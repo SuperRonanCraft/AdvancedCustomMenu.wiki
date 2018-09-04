@@ -82,7 +82,7 @@ The amount of ticks between frames *(If more than one)*
 ## Item
 | Required? | [Type](FAQ#what-does-type-mean-in-the-wiki) | [Supports Placeholders?](Placeholders) | Tags |
 | --------- | ------ | ---------------------- | --- |
-| Yes       | String | Yes                    | `Item`, `Material` |
+| Yes       | String, StringList, StringSection | Yes                    | `Item`, `Material` |
 
 Format: `<itemName/number>:[amount]:[data]`  
 The item `data` and `amount` are optional!  
@@ -92,7 +92,7 @@ You can also use numerical placeholders in Data and Amount.
 ## Name
 | Required? | [Type](FAQ#what-does-type-mean-in-the-wiki) | [Supports Placeholders?](Placeholders) |
 | --------- | ------ | ---------------------- |
-| No        | String, StringList, Section | Yes                    |
+| No        | String, StringList, StringSection | Yes                    |
 
 Set the displayname of the item.  
 
@@ -100,7 +100,7 @@ Set the displayname of the item.
 ## Lore
 | Required? | [Type](FAQ#what-does-type-mean-in-the-wiki) | [Supports Placeholders?](Placeholders) | Animatable |
 | --------- | ---------- | ---------------------- | ---- |
-| No        | StringList | Yes                    | Yes |
+| No        | String, StringList, ListSection | Yes                    | Yes |
 
 Set the lore of the Item.  
 Make sure to surround these with `' '` (single quotes) if using color codes.
@@ -109,7 +109,7 @@ Make sure to surround these with `' '` (single quotes) if using color codes.
 ## Enchantments
 | Required? | [Type](FAQ#what-does-type-mean-in-the-wiki) | [Supports Placeholders?](Placeholders) | Animatable |
 | --------- | ---------- | ---------------------- | --- |
-| No        | String, StringList, Section | No   | Yes |
+| No        | String, StringList, StringSection | No   | Yes |
 
 Format: `[enchantment]:<level>`
 
