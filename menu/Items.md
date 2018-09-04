@@ -34,9 +34,9 @@ Items:
 
 ---
 ## Slot
-| Required? | Type           | [Supports Placeholders?](Placeholders) | Default           |
+| Required? | [Type](FAQ#what-does-type-mean-in-the-wiki) | [Supports Placeholders?](Placeholders) | Default |
 | --------- | -------------- | ---------------------- | ----------------- |
-| No        | Int/Node List  | Yes *(Numerical)*      | `{first-empty}` |
+| No       | Node, Int, NodeList, IntList  | Yes *(Numerical)*      | `{first-empty}` |
 
 Set the slot/slots in which the item should be placed.  
 You can make a list of values, to fill multiple slots.
@@ -73,14 +73,14 @@ Slot:
 
 ---
 ## Frame-Delay
-| Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
+| Required? | [Type](FAQ#what-does-type-mean-in-the-wiki) | [Supports Placeholders?](Placeholders) | Default |
 | --------- | ------- | ---------------------- | ------- |
 | No        | Integer | No                     | 20      |
 
 The amount of ticks between frames *(If more than one)*
 
 ## Item
-| Required? | Type   | [Supports Placeholders?](Placeholders) | Tags |
+| Required? | [Type](FAQ#what-does-type-mean-in-the-wiki) | [Supports Placeholders?](Placeholders) | Tags |
 | --------- | ------ | ---------------------- | --- |
 | Yes       | String | Yes                    | `Item`, `Material` |
 
@@ -90,7 +90,7 @@ You can also use numerical placeholders in Data and Amount.
 
 ---
 ## Name
-| Required? | Type   | [Supports Placeholders?](Placeholders) |
+| Required? | [Type](FAQ#what-does-type-mean-in-the-wiki) | [Supports Placeholders?](Placeholders) |
 | --------- | ------ | ---------------------- |
 | No        | String, StringList, Section | Yes                    |
 
@@ -98,7 +98,7 @@ Set the displayname of the item.
 
 ---
 ## Lore
-| Required? | Type       | [Supports Placeholders?](Placeholders) | Animatable |
+| Required? | [Type](FAQ#what-does-type-mean-in-the-wiki) | [Supports Placeholders?](Placeholders) | Animatable |
 | --------- | ---------- | ---------------------- | ---- |
 | No        | StringList | Yes                    | Yes |
 
@@ -107,7 +107,7 @@ Make sure to surround these with `' '` (single quotes) if using color codes.
 
 ---
 ## Enchantments
-| Required? | Type       | [Supports Placeholders?](Placeholders) | Animatable |
+| Required? | [Type](FAQ#what-does-type-mean-in-the-wiki) | [Supports Placeholders?](Placeholders) | Animatable |
 | --------- | ---------- | ---------------------- | --- |
 | No        | String, StringList, Section | No   | Yes |
 
@@ -118,7 +118,7 @@ Valid enchantment names can be found [here](https://hub.spigotmc.org/javadocs/sp
 
 ---
 ## Hide-Flags
-| Required? | Type    | [Supports Placeholders?](Placeholders) |
+| Required? | [Type](FAQ#what-does-type-mean-in-the-wiki) | [Supports Placeholders?](Placeholders) |
 | --------- | ------- | ---------------------- |
 | No        | Integer | No                     |
 
@@ -135,7 +135,7 @@ You can use the sum of certain values to hide multiple flags. (ex. `63` to hide 
 
 ---
 ## View-Handlers
-| Required? | Type     |
+| Required? | [Type](FAQ#what-does-type-mean-in-the-wiki) |
 | --------- | -------- |
 | No        | Key List |
 
@@ -143,7 +143,7 @@ Go to the [View-Handlers](View-Handlers) page for more information!
 
 ---
 ## Click-Handlers
-| Required? | Type     | Tags |
+| Required? | [Type](FAQ#what-does-type-mean-in-the-wiki) | Tags |
 | --------- | -------- | --- |
 | No        | Key List | `Click-Handlers`, `Commands` |
 
