@@ -21,7 +21,7 @@ Placeholders that can be used inside any text area within the plugin!
   * \***`{cords: x1=<x1> x2=<x2>, y1=<x1> y2=<x2>, z1=<x1> z2=<x2>}`**: If a player is within every coordinate specified, such as `{cords: x1=100 x2=500}`. There MUST be a pair of x's, y's or z's! *(Error log if lines are incorrect)*
 
 **Nodes starting with `argument_`**
-  * *Only function if the menu has [arguments](menu#arguments)*
+  * *Only function if the menu has [arguments](Menu#arguments)*
   * *`<id>`: Starts from the first argument, deemed `0`*
   * *`<placeholder>`: Any placeholder from PlaceholderAPI or a local placeholder*
 
@@ -38,10 +38,11 @@ Examples:
 ---
 ## PlaceholderAPI
 
-Placeholders that require [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
+Placeholders that requires [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
 
 **Valid Nodes:**
-  * **`%advancedcustommenu_total%`**: Returns the amount of menus loaded
+  * **`%advancedcustommenu_total%`**: Returns the amount of menus a player can access
+  * **`%advancedcustommenu_total_all%`**: Returns the amount of menus loaded
   * **`%advancedcustommenu_name%`**: Returns the name of the last menu the player has opened
   * **`%advancedcustommenu_items%`**: Returns the amount of items in the last menu the player has opened
   * Any [placeholder](https://www.spigotmc.org/wiki/placeholderapi-placeholders/) from [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
