@@ -29,6 +29,11 @@ Items:
   * [Lore](#lore)
   * [Enchantments](#enchantments)
   * [Hide-Flags](#hide-flags)
+  * [Skull-Owner](#skull-owner)
+  * [Egg-Type](#egg-type)
+  * [Color](#color)
+  * [Banner-Pattern](#banner-pattern)
+  * [Hide-Flags](#hide-flags)
   * [View-Handlers](#view-handlers)
   * [Click-Handlers](#click-handlers)
 
