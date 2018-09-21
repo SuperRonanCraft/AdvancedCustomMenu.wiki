@@ -30,6 +30,7 @@ Items:
   * [Experience-Message](#experience-message)
   * [Items](#items)
   * [Items-Message](#items-message)
+  * [Items-Take](#items-take)
   * [Give](#give)
   * [Give-Message](#give-message)
   * [Sound](#sound)
