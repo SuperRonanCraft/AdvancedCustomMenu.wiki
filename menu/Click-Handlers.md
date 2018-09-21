@@ -237,6 +237,14 @@ Set a custom message if the player doesn't have an item.
   * **`%item-amount%`**: Returns the amount of the item *(ex: `5`)*
 
 ---
+## Items-Take
+| Type       | [Supports Placeholders?](Placeholders) | Needs       | Default                  |
+| ---------- | ---------------------- | ----------- | ------------------------ |
+| Boolean | No                    | [Items](#items) | `False` |
+
+Set whether or not to take the required item(s).
+
+---
 ## Give
 | Type    | [Supports Placeholders?](Placeholders) | Added |
 | ------- | ---------------------- | ------- |
