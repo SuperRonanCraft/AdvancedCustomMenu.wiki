@@ -30,6 +30,8 @@ Items:
   * [Experience-Message](#experience-message)
   * [Items](#items)
   * [Items-Message](#items-message)
+  * [Give](#give)
+  * [Give-Message](#give-message)
   * [Sound](#sound)
 
 ---
@@ -127,7 +129,7 @@ Permission:
 ## Permission-Message
 | Type       | [Supports Placeholders?](Placeholders) | Needs        | Default           |
 | ---------- | ---------------------- | ------------ | ----------------- |
-| StringList | Yes                    | [Permission](#permission) | [Config](Config) `No-Permission:` |
+| StringList | Yes                    | [Permission](#permission) | Language `No-Permission:` |
 
 Sends a message if the player doesn't have the required permission.
 
@@ -148,7 +150,7 @@ Set a delay (cooldown) to when an item is allowed to be clicked again.
 ## Delay-Message
 | Type       | [Supports Placeholders?](Placeholders) | Needs           | Default           |
 | ---------- | -------------------------------------- | --------------- | ----------------- |
-| StringList | Yes                                    | [Delay](#delay) | [Config](Config) `Delay:` |
+| StringList | Yes                                    | [Delay](#delay) | Language `Delay:` |
 
 Set the message when the cooldown is still active.
 
@@ -169,7 +171,7 @@ Set the price that the player needs to pay to perform the action(s).
 ## Price-Message
 | Type       | [Supports Placeholders?](Placeholders) | Needs    | Default                  |
 | ---------- | ---------------------- | -------- | ------------------------ |
-| StringList | Yes                    | [Price](#price) | [Config](Config) `Price:`|
+| StringList | Yes                    | [Price](#price) | Language `Price:`|
 
 Set a custom message when the player doesn't have enough currency.  
 
@@ -188,7 +190,7 @@ Set the amount of points that the player needs to pay to perform the action(s).
 ## Points-Message
 | Type       | [Supports Placeholders?](Placeholders) | Needs       | Default                  |
 | ---------- | ---------------------- | ----------- | ------------------------ |
-| StringList | Yes                    | [Points](#points) | [Config](Config) `Points:` |
+| StringList | Yes                    | [Points](#points) | Language `Points:` |
 
 Set a custom message when the player doesn't have enough points.
 
@@ -207,7 +209,7 @@ Set a amount of experience levels that the player needs to pay to perform the ac
 ## Experience-Message
 | Type       | [Supports Placeholders?](Placeholders) | Needs       | Default                  |
 | ---------- | ---------------------- | ----------- | ------------------------ |
-| StringList | Yes                    | [Experience](#experience) | [Config](Config) `Experience:` |
+| StringList | Yes                    | [Experience](#experience) | Language `Experience:` |
 
 Set a custom message if the player doesn't have enough experience levels. 
 
@@ -226,13 +228,29 @@ Set the item(s) the player needs to have to perform the action(s)!
 ## Items-Message
 | Type       | [Supports Placeholders?](Placeholders) | Needs       | Default                  |
 | ---------- | ---------------------- | ----------- | ------------------------ | 
-| String/StringList | Yes                    | [Experience](#experience) | [Config](Config) `Items:` |
+| String/StringList | Yes                    | [Items](#items) | Config `Items:` |
 
 Set a custom message if the player doesn't have an item. 
 
 **Special Placeholders:**
   * **`%item%`**: Returns the first item type the player doesnt have *(ex: `Stone`)*
   * **`%item-amount%`**: Returns the amount of the item *(ex: `5`)*
+
+---
+## Give
+| Type    | [Supports Placeholders?](Placeholders) | Added |
+| ------- | ---------------------- | ------- |
+| String/StringList  | No                     | `4.1.0` |
+
+Set the item(s) to SAFELY give a player, if not enough space it will not perform the action(s)!
+
+---
+## Give-Message
+| Type       | [Supports Placeholders?](Placeholders) | Needs       | Default                  |
+| ---------- | ---------------------- | ----------- | ------------------------ |
+| String/StringList | Yes                    | [Give](#give) | Language `Give:` |
+
+Set a custom message if the player doesn't have enough space in their inventory.
 
 ---
 ## Sound
