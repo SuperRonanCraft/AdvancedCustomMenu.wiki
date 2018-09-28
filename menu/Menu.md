@@ -189,11 +189,21 @@ Sets the type of inventory to display.
 The default is "Chest", if none is specified.
 
 **Valid types:**
-* **`Chest`** See [Rows](Creating-a-menu#rows) to change the size *(max of 63 visually)*
-* **`Dispenser`**' Create a dispenser-inventory *(9 slots)*
-* **`Dropper`** Create a dropper-inventory *(9 slots)*
-* **`Hopper`** Create a hopper-inventory *(5 slots)*
-* And... any other inventory types on the [Spigot](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryType.html) api. **Warning** *not all types are supported!*
+* **`Chest`** See [Rows](Creating-a-menu#rows) to change the size ***(Max of 6 recommended)***
+* **`Player`** Creates a chest inv, but always 4 rows *(36 slots)*
+* **`Ender_Chest`** Creates an ender chest inv, locked at 3 rows *(27 slots)*
+* **`Shulker_Box`** Creates a shulker box inv, locked at 3 rows *(27 slots)*
+* **`Dispenser`** Create a dispenser inventory *(9 slots)*
+* **`Dropper`** Create a dropper inventory *(9 slots)*
+* **`Hopper`** Create a hopper inventory *(5 slots)*
+* **`Brewing`** Create a brewing stand inventory *(5 slots)*
+* **`Workbench`** Create a crafting inventory *(10 slots)* ***(Not recommended for 1.13 users)***
+* **`Beacon`** Create a beacon inventory *(1 slot)* ***(Issue: Drops item when closing inventory)***
+* And... any other inventory types on the [Spigot](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryType.html) api. **Warning** *not all types are supported!*  
+
+Invalid types are `Creative`, `Crafting` and `Merchant` as they are client-side.
+
+Buggy types are `Beacon`, `Enchanting` and `Workbench`
 
 ## Rows
 | Required? | Type    | [Supports Placeholders?](Placeholders) |
