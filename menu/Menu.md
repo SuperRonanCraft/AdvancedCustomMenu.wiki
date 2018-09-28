@@ -189,7 +189,7 @@ Sets the type of inventory to display.
 The default is "Chest", if none is specified.
 
 **Valid types:**
-* **`Chest`** See [Rows](Creating-a-menu#rows) to change the size ***(9 - 54 slots)***
+* **`Chest`** See [Rows](Creating-a-menu#rows) to change the size *(9 - 54 slots)*
 * **`Player`** Creates a chest inv, but always 4 rows *(36 slots)*
 * **`Ender_Chest`** Creates an ender chest inv, locked at 3 rows *(27 slots)*
 * **`Shulker_Box`** Creates a shulker box inv, locked at 3 rows *(27 slots)*
