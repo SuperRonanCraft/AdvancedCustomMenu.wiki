@@ -203,7 +203,7 @@ The default is "Chest", if none is specified.
 
 Invalid types are `Creative`, `Crafting` and `Merchant` as they are client-side.
 
-Buggy types are `Beacon`, `Enchanting` and `Workbench`
+Buggy types are `Beacon`, `Enchanting`, `Workbench` and `Anvil`
 
 ## Rows
 | Required? | Type    | [Supports Placeholders?](Placeholders) |
