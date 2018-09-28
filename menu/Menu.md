@@ -199,7 +199,7 @@ The default is "Chest", if none is specified.
 * **`Brewing`** Create a brewing stand inventory *(5 slots)*
 * **`Workbench`** Create a crafting inventory *(10 slots)* ***(Not recommended for 1.13 users)***
 * **`Beacon`** Create a beacon inventory *(1 slot)* ***(Issue: Drops item when closing inventory)***
-* And... any other inventory types on the [Spigot](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryType.html) api. **Warning** *not all types are supported!*  
+* View any other inventory types on the [Spigot](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryType.html) api. ***(Not all types are supported!)***  
 
 Invalid types are `Creative`, `Crafting` and `Merchant` as they are client-side.
 
