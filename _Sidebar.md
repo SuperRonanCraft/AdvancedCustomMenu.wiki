@@ -1,10 +1,10 @@
 * [Home](Home)
-### First steps
+### Getting Started
 * [Config](Config)
 * [Menu](Menu)
   * [Menu-Item](Menu-Item)
   * [Items](Items)
-  * [Frames](Frames)
+  * [Frames (Depricated)](Frames)
 
 ### Advanced Setup
 * [Click-Handlers](Click-Handlers)
