@@ -1,4 +1,4 @@
-Welcome to the Officical wiki of **[AdvancedCustomMenu+](https://www.spigotmc.org/resources/advancedcustommenu.47945/)**!  
+Welcome to the Official wiki of **[AdvancedCustomMenu+](https://www.spigotmc.org/resources/advancedcustommenu.47945/)**!  
 *Huge thanks to Andre_601 for the help on this wiki!*
 
 This wiki will help you on how to create a menu and adding stuff like items with different names, lores, enchantments, commands, ect.
