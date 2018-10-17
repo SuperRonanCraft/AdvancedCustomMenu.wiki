@@ -24,3 +24,8 @@ This wiki will help you on how to create a menu and adding stuff like items with
   * [Permissions](Permissions): View a list of all permissions!
   * [Languages Files](https://github.com/SuperRonanCraft/AdvancedCustomMenu/tree/master/files/lang): View the default language files!
   * [Placeholders](Placeholders): View all supported placeholders, even without PlaceholderAPI!
+
+<p align="center">
+  <b>Chat with us on Discord</b><br/>
+  <a href="https://discord.gg/011FSqSDe1KB4C1hX"><img src="https://img.shields.io/discord/182633513474850818.svg" alt="Discord" /></a>
+</p>
