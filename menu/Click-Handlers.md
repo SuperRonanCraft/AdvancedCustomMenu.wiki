@@ -34,6 +34,7 @@ Items:
   * [Give](#give)
   * [Give-Message](#give-message)
   * [Sound](#sound)
+  * [Arguments](#arguments)
 
 ---
 ## Commands
@@ -295,4 +296,49 @@ Sound:
   Failed: 'BLOCK_STONE_BUTTON_CLICK_ON'
 ```
 
-### *Updated to 3.4.0*
+---
+## Arguments
+| Type |
+| ---- |
+| Key Section |
+
+Set a list of requirements that need to happen to have the click-handler pass.
+
+* ### Type  
+  | Type | [Supports Placeholders?](Placeholders) |
+  | ---- | --- |
+  | Node | No |
+  
+  The condition type we want to check for.
+  
+  **Valid Nodes:**
+    * **`equal`** check if input and output are equal to each other
+      * Integer, String
+    * **`equalignorecase`** will not close the menu
+      * Integer, String
+    * **`greater`** will compare `[Input] > [Output]` 
+      * Integer
+
+* ### Input
+  | Required? | Type | [Supports Placeholders?](Placeholders) |
+  | ---- | ---- | --- |
+  | No        | Object | Yes |
+  
+  The input we will provide to the condition.
+  
+* ### Output
+  | Required? | Type | [Supports Placeholders?](Placeholders) |
+  | ---- | ---- | --- |
+  | No        | Object | Yes |
+
+  The outcome we want to have/compare when checking the condition.
+
+* ### Commands
+  | Required? | Type   |
+  | --------- | ------ |
+  | No        | StringList |
+
+  List of commands that will be performed if the argument did NOT pass
+  List of available commands are [here](#commands)
+
+### *Updated to 4.2.0*
