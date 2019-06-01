@@ -117,7 +117,7 @@ This can also be a section to state more details
   **Example:**  
   ---
   ```yaml
-    # Arguments Example
+    Arguments.md
     Commands:
       Arguments: 'Player Integer String'
   ```

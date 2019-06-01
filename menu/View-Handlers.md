@@ -13,6 +13,7 @@ Items:
       - 'world_nether'
       Price: 50
       Points: 25
+      Arguments: []
 ```
 
 # Summary
@@ -20,6 +21,7 @@ Items:
   * [Price](#price)
   * [Points](#points)
   * [World](#world)
+  * [Arguments](#arguments)
 
 ## Permission
 | Type       | [Supports Placeholders?](Placeholders) |
@@ -53,3 +55,11 @@ Set the amount of currency the player needs to *have* to see the item. *(Does no
 | Integer | Yes                    | [PlayerPoints](https://dev.bukkit.org/projects/playerpoints) |
 
 Set a amount of points the player needs to have to see the item. *(Does not take/remove points)*
+
+---
+## Arguments
+| Type | Added |
+| ---- | ---- |
+| Key Section | *4.2.0* |
+
+Learn how to check for conditions being met with [Arguments](Arguments)!
