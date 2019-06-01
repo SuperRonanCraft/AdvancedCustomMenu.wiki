@@ -21,3 +21,4 @@
 * [Permissions](Permissions)
 * [Placeholders](Placeholders)
 * [Languages Files](https://github.com/SuperRonanCraft/AdvancedCustomMenu/tree/master/files/lang)
+* [Arguments](Arguments)

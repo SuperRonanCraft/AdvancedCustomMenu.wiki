@@ -24,3 +24,4 @@ This wiki will help you on how to create a menu and adding stuff like items with
   * [Permissions](Permissions): View a list of all permissions!
   * [Languages Files](https://github.com/SuperRonanCraft/AdvancedCustomMenu/tree/master/files/lang): View the default language files!
   * [Placeholders](Placeholders): View all supported placeholders, even without PlaceholderAPI!
+  * ***- New -*** [Arguments](Arguments): View how to create custom conditions for view/click handlers!
