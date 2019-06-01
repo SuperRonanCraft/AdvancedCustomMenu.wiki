@@ -119,7 +119,7 @@ Usefull for servers, that have starter-kits or a Auth-plugin like AuthMe.
 | --------- | ------- | ---------------------- | ------- |
 | No        | Boolean | No                     | `True`    |
 
-Should the player be able to *NOT* move the item in their inventory?
+Should the player be able to move the item in their inventory?
 
 ---
 ## Item-Drop
@@ -127,7 +127,7 @@ Should the player be able to *NOT* move the item in their inventory?
 | --------- | ------- | ---------------------- | ------- |
 | No        | Boolean | No                     | `True`    |
 
-Should the player *NOT* be able to drop the Item?
+Should the player be able to drop the Item?
 
 ---
 ## Ignore-Amount

@@ -20,7 +20,7 @@ Arguments:
     Input: '%vault_eco_balance%'
     Output: 100
     Commands:
-    - 'message: &7Whoops! Seems like ur rich enough!'
+    - 'message: &7Whoops! Seems like ur not rich enough!'
 ```
 # Summary
   * [Type](#type)
