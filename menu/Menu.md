@@ -129,10 +129,10 @@ This can also be a section to state more details
 
 **Example:**
 ```yaml
-commands
+#Simple commands
 Commands: 'cmd1; cmd2'
 
-commands
+#Advanced commands
 Commands:
   Name: 'cmd1; cmd2'
   Description: 'Opens the cmd1 menu'
