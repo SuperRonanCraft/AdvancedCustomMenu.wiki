@@ -39,7 +39,7 @@ Here are some examples of different menus!
           - '&7This is the second frame!'
       Click-Handlers:
         1:
-          Click-Type: 'left'## If disabled, click-type is ignored
+          Click-Type: 'left'menus
           Shift: false ## If disabled, shift is ignored
           Commands:
           - 'broadcast &a%player_name% &cis a savage&f!'
