@@ -93,8 +93,8 @@ Format: `<itemName/number>:[amount]:[data]`
 The item `data` and `amount` are optional!  
 You can also use numerical placeholders in Data and Amount.  
 
-1.8 Items can be found [here](https://github.com/zJar84/PotPvP/wiki/Items-ID-List#id-list)  
-All other version items can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
+***1.8*** *items can be found [here](https://github.com/zJar84/PotPvP/wiki/Items-ID-List#id-list)*  
+***1.9+*** *items can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)*
 
 ---
 ## Name
