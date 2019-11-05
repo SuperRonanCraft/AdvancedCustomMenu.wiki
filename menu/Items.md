@@ -91,7 +91,10 @@ The amount of ticks between frames *(If more than one)*
 
 Format: `<itemName/number>:[amount]:[data]`  
 The item `data` and `amount` are optional!  
-You can also use numerical placeholders in Data and Amount.
+You can also use numerical placeholders in Data and Amount.  
+
+1.8 Items can be found [here](https://github.com/zJar84/PotPvP/wiki/Items-ID-List#id-list)  
+All other version items can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 
 ---
 ## Name
