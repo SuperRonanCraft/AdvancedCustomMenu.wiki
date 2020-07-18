@@ -137,7 +137,7 @@ You can use `%player_name%` to show the head of the player that opens the menu.
 All heads are cached until the server is reloaded/restarted to hold off requests!
 **Valid Nodes**
   * **`BASE64`**: You can state the Base64 value of a head texture. Go here *[minecraft-heads.com](https://www.minecraft-heads.com))* and paste the "Value" portion of a head.
-  * **`PLAYERNAME`**: The name of the player you want to set the head as *(Disclaimer: If the player has never joined, this may take time to load)*
+  * **`UUID`**: The UUID of the player
 
 ---
 ## Egg-Type CURRENTLY DISABLED
