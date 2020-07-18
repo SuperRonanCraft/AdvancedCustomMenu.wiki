@@ -133,7 +133,7 @@ Valid enchantment names can be found [here](https://hub.spigotmc.org/javadocs/sp
 Set the name of whos skin to display on a skull item.
 If this section is filled, the item will be replaced with a Skull.
 
-You can use `%player_name%` to show the head of the player that opens the menu.
+You can use `%player_uuid%` to show the head of the player that opens the menu.
 All heads are cached until the server is reloaded/restarted to hold off requests!
 **Valid Nodes**
   * **`BASE64`**: You can state the Base64 value of a head texture. Go here *[minecraft-heads.com](https://www.minecraft-heads.com))* and paste the "Value" portion of a head.
