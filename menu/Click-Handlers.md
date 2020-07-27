@@ -9,6 +9,7 @@ Items:
       <UNIQUEID>:
         Click-Type: 'left, right, middle'
         Shift: false
+        Server: 'Lobby'
         Commands:
         - 'message: &7You clicked me!'
         Close: true
@@ -21,6 +22,8 @@ Items:
   * [Close](#close)
   * [Permission](#permission)
   * [Permission-Message](#permission-message)
+  * [Server](#server)
+  * [Server-Message](#server-message)
   * [Delay](#delay)
   * [Delay-Message](#delay-message)
   * [Price](#price)
@@ -132,12 +135,39 @@ Permission:
 ## Permission-Message
 | Type       | [Supports Placeholders?](Placeholders) | Needs        | Default           |
 | ---------- | ---------------------- | ------------ | ----------------- |
-| StringList | Yes                    | [Permission](#permission) | Language `No-Permission:` |
+| String, StringList | Yes                    | [Permission](#permission) | Language `No-Permission:` |
 
 Sends a message if the player doesn't have the required permission.
 
 **Special Placeholders:**
   * **`%permission%`**: Returns the permission needed
+
+---
+## Server
+| Type              | [Supports Placeholders?](Placeholders) |
+| ----------------- | ---------------------- |
+| String, StringList | No                   |
+
+Set one or more permissions servers that the player needs to be on to allow this click-handler
+
+**Example:**
+```yaml
+# One Server
+Server: 'Lobby'
+
+# Multiple allowed Servers
+Server:
+  - 'Lobby'
+  - 'Survival'
+```
+
+---
+## Server-Message
+| Type       | [Supports Placeholders?](Placeholders) | Needs        | Default           |
+| ---------- | ---------------------- | ------------ | ----------------- |
+| String, StringList | Yes            | [Server](#server) | Language `Server:` |
+
+Sends a message if this server is click-handler cannot perform in the server specified
 
 ---
 ## Delay

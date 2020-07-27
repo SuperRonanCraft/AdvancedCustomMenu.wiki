@@ -20,6 +20,7 @@ Frame-Delay: 20
 Type: 'chest'
 Rows: 4
 Auto-Close: 0
+Server: 'lobby'
 Menu-Item:
   <See Menu-Item page>
 Items:
@@ -33,6 +34,7 @@ Items:
   * [Type](#type)
   * [Rows](#rows)
   * [Auto-Close](#auto-close)
+  * [Server](#server)
   * [Menu-Item](#menu-item)
   * [Items](#items)
 
@@ -222,6 +224,13 @@ Set the amount of rows that should be displayed (1 row is 9 slots)
 
 Amount in ticks after being opened should the menu be closed again.  
 A value of 0 disables this feature.  
+
+## Server
+| Required? | Type    | [Supports Placeholders?](Placeholders) | Default |
+| --------- | ------- | ---------------------- | ------------ |
+| No        | String  | No                     | `null` |
+
+In the `config.yml`, the section `Settings.Server`, if the name does not match, this menu will be **disabled**
 
 ## Menu-Item
 | Required? | Type    |

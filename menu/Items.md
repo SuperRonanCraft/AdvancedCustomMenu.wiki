@@ -34,6 +34,8 @@ Items:
   * [Color](#color)
   * [Banner-Pattern](#banner-pattern)
   * [Hide-Flags](#hide-flags)
+  * [Priority](#priority)
+  * [Server](#server)
   * [View-Handlers](#view-handlers)
   * [Click-Handlers](#click-handlers)
 
@@ -190,6 +192,35 @@ You can use the sum of certain values to hide multiple flags. (ex. `63` to hide 
   * `8` = Placed-On ("Can be placed on ..."-text)
   * `16` = Potion-Effects
   * `32` = Unbreakable
+
+---
+## Priority
+| Required? | [Type](FAQ#what-does-type-mean-in-the-wiki) | [Supports Placeholders?](Placeholders) |
+| --------- | ------- | ---------------------- |
+| No        | Integer | No                     |
+
+Set how important you want this item to show up if another item has the same slot.  
+`The higher the priority, the more important it is`
+
+---
+## Server
+| Required? | [Type](FAQ#what-does-type-mean-in-the-wiki) | [Supports Placeholders?](Placeholders) |
+| --------- | ------------------ | ---------------------- |
+| No        | String, StringList | No                     |
+
+Set a list of servers to allow this item to be enabled in.  
+Set the current server in the `config.yml` file
+
+Example:
+```yaml
+# Single Server
+Server: 'Lobby'
+
+# Multiple Servers
+Server:
+  - 'Lobby'
+  - 'Survival'
+```
 
 ---
 ## View-Handlers
