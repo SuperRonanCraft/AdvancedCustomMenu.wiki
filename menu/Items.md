@@ -93,7 +93,10 @@ The amount of ticks between frames *(If more than one)*
 
 Format: `<itemName/number>:[amount]:[data]`  
 The item `data` and `amount` are optional!  
-You can also use numerical placeholders in Data and Amount.
+You can also use numerical placeholders in Data and Amount.  
+
+***1.8*** *items can be found [here](https://github.com/zJar84/PotPvP/wiki/Items-ID-List#id-list)*  
+***1.9+*** *items can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)*
 
 ---
 ## Name
@@ -132,11 +135,11 @@ Valid enchantment names can be found [here](https://hub.spigotmc.org/javadocs/sp
 Set the name of whos skin to display on a skull item.
 If this section is filled, the item will be replaced with a Skull.
 
-You can use `%player_name%` to show the head of the player that opens the menu.
+You can use `%player_uuid%` to show the head of the player that opens the menu.
 All heads are cached until the server is reloaded/restarted to hold off requests!
 **Valid Nodes**
-  * **`LINK`**: You can state the link to a head texture *(ex: [minecraft-heads.com](https://www.minecraft-heads.com))*
-  * **`PLAYERNAME`**: The name of the player you want to set the head as *(Disclaimer: If the player has never joined, this may take time to load)*
+  * **`BASE64`**: You can state the Base64 value of a head texture. Go here *[minecraft-heads.com](https://www.minecraft-heads.com))* and paste the "Value" portion of a head.
+  * **`UUID`**: The UUID of the player
 
 ---
 ## Egg-Type CURRENTLY DISABLED
