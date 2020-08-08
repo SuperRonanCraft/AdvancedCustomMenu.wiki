@@ -37,8 +37,8 @@ Arguments:
 The condition type we want to check for.
   
 **Valid Nodes:**  
-  * **`equal`** if input and output are equal to each other explicitly
-  * **`equalIgnoreCase`** if input equals output ignoring case
+  * **`equals`** if input and output are equal to each other explicitly
+  * **`equalsIgnoreCase`** if input equals output ignoring case
   * **`greater`** if input is greater than output
   * **`less`** if the input is less than output
   * **`greaterOrEqual`** if input is greater than or equal to output
