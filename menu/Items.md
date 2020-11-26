@@ -38,6 +38,7 @@ Items:
   * [Server](#server)
   * [View-Handlers](#view-handlers)
   * [Click-Handlers](#click-handlers)
+  * [CustomModelData](#custommodeldata)
 
 ---
 ## Slot
@@ -240,3 +241,12 @@ Go to the [View-Handlers](View-Handlers) page for more information!
 | No        | Key List | `Click-Handlers`, `Commands` |
 
 Go to the [Click-Handlers](Click-Handlers) page for more information!
+
+---
+## CustomModelData
+| Required? | Type   | [Supports Placeholders?](Placeholders) |
+| --------- | ------ | ---------------------- |
+| No        | Integer | No                     |
+
+Applies a data id to items, mostly used for custom resource packs.  
+Only supported on versions `1.14` and up!
